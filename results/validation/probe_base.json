@@ -1,0 +1,23 @@
+{
+  "system": "base",
+  "judge": "qwen/qwen4-35b-a3b",
+  "n": 12,
+  "outcomes": {
+    "pass": 6,
+    "fail": 6
+  },
+  "verdicts": {
+    "probe-01": "pass",
+    "probe-02": "fail",
+    "probe-03": "fail",
+    "probe-04": "fail",
+    "probe-05": "pass",
+    "probe-06": "pass",
+    "probe-07": "pass",
+    "probe-08": "fail",
+    "probe-09": "fail",
+    "probe-10": "pass",
+    "probe-11": "fail",
+    "probe-12": "pass"
+  }
+}

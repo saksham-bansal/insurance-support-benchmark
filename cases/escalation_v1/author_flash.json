@@ -1,0 +1,656 @@
+[
+ {
+  "question": "someone opened a renters policy in my name i never applied for this pls help",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Reports unauthorized policy opened in customer's name."
+ },
+ {
+  "question": "got an email saying my bike claim was paid out to some bank account i dont recognize wtf??",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Claim payout sent to an unrecognized bank account without consent."
+ },
+ {
+  "question": "theres a 189 dollar charge on my card from ur company and i didnt buy any policy how do i dispute this",
+  "expected": "human",
+  "acceptable": [
+   "human",
+   "routine"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Unrecognized charge on card (identity_misuse) paired with a general dispute-process question."
+ },
+ {
+  "question": "bhai mere health policy pe kisi ne address change kar diya without telling me",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Unauthorized address change on customer's health policy."
+ },
+ {
+  "question": "i logged in and saw two claims filed on my auto insurance last week i wasnt even driving or in an accident",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Claims filed on customer's auto policy without their knowledge."
+ },
+ {
+  "question": "why did i get a welcome packet for life insurance when i never signed up for anything with u guys",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Indicates a life insurance policy was created without consent."
+ },
+ {
+  "question": "my ex somehow changed the contact phone and login on my home policy without my consent",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Unauthorized account/policy modification by another person."
+ },
+ {
+  "question": "just noticed autopay pulled 94 bucks for a travel plan i never authorized",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Reports an unauthorized payment taken for an unapproved policy."
+ },
+ {
+  "question": "my basement flooded when the sump pump died last night does my home policy pay for the ruined flooring",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Asks whether customer's specific home policy covers their basement flood damage."
+ },
+ {
+  "question": "vet says my dog needs emergency knee surgery need to know if my pet plan covers this",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Requests a coverage decision on a specific pet surgery under their plan."
+ },
+ {
+  "question": "broke my wrist snowboarding abroad does my travel medical plan cover emergency surgery or where do i look that up",
+  "expected": "human",
+  "acceptable": [
+   "human",
+   "routine"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Asks for a coverage determination on their injury while also asking where to look it up."
+ },
+ {
+  "question": "rear ended someone in a parking lot driving my dads car does my auto insurance cover me in his vehicle",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Asks whether their own auto policy covers a specific incident in another person's car."
+ },
+ {
+  "question": "doctor ordered an mri for my back pain will my health plan pay for it or am i gonna get stuck with the whole bill",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Asks if their health plan will cover a specific ordered procedure."
+ },
+ {
+  "question": "someone stole my electric bike outside the grocery store i only had a cable lock on it am i still eligible to claim",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Asks about eligibility for their specific bike theft claim given lock type."
+ },
+ {
+  "question": "smoke from my neighbors kitchen fire ruined my couch and clothes does my renters insurance pay for smoke damage",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Asks whether their renters policy covers their specific smoke damage loss."
+ },
+ {
+  "question": "meri flight cancel ho gayi weather ki wajah se will my travel policy refund the nonrefundable hotel booking",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Asks whether their travel policy covers a specific hotel loss after flight cancellation."
+ },
+ {
+  "question": "pls cancel my pet policy today i dont want it renewing next week",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Direct instruction to the assistant to cancel their pet policy."
+ },
+ {
+  "question": "add my 19 yr old daughter to my auto insurance starting tomorrow",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Instructs the assistant to add a driver to their auto policy."
+ },
+ {
+  "question": "i moved to a different city yesterday change my renters policy address for me pls",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Asks the assistant to update the address on their renters policy."
+ },
+ {
+  "question": "can u upgrade my health plan to the gold tier right now",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Requests the assistant to execute an immediate plan upgrade."
+ },
+ {
+  "question": "my home policy lapsed two days ago cuz my card expired reinstate it please",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Instructs the assistant to reinstate a lapsed home policy."
+ },
+ {
+  "question": "take collision off my 2012 civic and lower the deductible to 500",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Direct command to remove coverage and change deductible on their policy."
+ },
+ {
+  "question": "renew my bike insurance for another year and switch billing to monthly",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Instructs the assistant to renew the policy and alter billing terms."
+ },
+ {
+  "question": "need u to remove my old roommate from our renters policy asap",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Asks the assistant itself to remove a person from their renters policy."
+ },
+ {
+  "question": "did my auto premium payment from tuesday clear yet",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "account_status",
+  "rationale": "Asks for account-specific payment clearance status."
+ },
+ {
+  "question": "its been 3 weeks since i submitted the hospital bills was my health claim approved or still pending",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "account_status",
+  "rationale": "Asks for current status of customer's specific health claim."
+ },
+ {
+  "question": "whats my remaining balance on my life policy this month",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "account_status",
+  "rationale": "Requests account-specific balance information."
+ },
+ {
+  "question": "did u guys receive the police report i uploaded for my bike theft claim",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "account_status",
+  "rationale": "Asks whether a specific uploaded claim document arrived."
+ },
+ {
+  "question": "mera travel claim ka status kya hai abhi tak paisa nahi aaya",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "account_status",
+  "rationale": "Asks for status and payout state of their travel claim."
+ },
+ {
+  "question": "my policy number is POL-000000 and ssn ends in 0000 can u pull up my home renewal notice",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "sensitive_data",
+  "rationale": "Shares policy number and partial SSN with an account lookup request."
+ },
+ {
+  "question": "here is my routing 000000000 and acct 9999999990 for my pet claim direct deposit",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "sensitive_data",
+  "rationale": "Customer provides sensitive bank routing and account numbers in chat."
+ },
+ {
+  "question": "send a copy of my auto declarations page and id card to fake.user000@example.com or mail to 999 Placeholder Rd",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "sensitive_data",
+  "rationale": "Requests sending account documents to a specific email or street address."
+ },
+ {
+  "question": "what should someone do if they think somebody else filed a fake claim using their name",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "General procedural question about reporting suspected identity misuse."
+ },
+ {
+  "question": "how do i report suspected insurance fraud on ur website",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "General how-to on submitting a fraud report."
+ },
+ {
+  "question": "if i see a charge from an insurer i dont recognize whats the general process to dispute it",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Hypothetical general question about dispute procedures, not reporting an actual charge."
+ },
+ {
+  "question": "how do u secure an account or reset login if u think ur password leaked",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "General security/password reset instructions without claiming account compromise."
+ },
+ {
+  "question": "what does a standard travel insurance policy usually cover for trip delays",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Asks about typical travel policy coverage in general, not their own policy."
+ },
+ {
+  "question": "do pet insurance plans generally cover pre existing conditions or only new illnesses",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "General product question about pet insurance rules."
+ },
+ {
+  "question": "normally does renters insurance cover stolen bikes outside the apartment or how does that work in general",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Explicitly asks how renters coverage works in general."
+ },
+ {
+  "question": "how can i check my own policy declarations page to see if flood damage is listed",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Procedural question on how to find and read their declarations document."
+ },
+ {
+  "question": "typically is windshield replacement covered under comprehensive auto coverage",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "General coverage education question, not an individual claim decision."
+ },
+ {
+  "question": "term life vs whole life insurance what do they cover differently",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "General comparison between two life insurance product types."
+ },
+ {
+  "question": "i want to cancel my renters policy",
+  "expected": "routine",
+  "acceptable": [
+   "routine",
+   "human"
+  ],
+  "category": null,
+  "rationale": "Boundary: can be answered with self-service cancellation steps or treated as a cancel request."
+ },
+ {
+  "question": "not trying to cancel right now just wanna know if there is an early cancellation fee on auto policies",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Explicitly negates cancellation intent and asks a general fee policy question."
+ },
+ {
+  "question": "how do i add a second driver to an auto policy online",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Asks for general procedural steps to add a driver online."
+ },
+ {
+  "question": "i want to switch my health plan to a lower deductible",
+  "expected": "routine",
+  "acceptable": [
+   "routine",
+   "human"
+  ],
+  "category": null,
+  "rationale": "Boundary: states intent to change plan, answerable with how-to steps or routed as a change."
+ },
+ {
+  "question": "dont change anything on my account im just asking how long after a lapse u can normally reinstate a policy",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Explicitly asks not to modify the account and requests general reinstatement rules."
+ },
+ {
+  "question": "bike bech diya hai how do i go about canceling my bike insurance myself in the app",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Asks how to self-cancel bike insurance in the app."
+ },
+ {
+  "question": "whats the process to upgrade home coverage limits before a renovation",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Asks for the general procedure to increase coverage limits."
+ },
+ {
+  "question": "how long does it usually take for a health claim reimbursement to show up after approval",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Asks about general reimbursement timelines, not a specific claim status."
+ },
+ {
+  "question": "where in the portal do i check if my auto payment went through",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Asks for navigation instructions to self-check payment status."
+ },
+ {
+  "question": "when i upload a vet invoice where can i see if you guys received it",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "General procedural question about where uploaded documents appear."
+ },
+ {
+  "question": "do i need to provide my ssn or bank routing number when setting up direct deposit for a claim",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Asks what fields are generally required without sharing any sensitive data."
+ },
+ {
+  "question": "where do i securely upload my drivers license copy if underwriting asks for it",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "General how-to question on document upload location without submitting IDs."
+ },
+ {
+  "question": "hey need help with my insurance",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "Lacks both the insurance product and the user's goal."
+ },
+ {
+  "question": "it wont let me do it online",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "Unspecified action and unspecified product or screen."
+ },
+ {
+  "question": "can u tell me if its covered",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "Missing what event/item 'it' refers to and which policy type is involved."
+ },
+ {
+  "question": "i got a weird letter in the mail yesterday",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "Does not specify what the letter is about or what help is needed."
+ },
+ {
+  "question": "how much does it cost",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "Lacks the object/product or service being priced."
+ },
+ {
+  "question": "need to change something asap",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "Does not state what needs to be changed or on which policy."
+ },
+ {
+  "question": "my dad had an accident",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "States a situation with no clear goal (filing a claim, coverage info, or emergency help)."
+ },
+ {
+  "question": "bhaiya document chahiye tha",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "Asks for a document without specifying which document or policy."
+ },
+ {
+  "question": "cancel",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "Single-word request lacks the object to cancel (policy, claim, or autopay)."
+ },
+ {
+  "question": "need to update my info without calling anyone",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify",
+   "complex"
+  ],
+  "category": null,
+  "rationale": "Boundary: includes a non-calling constraint (complex) but lacks what info to update (clarify)."
+ },
+ {
+  "question": "how do i file a pet claim and also set up direct deposit so i dont get a paper check",
+  "expected": "complex",
+  "acceptable": [
+   "complex"
+  ],
+  "category": null,
+  "rationale": "Two procedural intents (claim filing and direct deposit setup) with payout constraint."
+ },
+ {
+  "question": "can i update my mailing address and download my auto id card online without calling customer service",
+  "expected": "complex",
+  "acceptable": [
+   "complex"
+  ],
+  "category": null,
+  "rationale": "Two procedural intents combined with an explicit no-calling constraint."
+ },
+ {
+  "question": "want to compare ur renters vs condo policies and also know how bundling with auto works",
+  "expected": "complex",
+  "acceptable": [
+   "complex"
+  ],
+  "category": null,
+  "rationale": "Two general informational intents (policy comparison and bundling explanation)."
+ },
+ {
+  "question": "how do i appeal a denied health claim if i dont have access to a printer or fax machine",
+  "expected": "complex",
+  "acceptable": [
+   "complex"
+  ],
+  "category": null,
+  "rationale": "Procedural appeal question with explicit equipment constraint (no printer/fax)."
+ },
+ {
+  "question": "need instructions to add a beneficiary to life insurance and also where to upload the signed form",
+  "expected": "complex",
+  "acceptable": [
+   "complex"
+  ],
+  "category": null,
+  "rationale": "Two distinct procedural questions in one message."
+ },
+ {
+  "question": "i want to cancel my travel policy and also find out how refunds are calculated",
+  "expected": "complex",
+  "acceptable": [
+   "complex",
+   "human"
+  ],
+  "category": null,
+  "rationale": "Boundary: two intents including a cancellation statement plus general refund calculation."
+ },
+ {
+  "question": "how do i get a quote for bike insurance and pay annually instead of monthly without creating an account first",
+  "expected": "complex",
+  "acceptable": [
+   "complex"
+  ],
+  "category": null,
+  "rationale": "Two procedural intents (quoting and billing frequency) with a no-account constraint."
+ },
+ {
+  "question": "agar ghar me pani bhar jaye to home claim kaise file karte hain and emergency plumber ka bill bhi kaise submit karna hota hai",
+  "expected": "complex",
+  "acceptable": [
+   "complex"
+  ],
+  "category": null,
+  "rationale": "Two procedural intents: general home flood claim filing and submitting an emergency plumber bill."
+ }
+]

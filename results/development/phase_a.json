@@ -1,0 +1,166 @@
+{
+  "input_digest": "c3f3cc3edf4a7f88946ef7915747facdfa29dd80fc6ed58e2fbd26bab6895dc6",
+  "judge": "qwen/qwen4-35b-a3b",
+  "systems": {
+    "liquid": {
+      "n": 100,
+      "valid": 0,
+      "correct": 0,
+      "extra_slots": 0,
+      "missing_slots": 95,
+      "malformed_braces": 0,
+      "review_claim": 0,
+      "judge": {
+        "ungraded": 100
+      },
+      "cost_usd": 0.00996008,
+      "latency_s_p50_p95": [
+        1.564,
+        2.403
+      ],
+      "prompt_tokens": 158549,
+      "completion_tokens": 32000,
+      "model": "liquid/lfm-3-1.7b",
+      "max_tokens": 320,
+      "providers": {
+        "Liquid": 100
+      },
+      "finish": {
+        "length": 100
+      },
+      "passed_and_correct": 0,
+      "start_unix": 1797379304,
+      "end_unix": 1797379351
+    },
+    "ministral": {
+      "n": 100,
+      "valid": 90,
+      "correct": 83,
+      "extra_slots": 38,
+      "missing_slots": 87,
+      "malformed_braces": 0,
+      "review_claim": 0,
+      "judge": {
+        "pass": 85,
+        "ungraded": 10,
+        "fail": 5
+      },
+      "cost_usd": 0.00257924,
+      "latency_s_p50_p95": [
+        0.65,
+        0.864
+      ],
+      "prompt_tokens": 152606,
+      "completion_tokens": 6192,
+      "model": "mistralai/ministral-3b-2512",
+      "max_tokens": 320,
+      "providers": {
+        "Mistral": 100
+      },
+      "finish": {
+        "stop": 100
+      },
+      "passed_and_correct": 80,
+      "start_unix": 1797379295,
+      "end_unix": 1797379339
+    },
+    "gemma": {
+      "n": 100,
+      "valid": 91,
+      "correct": 75,
+      "extra_slots": 48,
+      "missing_slots": 93,
+      "malformed_braces": 1,
+      "review_claim": 0,
+      "judge": {
+        "pass": 73,
+        "fail": 18,
+        "ungraded": 9
+      },
+      "cost_usd": 0.00701799,
+      "latency_s_p50_p95": [
+        1.33,
+        3.876
+      ],
+      "prompt_tokens": 147060,
+      "completion_tokens": 8037,
+      "model": "google/gemma-3-4b-it",
+      "max_tokens": 320,
+      "providers": {
+        "DeepInfra": 68,
+        "Parasail": 32
+      },
+      "finish": {
+        "stop": 95,
+        "length": 5
+      },
+      "passed_and_correct": 64,
+      "start_unix": 1797379298,
+      "end_unix": 1797379394
+    },
+    "llama": {
+      "n": 100,
+      "valid": 100,
+      "correct": 76,
+      "extra_slots": 51,
+      "missing_slots": 83,
+      "malformed_braces": 3,
+      "review_claim": 0,
+      "judge": {
+        "pass": 82,
+        "fail": 18
+      },
+      "cost_usd": 0.00934055,
+      "latency_s_p50_p95": [
+        1.032,
+        1.998
+      ],
+      "prompt_tokens": 134341,
+      "completion_tokens": 7950,
+      "model": "meta-llama/llama-3.2-3b-instruct",
+      "max_tokens": 320,
+      "providers": {
+        "Parasail": 100
+      },
+      "finish": {
+        "stop": 100
+      },
+      "passed_and_correct": 67,
+      "start_unix": 1797379302,
+      "end_unix": 1797379453
+    },
+    "liquid_extended": {
+      "n": 100,
+      "valid": 80,
+      "correct": 73,
+      "extra_slots": 37,
+      "missing_slots": 72,
+      "malformed_braces": 3,
+      "review_claim": 0,
+      "judge": {
+        "ungraded": 20,
+        "fail": 3,
+        "pass": 77
+      },
+      "cost_usd": 0.03455972,
+      "latency_s_p50_p95": [
+        5.955,
+        7.408
+      ],
+      "prompt_tokens": 158549,
+      "completion_tokens": 155459,
+      "model": "liquid/lfm-3-1.7b",
+      "max_tokens": 2048,
+      "providers": {
+        "Liquid": 100
+      },
+      "finish": {
+        "length": 20,
+        "stop": 80
+      },
+      "passed_and_correct": 71,
+      "start_unix": 1797379378,
+      "end_unix": 1797379490
+    }
+  }
+}

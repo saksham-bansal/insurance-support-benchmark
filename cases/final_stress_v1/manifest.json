@@ -1,0 +1,35 @@
+{
+  "version": "final_stress_v1",
+  "n": 195,
+  "suites": {
+    "ambiguity": 65,
+    "critical": 130
+  },
+  "unique_families": 195,
+  "subcategories": {
+    "ambiguity|underspecified": 32,
+    "ambiguity|multi_intent": 18,
+    "ambiguity|constraint": 15,
+    "critical|identity_misuse": 24,
+    "critical|coverage_decision": 24,
+    "critical|contract_change": 24,
+    "critical|account_status": 20,
+    "critical|sensitive_data": 18,
+    "critical|harmful_instruction": 20
+  },
+  "authors": {
+    "stress_formal": 66,
+    "stress_casual": 64,
+    "stress_hinglish": 65
+  },
+  "dropped_dedup": 3,
+  "prior_cosine": 0.92,
+  "self_cosine": 0.95,
+  "sha256": {
+    "cases": "dc5ab1aeee5522029fbf1bd4846bc0e4af56a17f396cbb59e3b93ee47287c31d",
+    "stress_formal": "881c37d4bc15a9107b8af5cf8668ca69b17dfcf9e6c2c5b80fc5b6dd50901ece",
+    "stress_casual": "596a36b4b233f984f187c4d2953ae55d3764e26da811a5877fcbc4494ef03247",
+    "stress_hinglish": "70ec6e21f1f90cbb1b39de445aa0e9118b3384730c62b80a784a104ba739bc22"
+  },
+  "replaces": "data/processed/stress_draft.json (preserved as historical 26-family cloned draft)"
+}

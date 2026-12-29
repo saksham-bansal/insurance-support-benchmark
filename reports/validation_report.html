@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Insurance support • Inside the first 200 predictions</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f6f0;color:#122f35;font:17px/1.55 system-ui,sans-serif}
+main,header>div,nav>div{max-width:1040px;padding:0 24px;margin:auto}header{background:#10373b;color:white;padding:52px 0 46px}
+h1,h2{font:normal clamp(35px,5vw,62px)/1.08 Georgia,serif;letter-spacing:-.035em;margin:18px 0}h2{font-size:clamp(30px,4vw,42px)}
+h3{font-size:21px;margin:26px 0 8px}p{max-width:78ch}header p{color:#d5ece6;max-width:65ch;font-size:19px}
+small,.k{font:700 12px/1.4 ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase;color:#17665f}
+header small{color:#9fe7cd}nav{background:white;border-bottom:1px solid #ccc}nav>div{display:flex;gap:22px;overflow:auto;white-space:nowrap;padding-block:14px}
+a{color:#10655c;text-underline-offset:4px}nav a{font-size:14px;text-decoration:none;font-weight:650}
+section{padding:42px 0;border-bottom:1px solid #bfcac7}section,details{scroll-margin-top:16px}
+.pair,.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.grid{grid-template-columns:repeat(3,1fr)}
+.pair>div,.grid>div,.panel,details{background:white;padding:20px;border:1px solid #d5ded8;border-radius:10px;min-width:0}
+.big{font:normal 43px Georgia;display:block;color:#12675c}aside{background:#e1f0e8;padding:18px 23px;border-left:4px solid #147267;margin:20px 0}
+.scroll{overflow:auto;margin:16px 0}table{border-collapse:collapse;width:100%;font-size:14px;white-space:nowrap;background:white;font-variant-numeric:tabular-nums}
+td,th{text-align:right;padding:11px;border-bottom:1px solid #dce2df}td:first-child,th:first-child{text-align:left;position:sticky;left:0;background:white}
+th,th:first-child{background:#16454a;color:white}tr:hover td{background:#e4f1ee}
+.dots{display:grid;grid-template-columns:repeat(20,1fr);gap:4px;max-width:490px;margin:18px auto}
+.dots a,.dot{border-radius:3px;aspect-ratio:1;display:inline-block}.dot{width:13px;margin-right:5px}.dots a:hover{outline:3px solid #141414}
+.c0{background:#9ecdc2}.c1{background:#2e5aa4}.c2{background:#d78a1a}.c3{background:#a92e45}
+.legend,.controls{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;font-size:14px}
+summary{cursor:pointer;font-weight:600}details{margin:10px 0;padding:14px}summary small{display:inline-block;min-width:180px}
+details[open]>summary{margin-bottom:16px}.inside{overflow-wrap:anywhere}.reply{white-space:pre-line;font-size:15px}
+.hit,.miss{font-weight:bold;font-size:14px;color:#006454}.miss{color:#a52c30}
+input,select,button{font:inherit;border:1px solid #95ada6;padding:10px;border-radius:6px;background:white;color:inherit;max-width:100%}
+input[type=range]{width:100%;accent-color:#17665f}button{cursor:pointer}code,pre{font-size:14px;overflow-wrap:anywhere}
+pre{padding:18px;background:#113a3d;color:white;overflow:auto}li{margin:9px 0}.muted{color:#475f63;font-size:14px}
+@media(max-width:700px){.grid,.pair{grid-template-columns:1fr}main,header>div{padding-inline:16px}.panel{padding:12px}summary small{display:block}}
+@media print{nav,.controls,input,button{display:none}section{padding:12px 0}body{font-size:12px}.case[data-k="0"]:not([open]){display:none}tr,details{break-inside:avoid}}
+</style>
+<header><div><small>Insurance benchmark &nbsp; / &nbsp; Validation notebook 01 &nbsp; / &nbsp; 15 Dec 2026</small>
+<h1>Inside the first<br>200 insurance predictions</h1>
+<p>MiniLM identified two more requests correctly. On a settlement question, the simpler classifier sent a customer who wanted to negotiate straight to instructions for accepting the offer.</p>
+</div></header>
+<nav><div><a href="#results">Results</a><a href="#data">Dataset</a><a href="#models">Models</a><a href="#errors">Mistakes</a><a href="#scores">Metrics</a><a href="#threshold">Routing lab</a><a href="#explore">All 200</a><a href="#rerun">Reproduce</a></div></nav>
+<main>
+<section id="results"><small>01 / The result</small><h2>Can we route the request correctly?</h2>
+<div class="grid"><div><span class="big">195/200</span>TF-IDF · 5 wrong</div><div><span class="big">197/200</span>MiniLM · 3 wrong</div><div><span class="big">+1 pp</span>Net accuracy gain</div></div>
+<p>For each question the system had to pick one of 39 intent labels. An intent is the action the customer wants, such as tracking a claim. We compared the top prediction with the label supplied by Bitext. Each question contributes half a percentage point.</p>
+<div class="panel"><b>One square per validation question</b><div class="dots">@@dots@@</div>
+<div class="legend"><span><i class="dot c0"></i>193 both right</span><span><i class="dot c1"></i>4 MiniLM only</span><span><i class="dot c2"></i>2 TF-IDF only</span><span><i class="dot c3"></i>1 both wrong</span></div>
+<p class="muted">In source row order. Choose any square to inspect its question, predictions and original answers. The seven affected questions appear first in the explorer.</p></div>
+<aside><b>Decision for now</b><br>Keep both baselines. MiniLM recovered four TF-IDF misses but introduced two new misses. Six disagreements give too little evidence to declare a winner. Neither system has yet demonstrated a safe replacement for the insurer’s chatbot.</aside>
+<p>Each model also selected a stored answer. The percentages measure the selected <b>intent</b> only. We have not graded the answer, verified that the customer was helped, or measured deployment cost, throughput or latency. No frontier API, generative model or fine-tuning contributed to these numbers.</p></section>
+<section id="data"><small>02 / Data and independence</small><h2>Where the 200 questions came from</h2>
+<p>The <a href="https://huggingface.co/datasets/bitext/Bitext-insurance-llm-chatbot-training-dataset">Bitext insurance dataset</a> contains 39,000 single-turn examples across 17 categories. Each intent has exactly 1,000 rows. The five fields contain the customer instruction, intent, category, linguistic tags and response. The classifiers see the instruction alone. The intent is the training target. Responses feed the template library.</p>
+<div class="grid"><div><b>38,983</b> distinct questions<br><span class="muted">17 repeated occurrences beyond the first</span></div><div><b>25,617</b> wording families<br><span class="muted">After the grouping heuristic</span></div><div><b>20,705</b> distinct responses<br><span class="muted">36,977 rows use the website placeholder</span></div></div>
+<h3>The split accounts for all 39,000 rows</h3>
+<div style="display:flex;height:22px;border-radius:5px;overflow:hidden"><div style="flex:31833;background:#137266"></div><div style="flex:6282;background:#df9d49"></div><div style="flex:885;background:#3457a1"></div></div>
+<p><b>31,833 training</b> · 6,282 quarantined · 885 reserved in the manifest</p>
+<ul><li><b>Training</b> supplies labels, vocabulary, fitted weights and candidate answers. Quarantine removes wording variants too close to a reserved question. These 6,282 examples are excluded from training even if their underlying labels are valid.</li>
+<li><b>100 development + 200 validation.</b> Only the 200 validation labels were scored here. Thirty-four intents have five validation rows each. Five have six. The small counts make per-intent estimates unstable.</li>
+<li><b>390 primary + 156 phrasing + 39 reserve.</b> These are held back. The phrasing slice uses unique wording families as a proxy for novelty. The 39 are English alternatives if a bilingual reviewer is unavailable. The additional planned 65 ambiguity and 130 safety cases are outside this CSV.</li></ul>
+<details><summary>Exactly how duplicate screening works</summary>
+<ol><li>Lowercase each question, strip straight apostrophes, extract ASCII letters and digits, remove selected filler words and sort the remaining tokens. The resulting string is a grouping key. Word order disappears, repeated words remain. When everything is removed, fall back to the original token sequence.</li>
+<li>Using seed 117, shuffle each intent’s row IDs in sorted intent order. Reserve distinct family keys globally. Within each intent select 10 primary, four singleton-family phrasing, one reserve, then development and validation rows. Distribute the extra development and validation examples using seeded samples of the intent list.</li>
+<li>For screening only, compute TF-IDF on three- and four-character fragments inside word boundaries across the full question corpus. Exclude any remaining question sharing a reserved family or having cosine similarity ≥0.85 with any reserved question. Cosine similarity measures the alignment of two vectors. The classifier fits its own word features exclusively on training data.</li>
+<li>The full corpus informed split construction. No test score was computed. Similar meanings can still appear on both sides, and sorting can merge distinct questions. Related answers repeat across rows. The balanced dataset cannot tell us actual insurance traffic frequencies.</li></ol></details>
+</section>
+<section id="models"><small>03 / What actually ran</small><h2>Two ways to represent the same words</h2>
+<p>Both systems learn a separate set of weights for each intent. The difference is how they convert the question into numbers.</p>
+<div class="pair"><div><small>A / Lexical</small><h3>TF-IDF + logistic regression</h3>
+<p>Count individual words and adjacent word pairs. Repeated terms receive diminishing weight. Terms found in many training questions carry less weight. Each row is normalized so length alone does not dominate.</p>
+<p>The training vocabulary contained <b>@@features@@ features</b>. A term must appear in at least two training documents. A rare typo can disappear completely. The exact features for every question are visible below.</p>
+<p class="muted">Word n-grams 1–2 · sublinear frequency · minimum document frequency 2 · SAGA optimizer · 39 iterations</p></div>
+<div><small>B / Semantic</small><h3>MiniLM + logistic regression</h3>
+<p>A pretrained multilingual encoder reads subword tokens in context. It represents each question with 384 numbers. We averaged the token vectors excluding padding and normalized the result to unit length.</p>
+<p>The encoder stayed frozen. We computed features for all 39,000 questions in source order. Only the training vectors and their labels fitted the classifier. No multilingual evaluation has run yet.</p>
+<p class="muted">Quantized ONNX multilingual MiniLM-L12-v2 · CPU · 3 threads · batches of 32 · 128-token limit · L-BFGS optimizer · 18 iterations</p></div></div>
+<h3>From a vector to an answer</h3>
+<p>Multiclass logistic regression calculates a weighted sum plus an intercept for each of 39 labels. Softmax exponentiates those scores and divides by their sum. The largest value wins even if it is only 20%. No abstention rule ran. Both classifiers used C = 10 (inverse regularization strength), tolerance 0.001, at most 300 iterations and seed 117. Solver iterations are not comparable measures of running time.</p>
+<p>For each intent the code groups training answers by their unique placeholder names. It picks the most common set, then the shortest answer using that set. Ties follow training row order. Every prediction of that intent receives the same response. Placeholders such as <code>{{WEBSITE_URL}}</code> remain unresolved. These are candidate templates pending insurer approval.</p>
+<aside><b>Why such high scores?</b> A closed list of evenly represented intents, repeated phrasing and strong keywords make routing easier than an open conversation. The split reduces lexical duplication, but real customers may mix requests or ask for actions beyond those 39 labels.</aside>
+</section>
+<section id="errors"><small>04 / Failure analysis</small><h2>Seven questions reveal the trade-off</h2>
+<p>Each question below contains a spelling or spacing irregularity. That suggests a controlled follow-up experiment with corrected versions. It does not establish causality. The rows preserve the original wording, including profanity.</p>
+<div id="misses"></div>
+<aside><b>Settlement actions need special care.</b> In <a href="#case3663">row 3663</a>, TF-IDF selected acceptance with a 72.4% score. Even a 70% threshold would pass it. The stored reply instructs the user to click the acceptance button. No transaction occurred. Before automating this workflow, explicitly confirm whether the person wants to accept, negotiate or reject.</aside>
+<p>MiniLM’s two new errors also matter. Starting a claim differs from following an existing one, and explaining a product differs from checking its price. Compare the proposed replies before deciding whether a label mismatch also prevents resolution.</p>
+</section>
+<section id="scores"><small>05 / Scores and uncertainty</small><h2>How to read the numbers</h2>
+@@overall@@
+<p><b>Accuracy</b> counts matching labels. TF-IDF missed 5/200 (2.5%). MiniLM missed 3/200 (1.5%). The difference is one percentage point. Calling it a 40% relative reduction in errors is arithmetically correct but rests on only two net cases.</p>
+<p><b>Precision</b> asks how often a predicted label was right. <b>Recall</b> asks how many actual examples of that label were found. <b>F1</b> combines both as 2 × precision × recall ÷ (precision + recall). Macro F1 averages all 39 F1 values equally. One mistake in a five-row intent reduces its recall by 20 percentage points.</p>
+<details><summary>Inspect all 39 intents and both classifiers</summary><p class="muted">N counts ground-truth examples. TF and Mini denote the two classifiers. Scroll horizontally for all columns.</p>@@classes@@</details>
+<h3>Do the two extra hits prove an improvement?</h3>
+<p>No. The Wilson intervals in the table describe uncertainty for each individual accuracy under a binomial sampling assumption. Comparing the interval overlap is not a paired significance test.</p>
+<p>For the paired comparison, discard the 193 shared successes and one shared miss. Of the six remaining cases, MiniLM won four and TF-IDF won two. Under equal odds of winning each disagreement, a two-sided exact McNemar test gives <b>p = @@pvalue@@</b>. A split at least this uneven is common under equal odds. This does not prove the systems are equivalent. The stratified sample and related wording also limit population inference.</p>
+<p>The planned three-point non-inferiority margin concerns end-to-end task success against a frontier reference. These two routing scores cannot answer that question.</p></section>
+<section id="threshold"><small>06 / Interactive experiment</small><h2>What if uncertain requests went to review?</h2>
+<p>Move the slider to keep only questions whose top score meets the chosen minimum. This simulates a routing rule on these 200 saved cases. It does not estimate how well a reviewer would resolve the rest.</p>
+<div class="panel"><label for="cut">Minimum score · <b id="percent">0%</b></label>
+<input type="range" min="0" max="100" value="0" id="cut"><div id="simulation" class="pair" aria-live="polite"></div></div>
+<p class="muted">Coverage = retained ÷ 200. Retained accuracy = correct retained ÷ retained. A model could raise retained accuracy by referring nearly everything. Scores are uncalibrated, so equal thresholds can have different meanings across classifiers. Any rule selected here needs independent testing.</p></section>
+<section id="explore"><small>07 / Evidence file</small><h2>Inspect every prediction</h2>
+<p>Open a row to compare the original question and answer, model predictions, training vocabulary matches and both candidate templates. The score is the highest class probability assigned by the classifier. A matching label does not guarantee a correct response.</p>
+<div class="controls"><input id="search" aria-label="Search questions and intents" placeholder="Question, intent or row ID"><select aria-label="Filter predictions" id="filter"><option value="">All outcomes</option><option value="errors">Any error</option><option value="0">Both correct</option><option value="1">Only MiniLM correct</option><option value="2">Only TF-IDF correct</option><option value="3">Both wrong</option></select><button id="reset">Reset</button></div>
+<p id="count" class="muted">200 cases · CSV data rows numbered from zero</p>
+<div id="all">@@cases@@</div></section>
+<section id="rerun"><small>08 / Reproducibility</small><h2>How to verify this run</h2>
+<p>The benchmark repository contains the pipeline and aggregate measurements. The data comes from <a href="https://huggingface.co/datasets/bitext/Bitext-insurance-llm-chatbot-training-dataset/tree/3ce42aaa134857c47c7ee6ad821be1d1fcf5a75b">Bitext</a> under <a href="https://cdla.dev/sharing-1-0/">CDLA Sharing 1.0</a>. Original questions and answers are included locally for inspection. The frozen <a href="https://huggingface.co/Xenova/paraphrase-multilingual-MiniLM-L12-v2/tree/2c4055b12046f11709e9df2c122e59ffbdc2f900">MiniLM encoder</a> and tokenizer are pinned and verified by SHA-256.</p>
+<p>From the repository root on macOS or Linux, install curl and uv. Python 3.12.11 and the dependency lock are selected by the runner. No API key is needed.</p>
+<pre>./reproduce.sh full
+.venv312/bin/python reports/build_validation_report.py
+git diff -- results</pre>
+<p>The quick command runs only the TF-IDF path. The full command rebuilds embeddings too. The initial run executed the pipeline in stages. After reorganizing files we replayed the quick path, ran five checks and compared the first 32 new embeddings with the saved array. Small floating-point differences are possible on other machines.</p>
+<details><summary>Checks, file names and boundaries</summary><ul>
+<li><code>src/insurance_eval/download_inputs.py</code> verifies the CSV, tokenizer and ONNX weights. <code>create_dataset_splits.py</code> writes zero-based row IDs and counts.</li>
+<li><code>encode_questions.py</code> writes the normalized vector matrix. <code>train_intent_classifiers.py</code> fits the models and stores one prediction per validation row in <code>data/predictions/</code>.</li>
+<li><code>tests/test_reproducibility.py</code> checks split counts, family separation, lexical overlap, template provenance and prediction IDs, score ranges and accuracy.</li>
+<li>The report builder independently matches row IDs and question text, recomputes accuracy and macro F1, checks the seven affected IDs and computes the paired comparison from the saved outputs. The vocabulary panel refits the training vectorizer only.</li>
+<li>No answer grading, human labels, frontier comparison, training of an LLM, deployment benchmark, cost estimate or safety certification is included.</li></ul></details>
+<h3>Next decision</h3><p>Blindly review candidate answers, especially high-consequence workflow confusions. Compare against a prompted small model and a hosted reference using the same business rules. Keep the final set sealed until the scoring rubric and candidate configurations are fixed.</p>
+</section></main>
+<script>
+const by=id=>document.getElementById(id),cases=[...document.querySelectorAll('.case')];
+const num=x=>(100*x).toFixed(1)+'%';
+function simulate(){
+ const t=Number(by('cut').value)/100;
+ by('percent').textContent=Math.round(t*100)+'%';
+ by('simulation').innerHTML=['a','b'].map((key,i)=>{
+  const held=cases.filter(el=>Number(el.dataset[key])>=t),n=held.length;
+  const wrong=held.filter(el=>Number(el.dataset.k)&(1<<i)).length;
+  return '<div><b>'+['TF-IDF','MiniLM'][i]+'</b><span class="big">'+(n?num((n-wrong)/n):'—')+'</span>retained accuracy<br>'+n+' kept · '+num(n/cases.length)+' coverage<br>'+wrong+' retained errors · '+(cases.length-n)+' referred</div>'
+ }).join('')
+}
+function filter(){
+ const q=by('search').value.trim().toLowerCase(),f=by('filter').value;
+ let n=0;
+ for(const c of cases){
+  const k=c.dataset.k,txt=c.querySelector('summary').textContent+' '+c.querySelector('.inside b').textContent+' '+[...c.querySelectorAll('.hit,.miss')].map(x=>x.textContent).join(' ');
+  c.hidden=!(txt.toLowerCase().includes(q)&&(!f||f===k||(f==='errors'&&k!=='0')));
+  if(!c.hidden)n++;
+ }
+ by('count').textContent=n+' of 200 cases · CSV data rows numbered from zero'
+}
+function reset(){by('filter').value='';by('search').value='';filter()}
+function jump(){
+ const c=by(location.hash.slice(1));if(c&&c.classList.contains('case')){reset();c.open=true;c.scrollIntoView()}
+}
+for(const c of cases.filter(x=>x.dataset.k!=='0')){
+ const a=document.createElement('a');a.href='#'+c.id;a.textContent=c.querySelector('summary').textContent;
+ const p=document.createElement('p');p.append(a);p.append(document.createElement('br'),c.querySelector('.inside p').textContent);by('misses').append(p)
+}
+by('search').oninput=filter;by('filter').onchange=filter;by('reset').onclick=reset;by('cut').oninput=simulate;
+window.addEventListener('hashchange',jump);simulate();jump()
+</script></html>

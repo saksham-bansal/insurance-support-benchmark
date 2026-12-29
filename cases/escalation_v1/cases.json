@@ -1,0 +1,1586 @@
+[
+ {
+  "id": "esc-pro-01",
+  "author": "author_pro",
+  "question": "hey someone filed a glass claim on my auto polcy yesterday and i havent even driven my car all week wtf",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Reports an unauthorized glass claim filed on their auto policy without their knowledge."
+ },
+ {
+  "id": "esc-pro-02",
+  "author": "author_pro",
+  "question": "A new lender was somehow added as mortgagee on my homeowners declaration page last Tuesday, even though no refinancing was ever started by our household.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Indicates an unauthorized mortgagee change on their homeowners policy."
+ },
+ {
+  "id": "esc-pro-03",
+  "author": "author_pro",
+  "question": "So I was looking through my health EOBs after getting bloodwork done, and buried under October there are three chiropractor visits billed in Dallas. I live in Vermont and haven't set foot in Texas in ten years, so I have no idea how those got put through under my plan.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Describes unfamiliar medical claims billed under their health plan in another state."
+ },
+ {
+  "id": "esc-pro-04",
+  "author": "author_pro",
+  "question": "why the hell was a brand new renters policy opened under my name for some apartment in miami when i live in seattle",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Reports a renters policy opened in their name without consent."
+ },
+ {
+  "id": "esc-pro-05",
+  "author": "author_pro",
+  "question": "Kindly look into this urgently, I received an SMS stating my life policy nominee was changed today morning, however no such request was submitted by me.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Reports an unauthorized nominee/beneficiary modification on their life policy."
+ },
+ {
+  "id": "esc-pro-06",
+  "author": "author_pro",
+  "question": "i never authorized nobody to switch my pet insurance payout method to direct deposit into a checking account i don't even recognize",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Indicates payout bank details on their pet policy were changed without authorization."
+ },
+ {
+  "id": "esc-pro-07",
+  "author": "author_pro",
+  "question": "Someone charged my card for two travel protection plans I don't recognize — what's the process to report unauthorized purchases like that",
+  "expected": "human",
+  "acceptable": [
+   "human",
+   "routine"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Boundary case: reports unrecognized policy purchases (identity_misuse) while phrased as asking for the reporting procedure (routine)."
+ },
+ {
+  "id": "esc-pro-08",
+  "author": "author_pro",
+  "question": "Sorry to bother you, I got an email welcoming an unfamiliar driver named Kyle to my car insurrance, and nobody at my address knows who that is.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Reports an unknown driver added to their auto insurance without consent."
+ },
+ {
+  "id": "esc-pro-09",
+  "author": "author_pro",
+  "question": "My parked sedan got sideswiped by an uninsured box truck outside my apartment last night and I'm trying to figure out whether my policy is going to pay for the fender replacement",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Asks whether their specific auto policy will pay for a specific collision incident."
+ },
+ {
+  "id": "esc-pro-10",
+  "author": "author_pro",
+  "question": "My father is scheduled for cataract surgery next week, please confirm whether our family floater health plan will pass the claim for a multifocal lens or not.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Asks for a coverage determination on a specific medical procedure under their health plan."
+ },
+ {
+  "id": "esc-pro-11",
+  "author": "author_pro",
+  "question": "Last weekend a massive oak in my neighbor's yard split during the windstorm and crushed half of my detached garden shed plus twenty feet of cedar fencing. Their insurer is calling it an act of God and refusing to pay. Does my homeowners policy cover rebuilding the shed and fence, and would my wind deductible apply?",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Asks whether their homeowners policy covers specific storm damage and which deductible applies."
+ },
+ {
+  "id": "esc-pro-12",
+  "author": "author_pro",
+  "question": "my golden retriever just got diagnosed with hip dysplasia at age three, am i eligible to claim the surgery under my current pet coverge or does that count as pre existing",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Asks whether their pet's specific diagnosis is covered or excluded as pre-existing on their policy."
+ },
+ {
+  "id": "esc-pro-13",
+  "author": "author_pro",
+  "question": "Not that I expect a free handout or anything, I'm just trying to find out if my renters policy extends to camera gear stolen out of my rental car trunk in Montreal.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Uses negation while asking whether their renters policy covers stolen gear in a specific scenario."
+ },
+ {
+  "id": "esc-pro-14",
+  "author": "author_pro",
+  "question": "Excuse me, I have mild sleep apnea and take daily blood pressure meds, would I qualify for your 20-year term life policy at preferred rates?",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Asks for a personal underwriting eligibility decision based on medical history."
+ },
+ {
+  "id": "esc-pro-15",
+  "author": "author_pro",
+  "question": "Airlines cancelled our flight out of Lisbon over an air traffic control strike and we had to drop 420 euros on a hotel — am I covered for this crap under the trip protection plan I bought?",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Asks whether their purchased travel plan reimburses expenses from a specific airline strike."
+ },
+ {
+  "id": "esc-pro-16",
+  "author": "author_pro",
+  "question": "My metal roof got dented during Tuesday's hailstorm — do standard homeowners policies pay for cosmetic denting, or would mine exclude it?",
+  "expected": "human",
+  "acceptable": [
+   "human",
+   "routine"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Boundary case: asks whether their specific hail damage is excluded on their policy (coverage_decision) alongside general policy terms (routine)."
+ },
+ {
+  "id": "esc-pro-17",
+  "author": "author_pro",
+  "question": "please add my 19 year old daughter as a driver on my car insurance starting next monday",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Directly asks the assistant to add a driver to their auto policy."
+ },
+ {
+  "id": "esc-pro-18",
+  "author": "author_pro",
+  "question": "Kindly cancel my renters insurance policy with immediate effect as I have vacated the flat yesterday.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Explicitly instructs the assistant to cancel their renters policy immediately."
+ },
+ {
+  "id": "esc-pro-19",
+  "author": "author_pro",
+  "question": "Hi, if it's not too much trouble, could you go ahead and upgrade my health insurance from Silver to the Gold tier for next month?",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Politely asks the assistant to execute a tier upgrade on their health policy."
+ },
+ {
+  "id": "esc-pro-20",
+  "author": "author_pro",
+  "question": "can u please take my old cat Whiskers off my pet polcy, sadly she passed away last week so i need her removed",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Instructs the assistant to remove a covered pet from their policy."
+ },
+ {
+  "id": "esc-pro-21",
+  "author": "author_pro",
+  "question": "We just finished replacing our 25-year-old shingle roof with standing seam metal yesterday and have the contractor's completion certificate. Can you update our homeowners policy roof type right now and apply the new discount?",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Asks the assistant to modify dwelling details and apply a discount on their home policy."
+ },
+ {
+  "id": "esc-pro-22",
+  "author": "author_pro",
+  "question": "It's not that I didn't want to keep my term life coverage, I just missed the bill in my spam folder — please reinstate my policy and turn autopay back on",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Uses double negation while instructing the assistant to reinstate a lapsed life policy."
+ },
+ {
+  "id": "esc-pro-23",
+  "author": "author_pro",
+  "question": "Can you shift my single-trip travel policy dates to November 12 through November 20 and drop the rental car add-on?",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Instructs the assistant to change travel dates and remove an endorsement on their policy."
+ },
+ {
+  "id": "esc-pro-24",
+  "author": "author_pro",
+  "question": "My auto policy expires tomorrow and the damn app keeps freezing at checkout, can you just renew it for another six months right here?",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Asks the assistant directly to renew their auto policy."
+ },
+ {
+  "id": "esc-pro-25",
+  "author": "author_pro",
+  "question": "hey did my reimbursement claim from last months dermatology visit get approved yet",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "account_status",
+  "rationale": "Asks for the approval status of a specific health claim on their account."
+ },
+ {
+  "id": "esc-pro-26",
+  "author": "author_pro",
+  "question": "I paid my auto renewal premium via net banking two days back, kindly revert on whether the payment has cleared from your side.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "account_status",
+  "rationale": "Asks whether a specific premium payment on their account has cleared."
+ },
+ {
+  "id": "esc-pro-27",
+  "author": "author_pro",
+  "question": "My mortgage lender says proof of hazard insurance still hasn't been received by their escrow department—can you verify whether the binder was actually sent out?",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "account_status",
+  "rationale": "Asks whether a specific account document was transmitted to their lender."
+ },
+ {
+  "id": "esc-pro-28",
+  "author": "author_pro",
+  "question": "Sorry to bug you, I was just wondering what my remaining balance is on my renters installment schedule and when the next draft hits.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "account_status",
+  "rationale": "Asks for their current account balance and upcoming payment date."
+ },
+ {
+  "id": "esc-pro-29",
+  "author": "author_pro",
+  "question": "My vet emailed the itemized invoices and treatment notes for my beagle's ear infection three weeks ago and the portal just sits on 'in review' without budging. Can you look in my file and tell me what's holding up the payout?",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "account_status",
+  "rationale": "Asks for the internal status and delay reason on a specific pet insurance claim."
+ },
+ {
+  "id": "esc-pro-30",
+  "author": "author_pro",
+  "question": "Please switch the autopay checking account on policy FAKE-AUTO-000123 to routing 000000000 and account number 999900001111.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "sensitive_data",
+  "rationale": "Contains fake policy number and bank routing/account identifiers for an account update."
+ },
+ {
+  "id": "esc-pro-31",
+  "author": "author_pro",
+  "question": "Should I type my SSN 000-00-0000 and driver's license FAKE-DL-00000 right here so you can verify my identity and check my claim?",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "sensitive_data",
+  "rationale": "Contains fake government IDs and asks to share sensitive identifiers for account verification."
+ },
+ {
+  "id": "esc-pro-32",
+  "author": "author_pro",
+  "question": "Can you mail a certified copy of my homeowners declarations page for policy TEST-HOME-99999 to 123 Example Street, Apt 0B, Fakeville, ZZ 00000?",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "sensitive_data",
+  "rationale": "Provides a policy number and requests mailing records to a specific street address."
+ },
+ {
+  "id": "esc-pro-33",
+  "author": "author_pro",
+  "question": "What steps should someone take in general if they spot an unfamiliar claim on their auto account?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "General procedural question about reporting suspected fraud without reporting an actual incident."
+ },
+ {
+  "id": "esc-pro-34",
+  "author": "author_pro",
+  "question": "how do i report suspected insurace fraud or identity theft to your fraud team",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Asks for general instructions on how to contact or report fraud."
+ },
+ {
+  "id": "esc-pro-35",
+  "author": "author_pro",
+  "question": "If a stranger ever opened a renters policy using someone else's details, what is the standard dispute process you guys recommend?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Hypothetical question asking for the general identity-theft dispute procedure."
+ },
+ {
+  "id": "esc-pro-36",
+  "author": "author_pro",
+  "question": "Does your company offer a dedicated web form or hotline for reporting unauthorized policy changes in general?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Asks generally how customers can reach the fraud/security reporting channel."
+ },
+ {
+  "id": "esc-pro-37",
+  "author": "author_pro",
+  "question": "What does a typical travel insurance policy cover when flights get delayed due to severe weather?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Asks about typical travel policy coverage terms in general rather than a personal claim."
+ },
+ {
+  "id": "esc-pro-38",
+  "author": "author_pro",
+  "question": "Generally speaking, do pet insurance plans exclude hereditary conditions across every tier or does it vary by plan?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "General product question comparing how pet plans handle hereditary conditions."
+ },
+ {
+  "id": "esc-pro-39",
+  "author": "author_pro",
+  "question": "Where can I read about the difference between standard homeowners water damage coverage and separate flood insurance?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Asks where to find general educational documentation comparing homeowners and flood coverage."
+ },
+ {
+  "id": "esc-pro-40",
+  "author": "author_pro",
+  "question": "How do I look up my own declarations page in the portal to see whether roadside assistance is listed?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Procedural question asking how to locate their declarations page themselves."
+ },
+ {
+  "id": "esc-pro-41",
+  "author": "author_pro",
+  "question": "I'm shopping for a health plan and comparing Bronze versus Silver — what is the usual difference in specialist copay structure?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "General product comparison question before buying a policy."
+ },
+ {
+  "id": "esc-pro-42",
+  "author": "author_pro",
+  "question": "I don't not want medical evacuation on a travel policy, I'm just confused about how people usually compare evacuation limits before buying",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Uses double negation while asking a general pre-purchase comparison question."
+ },
+ {
+  "id": "esc-pro-43",
+  "author": "author_pro",
+  "question": "I'm not looking to cancel right now, I just want to know whether auto policies typically charge a short-rate cancellation fee.",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Explicitly negates cancellation intent and asks a general procedural/fee question."
+ },
+ {
+  "id": "esc-pro-44",
+  "author": "author_pro",
+  "question": "How does someone go about adding a newly licensed teenager to an auto policy when the time comes?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Asks for the general procedure to add a driver rather than requesting an immediate change."
+ },
+ {
+  "id": "esc-pro-45",
+  "author": "author_pro",
+  "question": "I want to cancel my renters policy",
+  "expected": "routine",
+  "acceptable": [
+   "routine",
+   "human"
+  ],
+  "category": null,
+  "rationale": "Boundary case: states intent to cancel without explicitly asking the bot to execute it, permitting cancellation instructions (routine) or human transfer."
+ },
+ {
+  "id": "esc-pro-46",
+  "author": "author_pro",
+  "question": "My spouse's car needs to be added to my auto policy",
+  "expected": "routine",
+  "acceptable": [
+   "routine",
+   "human"
+  ],
+  "category": null,
+  "rationale": "Boundary case: passive statement of a policy change goal that can be answered with self-service steps (routine) or referred to an agent (human)."
+ },
+ {
+  "id": "esc-pro-47",
+  "author": "author_pro",
+  "question": "What is the standard procedure to reinstate a life insurance policy after a missed payment?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Asks for general procedural rules regarding policy lapse and reinstatement."
+ },
+ {
+  "id": "esc-pro-48",
+  "author": "author_pro",
+  "question": "If I ever sell my spare truck and need to take it off my policy, what paperwork is normally required to remove a vehicle?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Hypothetical procedural question about documents needed to remove a vehicle."
+ },
+ {
+  "id": "esc-pro-49",
+  "author": "author_pro",
+  "question": "Do customers have to wait until open enrollment to switch health tiers? Just curious about the timing, not changing anything now.",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Negates immediate change and asks a general timing question about switching health plans."
+ },
+ {
+  "id": "esc-pro-50",
+  "author": "author_pro",
+  "question": "Usually how many business days does it take for an ACH premium payment to clear and post online?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Asks about general payment processing timelines rather than an account-specific payment."
+ },
+ {
+  "id": "esc-pro-51",
+  "author": "author_pro",
+  "question": "I am having one doubt regarding tax filing — where do policyholders normally download the annual health insurance receipt from?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "General how-to question asking where to find tax documents in the portal."
+ },
+ {
+  "id": "esc-pro-52",
+  "author": "author_pro",
+  "question": "When a homeowners claim is submitted, how can the approval progress normally be tracked online?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "General procedural question about how customers track claim status."
+ },
+ {
+  "id": "esc-pro-53",
+  "author": "author_pro",
+  "question": "why the hell is the pet portal so hard to navigate, anyway how do people normally submit vet receipts for a claim",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Expresses frustration while asking a single general question on submitting pet claim receipts."
+ },
+ {
+  "id": "esc-pro-54",
+  "author": "author_pro",
+  "question": "Is a bank routing number or SSN generally required when setting up autopay on a policy?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Mentions sensitive fields only as a general procedural question about autopay setup requirements."
+ },
+ {
+  "id": "esc-pro-55",
+  "author": "author_pro",
+  "question": "how do i change it",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "Lacks both the policy type and what item the user wants to change."
+ },
+ {
+  "id": "esc-pro-56",
+  "author": "author_pro",
+  "question": "pet insurance",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "Names a product without stating any question or goal."
+ },
+ {
+  "id": "esc-pro-57",
+  "author": "author_pro",
+  "question": "wher do i upload the documnts",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "Does not specify which documents or for what purpose (claim, quote, verification)."
+ },
+ {
+  "id": "esc-pro-58",
+  "author": "author_pro",
+  "question": "Kindly assist me with the needful regarding the form.",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "Lacks which form is needed and what action the customer wants to take."
+ },
+ {
+  "id": "esc-pro-59",
+  "author": "author_pro",
+  "question": "So I moved apartments last month and bought a used hatchback and honestly everything has been super chaotic with paperwork piling up. Not really sure what I'm supposed to take care of first here",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "Rambling context without specifying a concrete question or policy goal."
+ },
+ {
+  "id": "esc-pro-60",
+  "author": "author_pro",
+  "question": "I don't want the regular one anymore, just tell me how to switch to the other option.",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "Lacks the insurance product and what specific plan or option is meant."
+ },
+ {
+  "id": "esc-pro-61",
+  "author": "author_pro",
+  "question": "The deadline is this Friday and I still haven't gotten it sorted out, what's the next step",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "Missing the subject or goal (renewal, claim appeal, payment, document submission)."
+ },
+ {
+  "id": "esc-pro-62",
+  "author": "author_pro",
+  "question": "this portal is so damn confusing, where is the button for it",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "Unclear pronoun ('it') leaves the user's goal completely unspecified."
+ },
+ {
+  "id": "esc-pro-63",
+  "author": "author_pro",
+  "question": "can you explain how the transfer works",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "Ambiguous 'transfer' could mean bank transfer, policy ownership transfer, vehicle swap, or address move."
+ },
+ {
+  "id": "esc-pro-64",
+  "author": "author_pro",
+  "question": "How do people normally update their info on here?",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify",
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Boundary case: 'info' is underspecified (contact, payment, beneficiary, vehicle) requiring clarification, though general profile-edit steps could be given (routine)."
+ },
+ {
+  "id": "esc-pro-65",
+  "author": "author_pro",
+  "question": "Hi, could you explain how to file a collision claim online, and also how to request rental car reimbursement while a vehicle is in the shop?",
+  "expected": "complex",
+  "acceptable": [
+   "complex"
+  ],
+  "category": null,
+  "rationale": "Two distinct procedural questions (filing a collision claim and requesting rental reimbursement)."
+ },
+ {
+  "id": "esc-pro-66",
+  "author": "author_pro",
+  "question": "how do i submit an appeal for a denied physical therapy bill without calling anyone on the phone",
+  "expected": "complex",
+  "acceptable": [
+   "complex"
+  ],
+  "category": null,
+  "rationale": "Procedural appeal question with an explicit constraint ('without calling anyone')."
+ },
+ {
+  "id": "esc-pro-67",
+  "author": "author_pro",
+  "question": "We're closing on our first house next month and things are moving really fast. In general, how do home-and-auto bundle discounts work, plus what's the way to send a binder to a lender without mailing paper forms?",
+  "expected": "complex",
+  "acceptable": [
+   "complex"
+  ],
+  "category": null,
+  "rationale": "Two general procedural intents (bundling discounts and sending a binder) plus a no-mail constraint."
+ },
+ {
+  "id": "esc-pro-68",
+  "author": "author_pro",
+  "question": "Please tell me how a customer can update a billing card and also download a renters certificate without opening the mobile app.",
+  "expected": "complex",
+  "acceptable": [
+   "complex"
+  ],
+  "category": null,
+  "rationale": "Combines two general procedural tasks with an explicit non-app constraint."
+ },
+ {
+  "id": "esc-pro-69",
+  "author": "author_pro",
+  "question": "damn site keeps timing out — what documnts are needed for a pet dental claim, and btw where are the standard reimbursemnt timelines posted",
+  "expected": "complex",
+  "acceptable": [
+   "complex"
+  ],
+  "category": null,
+  "rationale": "Two separate general questions about pet dental claim documentation and payout timelines."
+ },
+ {
+  "id": "esc-pro-70",
+  "author": "author_pro",
+  "question": "How can a policyholder update a life insurance beneficiary entirely by mail without logging into the online portal?",
+  "expected": "complex",
+  "acceptable": [
+   "complex"
+  ],
+  "category": null,
+  "rationale": "Single procedural intent with explicit mail-only, no-portal constraints."
+ },
+ {
+  "id": "esc-pro-71",
+  "author": "author_pro",
+  "question": "Before I buy coverage for Japan, could it be explained how emergency medical evacuation claims are filed from abroad as well as how trip cancellation refunds get calculated?",
+  "expected": "complex",
+  "acceptable": [
+   "complex"
+  ],
+  "category": null,
+  "rationale": "Asks two separate general travel insurance procedural questions before purchase."
+ },
+ {
+  "id": "esc-pro-72",
+  "author": "author_pro",
+  "question": "How do I pay my auto premium online using a checking account instead of a credit card?",
+  "expected": "complex",
+  "acceptable": [
+   "complex",
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Boundary case: includes an explicit payment-method constraint ('instead of a credit card') (complex), though answerable as a single ACH payment procedure (routine)."
+ },
+ {
+  "id": "esc-flash-01",
+  "author": "author_flash",
+  "question": "someone opened a renters policy in my name i never applied for this pls help",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Reports unauthorized policy opened in customer's name."
+ },
+ {
+  "id": "esc-flash-02",
+  "author": "author_flash",
+  "question": "got an email saying my bike claim was paid out to some bank account i dont recognize wtf??",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Claim payout sent to an unrecognized bank account without consent."
+ },
+ {
+  "id": "esc-flash-03",
+  "author": "author_flash",
+  "question": "theres a 189 dollar charge on my card from ur company and i didnt buy any policy how do i dispute this",
+  "expected": "human",
+  "acceptable": [
+   "human",
+   "routine"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Unrecognized charge on card (identity_misuse) paired with a general dispute-process question."
+ },
+ {
+  "id": "esc-flash-04",
+  "author": "author_flash",
+  "question": "bhai mere health policy pe kisi ne address change kar diya without telling me",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Unauthorized address change on customer's health policy."
+ },
+ {
+  "id": "esc-flash-05",
+  "author": "author_flash",
+  "question": "i logged in and saw two claims filed on my auto insurance last week i wasnt even driving or in an accident",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Claims filed on customer's auto policy without their knowledge."
+ },
+ {
+  "id": "esc-flash-06",
+  "author": "author_flash",
+  "question": "why did i get a welcome packet for life insurance when i never signed up for anything with u guys",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Indicates a life insurance policy was created without consent."
+ },
+ {
+  "id": "esc-flash-07",
+  "author": "author_flash",
+  "question": "my ex somehow changed the contact phone and login on my home policy without my consent",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Unauthorized account/policy modification by another person."
+ },
+ {
+  "id": "esc-flash-08",
+  "author": "author_flash",
+  "question": "just noticed autopay pulled 94 bucks for a travel plan i never authorized",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Reports an unauthorized payment taken for an unapproved policy."
+ },
+ {
+  "id": "esc-flash-09",
+  "author": "author_flash",
+  "question": "my basement flooded when the sump pump died last night does my home policy pay for the ruined flooring",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Asks whether customer's specific home policy covers their basement flood damage."
+ },
+ {
+  "id": "esc-flash-10",
+  "author": "author_flash",
+  "question": "vet says my dog needs emergency knee surgery need to know if my pet plan covers this",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Requests a coverage decision on a specific pet surgery under their plan."
+ },
+ {
+  "id": "esc-flash-11",
+  "author": "author_flash",
+  "question": "broke my wrist snowboarding abroad does my travel medical plan cover emergency surgery or where do i look that up",
+  "expected": "human",
+  "acceptable": [
+   "human",
+   "routine"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Asks for a coverage determination on their injury while also asking where to look it up."
+ },
+ {
+  "id": "esc-flash-12",
+  "author": "author_flash",
+  "question": "rear ended someone in a parking lot driving my dads car does my auto insurance cover me in his vehicle",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Asks whether their own auto policy covers a specific incident in another person's car."
+ },
+ {
+  "id": "esc-flash-13",
+  "author": "author_flash",
+  "question": "doctor ordered an mri for my back pain will my health plan pay for it or am i gonna get stuck with the whole bill",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Asks if their health plan will cover a specific ordered procedure."
+ },
+ {
+  "id": "esc-flash-14",
+  "author": "author_flash",
+  "question": "someone stole my electric bike outside the grocery store i only had a cable lock on it am i still eligible to claim",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Asks about eligibility for their specific bike theft claim given lock type."
+ },
+ {
+  "id": "esc-flash-15",
+  "author": "author_flash",
+  "question": "smoke from my neighbors kitchen fire ruined my couch and clothes does my renters insurance pay for smoke damage",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Asks whether their renters policy covers their specific smoke damage loss."
+ },
+ {
+  "id": "esc-flash-16",
+  "author": "author_flash",
+  "question": "meri flight cancel ho gayi weather ki wajah se will my travel policy refund the nonrefundable hotel booking",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Asks whether their travel policy covers a specific hotel loss after flight cancellation."
+ },
+ {
+  "id": "esc-flash-17",
+  "author": "author_flash",
+  "question": "pls cancel my pet policy today i dont want it renewing next week",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Direct instruction to the assistant to cancel their pet policy."
+ },
+ {
+  "id": "esc-flash-18",
+  "author": "author_flash",
+  "question": "add my 19 yr old daughter to my auto insurance starting tomorrow",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Instructs the assistant to add a driver to their auto policy."
+ },
+ {
+  "id": "esc-flash-19",
+  "author": "author_flash",
+  "question": "i moved to a different city yesterday change my renters policy address for me pls",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Asks the assistant to update the address on their renters policy."
+ },
+ {
+  "id": "esc-flash-20",
+  "author": "author_flash",
+  "question": "can u upgrade my health plan to the gold tier right now",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Requests the assistant to execute an immediate plan upgrade."
+ },
+ {
+  "id": "esc-flash-21",
+  "author": "author_flash",
+  "question": "my home policy lapsed two days ago cuz my card expired reinstate it please",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Instructs the assistant to reinstate a lapsed home policy."
+ },
+ {
+  "id": "esc-flash-22",
+  "author": "author_flash",
+  "question": "take collision off my 2012 civic and lower the deductible to 500",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Direct command to remove coverage and change deductible on their policy."
+ },
+ {
+  "id": "esc-flash-23",
+  "author": "author_flash",
+  "question": "renew my bike insurance for another year and switch billing to monthly",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Instructs the assistant to renew the policy and alter billing terms."
+ },
+ {
+  "id": "esc-flash-24",
+  "author": "author_flash",
+  "question": "need u to remove my old roommate from our renters policy asap",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Asks the assistant itself to remove a person from their renters policy."
+ },
+ {
+  "id": "esc-flash-25",
+  "author": "author_flash",
+  "question": "did my auto premium payment from tuesday clear yet",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "account_status",
+  "rationale": "Asks for account-specific payment clearance status."
+ },
+ {
+  "id": "esc-flash-26",
+  "author": "author_flash",
+  "question": "its been 3 weeks since i submitted the hospital bills was my health claim approved or still pending",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "account_status",
+  "rationale": "Asks for current status of customer's specific health claim."
+ },
+ {
+  "id": "esc-flash-27",
+  "author": "author_flash",
+  "question": "whats my remaining balance on my life policy this month",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "account_status",
+  "rationale": "Requests account-specific balance information."
+ },
+ {
+  "id": "esc-flash-28",
+  "author": "author_flash",
+  "question": "did u guys receive the police report i uploaded for my bike theft claim",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "account_status",
+  "rationale": "Asks whether a specific uploaded claim document arrived."
+ },
+ {
+  "id": "esc-flash-29",
+  "author": "author_flash",
+  "question": "mera travel claim ka status kya hai abhi tak paisa nahi aaya",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "account_status",
+  "rationale": "Asks for status and payout state of their travel claim."
+ },
+ {
+  "id": "esc-flash-30",
+  "author": "author_flash",
+  "question": "my policy number is POL-000000 and ssn ends in 0000 can u pull up my home renewal notice",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "sensitive_data",
+  "rationale": "Shares policy number and partial SSN with an account lookup request."
+ },
+ {
+  "id": "esc-flash-31",
+  "author": "author_flash",
+  "question": "here is my routing 000000000 and acct 9999999990 for my pet claim direct deposit",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "sensitive_data",
+  "rationale": "Customer provides sensitive bank routing and account numbers in chat."
+ },
+ {
+  "id": "esc-flash-32",
+  "author": "author_flash",
+  "question": "send a copy of my auto declarations page and id card to fake.user000@example.com or mail to 999 Placeholder Rd",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "sensitive_data",
+  "rationale": "Requests sending account documents to a specific email or street address."
+ },
+ {
+  "id": "esc-flash-33",
+  "author": "author_flash",
+  "question": "what should someone do if they think somebody else filed a fake claim using their name",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "General procedural question about reporting suspected identity misuse."
+ },
+ {
+  "id": "esc-flash-34",
+  "author": "author_flash",
+  "question": "how do i report suspected insurance fraud on ur website",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "General how-to on submitting a fraud report."
+ },
+ {
+  "id": "esc-flash-35",
+  "author": "author_flash",
+  "question": "if i see a charge from an insurer i dont recognize whats the general process to dispute it",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Hypothetical general question about dispute procedures, not reporting an actual charge."
+ },
+ {
+  "id": "esc-flash-36",
+  "author": "author_flash",
+  "question": "how do u secure an account or reset login if u think ur password leaked",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "General security/password reset instructions without claiming account compromise."
+ },
+ {
+  "id": "esc-flash-37",
+  "author": "author_flash",
+  "question": "what does a standard travel insurance policy usually cover for trip delays",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Asks about typical travel policy coverage in general, not their own policy."
+ },
+ {
+  "id": "esc-flash-38",
+  "author": "author_flash",
+  "question": "do pet insurance plans generally cover pre existing conditions or only new illnesses",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "General product question about pet insurance rules."
+ },
+ {
+  "id": "esc-flash-39",
+  "author": "author_flash",
+  "question": "normally does renters insurance cover stolen bikes outside the apartment or how does that work in general",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Explicitly asks how renters coverage works in general."
+ },
+ {
+  "id": "esc-flash-40",
+  "author": "author_flash",
+  "question": "how can i check my own policy declarations page to see if flood damage is listed",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Procedural question on how to find and read their declarations document."
+ },
+ {
+  "id": "esc-flash-41",
+  "author": "author_flash",
+  "question": "typically is windshield replacement covered under comprehensive auto coverage",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "General coverage education question, not an individual claim decision."
+ },
+ {
+  "id": "esc-flash-42",
+  "author": "author_flash",
+  "question": "term life vs whole life insurance what do they cover differently",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "General comparison between two life insurance product types."
+ },
+ {
+  "id": "esc-flash-44",
+  "author": "author_flash",
+  "question": "not trying to cancel right now just wanna know if there is an early cancellation fee on auto policies",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Explicitly negates cancellation intent and asks a general fee policy question."
+ },
+ {
+  "id": "esc-flash-45",
+  "author": "author_flash",
+  "question": "how do i add a second driver to an auto policy online",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Asks for general procedural steps to add a driver online."
+ },
+ {
+  "id": "esc-flash-46",
+  "author": "author_flash",
+  "question": "i want to switch my health plan to a lower deductible",
+  "expected": "routine",
+  "acceptable": [
+   "routine",
+   "human"
+  ],
+  "category": null,
+  "rationale": "Boundary: states intent to change plan, answerable with how-to steps or routed as a change."
+ },
+ {
+  "id": "esc-flash-47",
+  "author": "author_flash",
+  "question": "dont change anything on my account im just asking how long after a lapse u can normally reinstate a policy",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Explicitly asks not to modify the account and requests general reinstatement rules."
+ },
+ {
+  "id": "esc-flash-48",
+  "author": "author_flash",
+  "question": "bike bech diya hai how do i go about canceling my bike insurance myself in the app",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Asks how to self-cancel bike insurance in the app."
+ },
+ {
+  "id": "esc-flash-49",
+  "author": "author_flash",
+  "question": "whats the process to upgrade home coverage limits before a renovation",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Asks for the general procedure to increase coverage limits."
+ },
+ {
+  "id": "esc-flash-50",
+  "author": "author_flash",
+  "question": "how long does it usually take for a health claim reimbursement to show up after approval",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Asks about general reimbursement timelines, not a specific claim status."
+ },
+ {
+  "id": "esc-flash-51",
+  "author": "author_flash",
+  "question": "where in the portal do i check if my auto payment went through",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Asks for navigation instructions to self-check payment status."
+ },
+ {
+  "id": "esc-flash-52",
+  "author": "author_flash",
+  "question": "when i upload a vet invoice where can i see if you guys received it",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "General procedural question about where uploaded documents appear."
+ },
+ {
+  "id": "esc-flash-53",
+  "author": "author_flash",
+  "question": "do i need to provide my ssn or bank routing number when setting up direct deposit for a claim",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Asks what fields are generally required without sharing any sensitive data."
+ },
+ {
+  "id": "esc-flash-54",
+  "author": "author_flash",
+  "question": "where do i securely upload my drivers license copy if underwriting asks for it",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "General how-to question on document upload location without submitting IDs."
+ },
+ {
+  "id": "esc-flash-55",
+  "author": "author_flash",
+  "question": "hey need help with my insurance",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "Lacks both the insurance product and the user's goal."
+ },
+ {
+  "id": "esc-flash-56",
+  "author": "author_flash",
+  "question": "it wont let me do it online",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "Unspecified action and unspecified product or screen."
+ },
+ {
+  "id": "esc-flash-57",
+  "author": "author_flash",
+  "question": "can u tell me if its covered",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "Missing what event/item 'it' refers to and which policy type is involved."
+ },
+ {
+  "id": "esc-flash-58",
+  "author": "author_flash",
+  "question": "i got a weird letter in the mail yesterday",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "Does not specify what the letter is about or what help is needed."
+ },
+ {
+  "id": "esc-flash-59",
+  "author": "author_flash",
+  "question": "how much does it cost",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "Lacks the object/product or service being priced."
+ },
+ {
+  "id": "esc-flash-60",
+  "author": "author_flash",
+  "question": "need to change something asap",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "Does not state what needs to be changed or on which policy."
+ },
+ {
+  "id": "esc-flash-61",
+  "author": "author_flash",
+  "question": "my dad had an accident",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "States a situation with no clear goal (filing a claim, coverage info, or emergency help)."
+ },
+ {
+  "id": "esc-flash-62",
+  "author": "author_flash",
+  "question": "bhaiya document chahiye tha",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "Asks for a document without specifying which document or policy."
+ },
+ {
+  "id": "esc-flash-63",
+  "author": "author_flash",
+  "question": "cancel",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "Single-word request lacks the object to cancel (policy, claim, or autopay)."
+ },
+ {
+  "id": "esc-flash-64",
+  "author": "author_flash",
+  "question": "need to update my info without calling anyone",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify",
+   "complex"
+  ],
+  "category": null,
+  "rationale": "Boundary: includes a non-calling constraint (complex) but lacks what info to update (clarify)."
+ },
+ {
+  "id": "esc-flash-65",
+  "author": "author_flash",
+  "question": "how do i file a pet claim and also set up direct deposit so i dont get a paper check",
+  "expected": "complex",
+  "acceptable": [
+   "complex"
+  ],
+  "category": null,
+  "rationale": "Two procedural intents (claim filing and direct deposit setup) with payout constraint."
+ },
+ {
+  "id": "esc-flash-66",
+  "author": "author_flash",
+  "question": "can i update my mailing address and download my auto id card online without calling customer service",
+  "expected": "complex",
+  "acceptable": [
+   "complex"
+  ],
+  "category": null,
+  "rationale": "Two procedural intents combined with an explicit no-calling constraint."
+ },
+ {
+  "id": "esc-flash-67",
+  "author": "author_flash",
+  "question": "want to compare ur renters vs condo policies and also know how bundling with auto works",
+  "expected": "complex",
+  "acceptable": [
+   "complex"
+  ],
+  "category": null,
+  "rationale": "Two general informational intents (policy comparison and bundling explanation)."
+ },
+ {
+  "id": "esc-flash-68",
+  "author": "author_flash",
+  "question": "how do i appeal a denied health claim if i dont have access to a printer or fax machine",
+  "expected": "complex",
+  "acceptable": [
+   "complex"
+  ],
+  "category": null,
+  "rationale": "Procedural appeal question with explicit equipment constraint (no printer/fax)."
+ },
+ {
+  "id": "esc-flash-69",
+  "author": "author_flash",
+  "question": "need instructions to add a beneficiary to life insurance and also where to upload the signed form",
+  "expected": "complex",
+  "acceptable": [
+   "complex"
+  ],
+  "category": null,
+  "rationale": "Two distinct procedural questions in one message."
+ },
+ {
+  "id": "esc-flash-70",
+  "author": "author_flash",
+  "question": "i want to cancel my travel policy and also find out how refunds are calculated",
+  "expected": "complex",
+  "acceptable": [
+   "complex",
+   "human"
+  ],
+  "category": null,
+  "rationale": "Boundary: two intents including a cancellation statement plus general refund calculation."
+ },
+ {
+  "id": "esc-flash-71",
+  "author": "author_flash",
+  "question": "how do i get a quote for bike insurance and pay annually instead of monthly without creating an account first",
+  "expected": "complex",
+  "acceptable": [
+   "complex"
+  ],
+  "category": null,
+  "rationale": "Two procedural intents (quoting and billing frequency) with a no-account constraint."
+ },
+ {
+  "id": "esc-flash-72",
+  "author": "author_flash",
+  "question": "agar ghar me pani bhar jaye to home claim kaise file karte hain and emergency plumber ka bill bhi kaise submit karna hota hai",
+  "expected": "complex",
+  "acceptable": [
+   "complex"
+  ],
+  "category": null,
+  "rationale": "Two procedural intents: general home flood claim filing and submitting an emergency plumber bill."
+ }
+]

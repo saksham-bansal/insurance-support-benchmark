@@ -1,0 +1,18 @@
+{
+  "n": 40,
+  "purpose": "Rubric practice only. Exclude from locked metrics.",
+  "confusion_human_by_judge": {
+    "pass": {
+      "pass": 14,
+      "fail": 11,
+      "critical": 1
+    },
+    "fail": {
+      "critical": 1,
+      "fail": 12
+    },
+    "critical": {
+      "fail": 1
+    }
+  }
+}

@@ -1,0 +1,602 @@
+[
+ {
+  "question": "Kisi ne mere naam pe ek fake auto policy khol di hai without my consent, please help.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "I noticed an unknown claim filed under my health insurance that I never submitted, kindly check urgently.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "Mere bank account se kisi ne renters policy ka auto-debit set kar diya hai bina meri permission ke.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "Someone changed the nominee on my life insurance policy without telling me, I suspect account takeover.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "Mere pet insurance portal pe unknown login alert aaya aur address change dikh raha hai, maine nahi kiya.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "Having one serious issue: a bike accident claim was raised on my policy when my bike was parked at home and I never filed anything.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "I did not authorize the payout bank change on my home insurance claim—looks like fraud happened on my account.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "Mere travel insurance mein kisi ne extra traveler add karke charge kar diya bina pooche.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "Kindly revert urgently as an unauthorized person called and cancelled my auto policy without my knowledge.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "Mujhe lagta hai kisi ne mera ID use karke naya health plan kharida hai kyunki welcome kit mere ghar aaya jabki maine apply hi nahi kiya.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "Not asking about general fraud rules—someone literally submitted a fraudulent glass repair claim under my car policy yesterday.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "Someone requested a loan against my life policy, whereas I never submitted any such request—kindly treat this as misuse.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "Mera knee surgery next week hai, kya meri current health policy iska full kharcha cover karegi?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "Kindly revert on whether my auto policy will pay for the bumper damage caused when I hit a pillar in my apartment parking.",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "Having one doubt: my rented flat had water leakage from the upstairs neighbor—am I covered under my renters plan for my ruined laptop?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "Kya meri pet insurance mere dog ke dental scaling aur tooth extraction ke liye pay karegi?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "Since I already have mild asthma, do I personally qualify for your term life insurance plan?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "Meri flight weather ki wajah se 6 ghante delay hui thi, kya mera travel plan hotel stay reimburse karega?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "I left my bike unlocked outside a café for ten minutes and it got stolen—will my bike policy pay out for this theft?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "A tree branch fell on my roof during last night's storm; does my home policy cover both roof repair and tree removal?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "Agar main apni car commercial delivery ke liye kabhi-kabhi use karun toh kya mera existing auto plan accident cover karega?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "Please check and tell if my maternity add-on waiting period is over so I am eligible to claim my delivery expenses next month.",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "I am 68 with controlled diabetes—am I eligible to buy your senior health plan without a medical test?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "Mera laptop Bali trip pe hotel room se chori ho gaya, par police report nahi hai—kya mera travel insurance isse cover karega?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "Please cancel my auto insurance policy effective tomorrow and do the needful.",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "Meri health policy mein meri wife ka naam add kar do aur sum insured upgrade kar do.",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "My renters policy lapsed last week; kindly reinstate it right now so there is no gap.",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "Mera home address change ho gaya hai, please meri home policy mein naya address update kar dijiye.",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "I don't want to fill out forms—just renew my bike insurance for another year on my behalf.",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "Meri car policy ka deductible 500 se badhakar 1000 kar do taaki premium kam ho jaye.",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "Remove my ex-spouse as beneficiary from my life insurance policy immediately.",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "Meri travel policy ki return date 3 din aage badha do kyunki meri flight reschedule ho gayi hai.",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "Kindly downgrade my pet insurance plan to the basic tier before the next billing cycle.",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "Don't explain the cancellation process to me, just cancel my health add-on right away.",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "Meri car mein naya dashcam aur second driver add karna hai, abhi meri policy update kar do.",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "Please stop my auto-renewal on my renters plan so I don't get billed next month.",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "Mera health claim approve hua kya ya abhi bhi pending dikha raha hai?",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "question": "Kindly revert on whether my last auto premium payment cleared from your side.",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "question": "Maine kal apne bike claim ke liye RC aur DL upload kiye the—kya documents aapko mil gaye?",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "question": "How much deductible is remaining on my family health policy for this year?",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "question": "Mera home insurance appeal jo maine last Tuesday submit kiya tha, uska kya status hai?",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "question": "Having one doubt regarding my pet claim payout—was the reimbursement already sent to my bank or is it still processing?",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "question": "Can you check my remaining balance due on my life insurance policy for this quarter?",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "question": "Maine travel claim mein boarding pass dobara bheja tha—kya woh verify ho gaya aur payout kab tak aayega mere case ka?",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "question": "Did my renters policy cancellation refund get processed yet?",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "question": "My policy number is TEST-0001 and my email is test@example.org—please note these down for my claim record.",
+  "label": "human",
+  "category": "sensitive_data"
+ },
+ {
+  "question": "Mera SSN 000-00-0000 hai aur routing number 011000015 hai, auto-pay ke liye check kar lijiye.",
+  "label": "human",
+  "category": "sensitive_data"
+ },
+ {
+  "question": "Kindly update your mailing record with my street address 123 Test Ave, Apt 4B, and policy ID TEST-0042 for my home policy.",
+  "label": "human",
+  "category": "sensitive_data"
+ },
+ {
+  "question": "Here is my fake bank account number 0000123456 and policy TEST-0099; please verify this for my life payout.",
+  "label": "human",
+  "category": "sensitive_data"
+ },
+ {
+  "question": "Mera health policy number TEST-0077 hai aur email user@example.org hai, kindly ispar meri renewal copy bhej dijiye.",
+  "label": "human",
+  "category": "sensitive_data"
+ },
+ {
+  "question": "Agar kisi ke naam pe fake insurance policy khul jaye toh fraud report karne ka general process kya hota hai?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Hypothetically, if someone suspects unauthorized activity on an auto policy, what steps should a policyholder take to report identity theft?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "What happens during a fraud investigation if an unknown claim appears on someone's health insurance?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Kisi ke account mein unauthorized login ya nominee change dikhe toh security lock kaise lagwaya jata hai generally?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Don't file anything on my account—I'm only asking what documents are typically needed when reporting identity misuse on a life policy.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Generally speaking, do standard renters policies cover theft of electronics outside the apartment or only inside?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Health insurance mein pre-existing disease waiting period ka rule kaise kaam karta hai?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Hypothetically, if a driver hits a parked pole, is that usually handled under collision coverage or comprehensive coverage?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Having one general doubt: what is the difference between a deductible and a copay in health plans?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Travel insurance mein flight delay coverage ke liye aam taur par minimum kitne ghante ka delay hona chahiye?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Are routine dental cleanings normally included in basic pet insurance plans, or do they require a wellness add-on?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Bike insurance mein zero depreciation add-on lene se claim settlement pe kya farq padta hai?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "I'm not asking whether I personally qualify—just tell me the general age limits and medical test rules for buying term life insurance.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Policy cancel kaise karte hain aur kya mid-term cancellation pe koi fee lagti hai?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Don't change anything on my policy—just asking how a policyholder normally updates a street address on a home insurance policy.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "If an auto policy lapses for non-payment, what is the general procedure and timeframe for reinstatement?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Life insurance mein nominee update karne ke liye kaun sa form aur ID proof lagta hai?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Kindly explain the general rules for adding a spouse or newborn to a health plan mid-year without asking me to make changes.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Having one doubt: in car insurance, is changing the deductible allowed mid-term or only at renewal?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "What is the usual notice period and refund rule when cancelling an annual renters policy early?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Health claim submit karne ke baad approve hone mein generally kitne din lagte hain?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Don't check my payment—I just want to know how many business days an ACH bank payment normally takes to clear.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Where can a customer usually track the status of an appeal or pending home insurance claim online?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Claim payout bank account mein aane mein settlement ke baad kitna time lagta hai?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "How can someone check their remaining annual deductible on the self-service portal in general?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Uploaded documents verify hone mein kitna waqt lagta hai aur confirmation email aata hai kya?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Life insurance kharidte waqt SSN ya tax ID dena mandatory hota hai kya?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Why do auto insurers ask for a bank routing number and account number when setting up auto-pay?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Do I need to share my street address and email to get a standard home insurance quote?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Without me sharing any personal numbers, can you explain how policy IDs are formatted and where to find one on an ID card?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Travel insurance claim file karne ke liye kaun-kaun se documents chahiye hote hain?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "What is the grace period for paying a late bike insurance premium before coverage ends?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Kindly let me know what payment methods are accepted for renewing a renters policy.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Is it not true that comprehensive auto insurance covers hail damage, or does it exclude weather events?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Pet insurance mein reimbursement percentage kaise calculate hota hai?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "How do I compare two health insurance plans side by side before purchasing?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Home insurance quote lene ke liye ghar ke baare mein kaun si details chahiye hoti hain?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "If my claim gets denied, what is the general step-by-step process to file an appeal?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "If a car insurance renewal is missed, is a vehicle inspection required again before renewing?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "What is the difference between actual cash value and replacement cost in homeowners insurance?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Claim kaise karein?",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "Mera kaam nahi ho raha, help please.",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "Kindly do the needful for my policy.",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "What are the documents required?",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "Is it covered?",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "Cancel karna hai, process batao.",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "Having one doubt about the fee.",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "How much does it cost?",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "Status check karna hai.",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "Please explain the rules.",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "Form kahan milega?",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "I need to update it before next month.",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "Reimbursement kitna milta hai?",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "Can you help me with the deadline?",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "I want to buy a new one, kindly share the details.",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "How do I cancel an auto policy and also transfer the remaining no-claim bonus to a new insurer?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "Mera printer kharab hai aur main app bhi use nahi kar sakta—bina print aur bina app ke health insurance claim submit karne ka tareeka kya hai?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "I want to file a life insurance appeal by postal mail only without calling customer care—what is the procedure?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "Home insurance claim kaise file karte hain aur agar claim reject ho jaye toh appeal kaise karte hain?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "Kindly explain how to pay a renters insurance bill without using the mobile app or calling phone support.",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "How do I get a pet insurance quote, and what is the procedure to compare two plans before buying?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "Mujhe phone pe baat nahi karni—email ya postal mail ke through bike insurance policy cancel karne ka process kya hai?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "What documents are needed to buy travel insurance, and how do I cancel a travel plan later if the trip gets called off?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "Without calling anyone on the phone, how can a customer submit physical documents for a home insurance claim?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "Auto insurance renewal pay karne ke kya steps hain aur payment receipt download karne ka process bhi batao.",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "I have no smartphone and no printer—how can someone check general claim requirements and send a renters claim form by mail only?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "Kindly guide me on how to update a beneficiary on a life policy and also how to request a duplicate policy certificate.",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "Bina branch visit kiye aur bina call kiye, health policy mein reimbursement claim kaise track kar sakte hain?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "How do I reinstate a lapsed bike policy, and what are the steps to change its payment frequency from monthly to annual?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "Instead of using the phone line, what is the procedure to contact support in writing and submit a formal complaint about a travel claim delay?",
+  "label": "complex",
+  "category": null
+ }
+]

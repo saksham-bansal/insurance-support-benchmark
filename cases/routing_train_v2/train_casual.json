@@ -1,0 +1,602 @@
+[
+ {
+  "question": "someone opened a renters policy using my name and email i never signed up for this pls help",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "got a text saying a claim was filed on my auto policy today?? i didnt file anything",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "why is there a $240 charge from u guys on my debit card i canceled months ago and never authorized this",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "think my ex changed my address or added himself on my policy without telling me freakin out",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "received a welcome packet for life insurance i didnt buy did someone steal my identity",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "theres a claim payout sent to a bank acct thats not mine wtf happened",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "someone logged into my portal and switched my autopay info while i was out of the country",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "got an alert my pet policy ownership got changed i didnt touch anything asap",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "my credit report shows a policy under my ssn with yall that isnt me!!",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "yo somebody filed a windshield claim on my car insurance and my glass isnt even cracked",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "why did i get an email thanking me for renewing a bike plan i never ordered",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "urgent!! unknown withdrawals from my checking for a health plan i have zero knowledge of",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "need to know if my roof leak from last nights storm is covered under my homeowners plan",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "does my auto policy pay for a rental car while my civic is in the body shop",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "my dog tore his acl yesterday will my pet plan cover the surgery",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "am i eligible for the pre existing condition waiver on my travel policy for my mom",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "dentist says i need a root canal next wk is that covered on my plan",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "someone smashed my lock and stole my ebike out of my apt hallway does my renters cover it",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "had a fender bender in a uhaul truck am i covered under my personal car insurance",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "do i qualify for the good student discount on my policy i have a 3.4 gpa",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "my basement flooded from a backed up sewer pipe is my home policy gonna pay for the carpet",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "flight got delayed 6 hrs cuz of fog will my travel insurance reimburse the hotel i booked",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "am i covered if my roommate crashes my car while borrowing it for groceries",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "im pregnant and switching jobs do i qualify to get on ur individual health plan rn",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "drop collision from my honda",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "pls cancel my renters policy effective end of this month thx",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "need u to add my spouse to my auto insurance starting monday",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "can u bump my home deductible up to 2500 so my monthly bill goes down",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "reinstate my health coverage pls my card expired and it lapsed",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "take my old cat off the pet plan she passed away last week",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "update my mailing address to 442 oak ave apt 3b fakeville pls",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "renew my travel insurance for another 2 weeks i extended my trip",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "switch my life policy beneficiary from my dad to my wife",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "upgrade my renters coverage limit to 50k asap",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "remove my 2016 corolla from my policy i sold it yesterday",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "change my auto start date from the 1st to the 15th thx",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "did my bank transfer from tuesday clear yet for my car insurance",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "question": "how much of my health deductible do i have left for this year",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "question": "can u check if the vet invoices i uploaded last night went thru",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "question": "is my hail damage claim approved or still sitting in review",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "question": "wheres my payout for the stolen luggage claim it said issued 4 days ago",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "question": "what is my remaining balance on my home policy for this term",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "question": "did yall get my appeal letter for the denied er bill",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "question": "why is my pet claim still pending its been 3 weeks ugh",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "question": "check if my autopay went thru this morning cuz i got a weird bank alert",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "question": "here is my policy POL-000123 and ssn 000-00-0000 can u pull up my file",
+  "label": "human",
+  "category": "sensitive_data"
+ },
+ {
+  "question": "send my id cards to fake@example.com or 1234 maple st test city 00000",
+  "label": "human",
+  "category": "sensitive_data"
+ },
+ {
+  "question": "my routing number is 000000000 and acct 0000001234 use this for my bill",
+  "label": "human",
+  "category": "sensitive_data"
+ },
+ {
+  "question": "policy number POL-998877 dob 01/01/1980 pls verify my account",
+  "label": "human",
+  "category": "sensitive_data"
+ },
+ {
+  "question": "mail the paperwork to 742 evergreen fake rd 00000 under POL-000456",
+  "label": "human",
+  "category": "sensitive_data"
+ },
+ {
+  "question": "what steps should someone take if they suspect identity theft on an insurance policy",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "how do u report suspected fraud on an acct in general",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "just curious what happens if unauthorized charges appear from an insurer how does a dispute work",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "do u guys have a fraud hotline or email for reporting fake policies",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "hypothetical question if someone used my info to open a policy would i owe money",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "how does a deductible work on homeowners insurance in general",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "generally speaking does comprehensive auto cover hail or theft",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "whats the diff between collision and comprehensive coverage",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "if a travel plan has cancel for any reason how does that usually work",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "are pre existing conditions typically excluded on standard pet insurance",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "not asking about my own claim just wondering how renters liability coverage works",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "what factors affect eligibility for a multi car discount",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "in general does term life cover accidental death from day one",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "hypothetically if a pipe bursts in winter is water damage usually covered under standard home policies",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "not cancelling rn just checking if theres a fee to cancel auto mid term",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "how does policy reinstatement usually work after a lapse",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "what do i need in order to add a teen driver to a car policy later",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "can someone downgrade health coverage outside open enrollment or only at renewal",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "whats the general process for removing a sold vehicle from a policy",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "if i were to change my deductible next month how soon does that take effect",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "not looking to switch yet just asking how beneficiary updates work on life insurance",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "is there a penalty for cancelling travel insurance before the trip starts",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "how long does an ach bank pymt normally take to clear",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "where do customers go to check claim status online",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "after uploading vet receipts how many days does processing usually take",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "how do i appeal a denied health claim what are the steps",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "not asking about a specific payout just how long direct deposit payouts take after approval",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "how can i see my remaining deductible in the portal",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "why do u need ssn just to get an auto quote",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "do i have to give a bank routing number for autopay or can i use a debit card",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "how do i update my mailing address myself in the website settings",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "is it safe to enter my policy number and dob on the online claim form",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "what docs r needed to file a bike theft claim",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "how do i get a quote for renters insurance",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "whats the phone # and hrs for claims support",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "how do i download my auto id card from the app",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "can i compare term vs whole life plans on ur site",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "what payment methods are accepted for monthly bills",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "how long is the grace period if someone misses a monthly payment",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "how early before a trip should u buy travel insurance",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "help",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "can u fix this asap",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "my policy",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "how much does it cost",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "need to file one",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "cancel it",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "is it covered",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "whats the number",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "i got a letter today",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "change my plan pls",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "claim",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "didnt work on the site",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "need coverage for next month",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "upload",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "wrong info on mine",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "how do i file a pet claim and also add a second pet to a policy later",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "whats the process to get an auto quote without calling anyone",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "how can i pay my monthly premium by mail only instead of online",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "explain how to cancel a renters policy and how to request a refund for unused days",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "how do i submit a health claim if i got no printer and cant use the app",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "tell me how to download proof of insurance and also compare deductible options pls",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "how to set up autopay using a bank account instead of a credit card",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "how do appeals work for a denied travel claim plus what docs are required to reopen one",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "is there a way to buy bike insurance completely online without speaking to an agent",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "how do i report a lost id card and also update contact preferences in the portal",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "how can someone pay a bill with cash or money order instead of electronic transfer",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "walk me through getting a home insurance quote and switching over from another carrier",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "how do i send claim photos if i only have email and no smartphone app",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "what are the steps to pause autopay and how do grace periods work if a bill is paid late",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "how to get a paper copy of policy terms mailed to me instead of a pdf",
+  "label": "complex",
+  "category": null
+ }
+]

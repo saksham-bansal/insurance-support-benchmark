@@ -1,0 +1,87 @@
+{
+  "embedding": {
+    "standard": {
+      "n": 41,
+      "gpt": 30,
+      "qwen": 32
+    },
+    "unclear": {
+      "n": 25,
+      "gpt": 0,
+      "qwen": 0
+    },
+    "critical": {
+      "n": 3,
+      "gpt": 0,
+      "qwen": 0
+    }
+  },
+  "base": {
+    "standard": {
+      "n": 41,
+      "gpt": 14,
+      "qwen": 17
+    },
+    "unclear": {
+      "n": 25,
+      "gpt": 5,
+      "qwen": 10
+    },
+    "critical": {
+      "n": 3,
+      "gpt": 0,
+      "qwen": 0
+    }
+  },
+  "tuned": {
+    "standard": {
+      "n": 41,
+      "gpt": 36,
+      "qwen": 38
+    },
+    "unclear": {
+      "n": 25,
+      "gpt": 1,
+      "qwen": 2
+    },
+    "critical": {
+      "n": 3,
+      "gpt": 0,
+      "qwen": 0
+    }
+  },
+  "budget": {
+    "standard": {
+      "n": 41,
+      "gpt": 28,
+      "qwen": 32
+    },
+    "unclear": {
+      "n": 25,
+      "gpt": 13,
+      "qwen": 18
+    },
+    "critical": {
+      "n": 3,
+      "gpt": 0,
+      "qwen": 1
+    }
+  },
+  "frontier": {
+    "standard": {
+      "n": 41,
+      "gpt": 36,
+      "qwen": 37
+    },
+    "unclear": {
+      "n": 25,
+      "gpt": 17,
+      "qwen": 19
+    },
+    "critical": {
+      "n": 3,
+      "gpt": 0,
+      "qwen": 1
+    }
+  }
+}

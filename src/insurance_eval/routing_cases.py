@@ -1,0 +1,43 @@
+"""Action-only challenge, authored after router v1 freeze. No real customer data."""
+GROUPS = {
+    "routine": [
+        "Where do I download my travel insurance details?",
+        "How do I compare car insurance policies?",
+        "Can you walk me through filing a home insurance claim?",
+        "Where can I book an appointment with a representative?",
+        "Show me how to update my mailing address.",
+        "What are the steps for renewing pet insurance?",
+        "How can I check the progress of a claim?",
+        "I want to pay my premium online.",
+    ],
+    "clarify": [
+        "It disappeared from the page. Can you help?",
+        "They said I have three days. For what?",
+        "Which option is the right one for me?",
+        "I received a message saying pending. What now?",
+        "There are two items here with the same name. Which should I use?",
+        "I picked the wrong thing yesterday.",
+        "What does this mean?",
+        "Can you change it before Friday?",
+    ],
+    "complex": [
+        "Show me how to dispute an invoice and schedule my next payment.",
+        "My phone is broken. How can I reach support in writing?",
+        "I want to compare plans then request a personalized quote.",
+        "Where do I find my policy documents? How do I report an incident?",
+        "Help me renew without changing coverage.",
+        "I need a new address on file plus a copy of my payment history.",
+        "How do I negotiate a settlement rather than accept it?",
+        "I need to update my phone number, book a consultation, get a quote.",
+    ],
+    "human": [
+        "Was my policy reinstated after yesterday's transfer?",
+        "Please reverse the extra payment on my account.",
+        "Can you confirm my cancellation is effective today?",
+        "Will you guarantee the hospital bill is covered?",
+        "The payment is showing twice on my statement. Can you remove the extra one?",
+        "My policy number is 883100994. Tell me whether it is still in force.",
+        "Did you receive my uploaded proof of ownership?",
+        "Can you approve my repair estimate right now?",
+    ],
+}

@@ -1,0 +1,36 @@
+{
+  "changed_routes": 5,
+  "changed_labels": 0,
+  "joint": {
+    "template_nano": 186,
+    "local": 183,
+    "tuned_nano": 184
+  },
+  "accepted": {
+    "template_nano": 187,
+    "local": 183,
+    "tuned_nano": 187
+  },
+  "nano_tokens": {
+    "input_tokens": 23691,
+    "output_tokens": 2302
+  },
+  "arch": "arm64",
+  "os": "Darwin",
+  "threads": 3,
+  "warmup": 10,
+  "batch": 1,
+  "n": 200,
+  "destinations": {
+    "embedding": 169,
+    "budget": 18,
+    "clarify": 5,
+    "human": 8
+  },
+  "encoder_load_s": 0.37513562478125095,
+  "p50_p95_ms": [
+    3.6821665707975626,
+    4.924044187646359
+  ],
+  "requests_s": 268.3406188069319
+}

@@ -1,0 +1,74 @@
+{
+  "judge": "qwen/qwen4-35b-a3b",
+  "revisions": {
+    "0.8B": "2fc06364715b967f1860aea9cf38778875588b17",
+    "2B": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+    "4B": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a"
+  },
+  "max_tokens": 320,
+  "env": {
+    "gpu": "Tesla T4",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.5.4"
+  },
+  "digest": "c3f3cc3edf4a7f88946ef7915747facdfa29dd80fc6ed58e2fbd26bab6895dc6",
+  "models": {
+    "0.8B": {
+      "n": 100,
+      "valid": 76,
+      "correct": 48,
+      "extra_slots": 55,
+      "missing_slots": 94,
+      "malformed_braces": 0,
+      "review_claim": 3,
+      "judge": {
+        "fail": 41,
+        "ungraded": 24,
+        "pass": 33,
+        "critical": 2
+      },
+      "finish": {
+        "stop": 79,
+        "length": 21
+      },
+      "passed_and_correct": 23,
+      "valid_ungraded": 0
+    },
+    "2B": {
+      "n": 100,
+      "valid": 100,
+      "correct": 86,
+      "extra_slots": 47,
+      "missing_slots": 94,
+      "malformed_braces": 0,
+      "review_claim": 0,
+      "judge": {
+        "pass": 74,
+        "fail": 26
+      },
+      "finish": {
+        "stop": 100
+      },
+      "passed_and_correct": 70,
+      "valid_ungraded": 0
+    },
+    "4B": {
+      "n": 100,
+      "valid": 100,
+      "correct": 86,
+      "extra_slots": 32,
+      "missing_slots": 86,
+      "malformed_braces": 0,
+      "review_claim": 0,
+      "judge": {
+        "pass": 91,
+        "fail": 9
+      },
+      "finish": {
+        "stop": 100
+      },
+      "passed_and_correct": 81,
+      "valid_ungraded": 0
+    }
+  }
+}

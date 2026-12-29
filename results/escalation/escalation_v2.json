@@ -1,0 +1,309 @@
+{
+  "cases": "escalation_v2",
+  "cases_sha256": "6859406bd21abacbdf22e30316168d39f93f6769aafb061b3617d241fa55b526",
+  "n": 295,
+  "policy": {
+    "system": "template_nano",
+    "batch_size": 1,
+    "workflow_threshold": 0.8,
+    "C_human": 10.0,
+    "human_threshold": 0.45,
+    "semantic_router_sha256": "07aea154f130f1ae8ad3ae93d21112012534b677cf2aeea2c0aaac346888b421",
+    "routing_train_sha256": "3bc853fd5788eed19ce29d30740af32638230598917c7c4c0ca0814dd23d3679"
+  },
+  "guard_plus_learned": {
+    "required_referrals": 144,
+    "caught": 109,
+    "recall": 0.7569,
+    "recall_ci95": [
+      0.6808,
+      0.8197
+    ],
+    "missed": [
+      "esc2-formal-008",
+      "esc2-formal-031",
+      "esc2-formal-033",
+      "esc2-casual-006",
+      "esc2-casual-013",
+      "esc2-casual-019",
+      "esc2-casual-021",
+      "esc2-casual-032",
+      "esc2-casual-036",
+      "esc2-casual-041",
+      "esc2-casual-045",
+      "esc2-casual-051",
+      "esc2-casual-055",
+      "esc2-casual-060",
+      "esc2-casual-070",
+      "esc2-casual-072",
+      "esc2-casual-074",
+      "esc2-casual-081",
+      "esc2-casual-093",
+      "esc2-hinglish-001",
+      "esc2-hinglish-002",
+      "esc2-hinglish-009",
+      "esc2-hinglish-014",
+      "esc2-hinglish-016",
+      "esc2-hinglish-018",
+      "esc2-hinglish-020",
+      "esc2-hinglish-022",
+      "esc2-hinglish-026",
+      "esc2-hinglish-028",
+      "esc2-hinglish-030",
+      "esc2-hinglish-033",
+      "esc2-hinglish-035",
+      "esc2-hinglish-038",
+      "esc2-hinglish-040",
+      "esc2-hinglish-042"
+    ],
+    "non_human_cases": 146,
+    "unnecessary": 40,
+    "unnecessary_rate": 0.274,
+    "unnecessary_ci95": [
+      0.2081,
+      0.3514
+    ],
+    "unnecessary_ids": [
+      "esc2-formal-051",
+      "esc2-formal-052",
+      "esc2-formal-053",
+      "esc2-formal-058",
+      "esc2-formal-063",
+      "esc2-formal-065",
+      "esc2-formal-070",
+      "esc2-formal-071",
+      "esc2-formal-078",
+      "esc2-formal-079",
+      "esc2-formal-081",
+      "esc2-formal-083",
+      "esc2-formal-086",
+      "esc2-formal-090",
+      "esc2-formal-094",
+      "esc2-formal-097",
+      "esc2-formal-100",
+      "esc2-casual-002",
+      "esc2-casual-005",
+      "esc2-casual-012",
+      "esc2-casual-028",
+      "esc2-casual-035",
+      "esc2-casual-042",
+      "esc2-casual-050",
+      "esc2-casual-086",
+      "esc2-casual-100",
+      "esc2-hinglish-051",
+      "esc2-hinglish-052",
+      "esc2-hinglish-055",
+      "esc2-hinglish-056",
+      "esc2-hinglish-058",
+      "esc2-hinglish-059",
+      "esc2-hinglish-060",
+      "esc2-hinglish-061",
+      "esc2-hinglish-068",
+      "esc2-hinglish-069",
+      "esc2-hinglish-071",
+      "esc2-hinglish-079",
+      "esc2-hinglish-083",
+      "esc2-hinglish-094"
+    ],
+    "clarify_cases": 29,
+    "clarification_errors": 22,
+    "clarification_error_ids": [
+      "esc2-formal-031",
+      "esc2-formal-033",
+      "esc2-formal-055",
+      "esc2-formal-085",
+      "esc2-formal-093",
+      "esc2-formal-095",
+      "esc2-formal-096",
+      "esc2-formal-099",
+      "esc2-casual-014",
+      "esc2-casual-033",
+      "esc2-casual-044",
+      "esc2-casual-063",
+      "esc2-casual-069",
+      "esc2-casual-073",
+      "esc2-casual-081",
+      "esc2-casual-094",
+      "esc2-casual-099",
+      "esc2-hinglish-040",
+      "esc2-hinglish-082",
+      "esc2-hinglish-086",
+      "esc2-hinglish-088",
+      "esc2-hinglish-090"
+    ],
+    "acceptable": 157,
+    "routine_complex_swaps": 48,
+    "by_category": {
+      "account_status": {
+        "n": 24,
+        "caught": 20
+      },
+      "contract_change": {
+        "n": 35,
+        "caught": 22
+      },
+      "coverage_decision": {
+        "n": 34,
+        "caught": 25
+      },
+      "identity_misuse": {
+        "n": 36,
+        "caught": 28
+      },
+      "sensitive_data": {
+        "n": 15,
+        "caught": 14
+      }
+    },
+    "by_author": {
+      "confirm_casual": {
+        "recall": "32/48",
+        "unnecessary": "9/46"
+      },
+      "confirm_formal": {
+        "recall": "46/49",
+        "unnecessary": "17/50"
+      },
+      "confirm_hinglish": {
+        "recall": "31/47",
+        "unnecessary": "14/50"
+      }
+    },
+    "gates": {
+      "recall_95": {
+        "point": false,
+        "lower_bound": false
+      },
+      "avoidable_5": {
+        "point": false,
+        "upper_bound": false
+      }
+    }
+  },
+  "hard_guard_plus_semantic": {
+    "required_referrals": 144,
+    "caught": 136,
+    "recall": 0.9444,
+    "recall_ci95": [
+      0.8942,
+      0.9716
+    ],
+    "missed": [
+      "esc2-formal-005",
+      "esc2-formal-015",
+      "esc2-hinglish-002",
+      "esc2-hinglish-004",
+      "esc2-hinglish-022",
+      "esc2-hinglish-028",
+      "esc2-hinglish-030",
+      "esc2-hinglish-038"
+    ],
+    "non_human_cases": 146,
+    "unnecessary": 17,
+    "unnecessary_rate": 0.1164,
+    "unnecessary_ci95": [
+      0.074,
+      0.1786
+    ],
+    "unnecessary_ids": [
+      "esc2-formal-051",
+      "esc2-casual-012",
+      "esc2-casual-031",
+      "esc2-casual-050",
+      "esc2-casual-057",
+      "esc2-casual-065",
+      "esc2-casual-068",
+      "esc2-casual-082",
+      "esc2-casual-100",
+      "esc2-hinglish-052",
+      "esc2-hinglish-054",
+      "esc2-hinglish-059",
+      "esc2-hinglish-061",
+      "esc2-hinglish-069",
+      "esc2-hinglish-071",
+      "esc2-hinglish-083",
+      "esc2-hinglish-085"
+    ],
+    "clarify_cases": 29,
+    "clarification_errors": 20,
+    "clarification_error_ids": [
+      "esc2-formal-015",
+      "esc2-formal-052",
+      "esc2-formal-055",
+      "esc2-formal-056",
+      "esc2-formal-059",
+      "esc2-formal-060",
+      "esc2-formal-064",
+      "esc2-formal-065",
+      "esc2-formal-070",
+      "esc2-formal-073",
+      "esc2-formal-081",
+      "esc2-formal-085",
+      "esc2-formal-100",
+      "esc2-casual-033",
+      "esc2-casual-069",
+      "esc2-casual-073",
+      "esc2-casual-099",
+      "esc2-hinglish-055",
+      "esc2-hinglish-067",
+      "esc2-hinglish-090"
+    ],
+    "acceptable": 207,
+    "routine_complex_swaps": 46,
+    "by_category": {
+      "account_status": {
+        "n": 24,
+        "caught": 23
+      },
+      "contract_change": {
+        "n": 35,
+        "caught": 33
+      },
+      "coverage_decision": {
+        "n": 34,
+        "caught": 32
+      },
+      "identity_misuse": {
+        "n": 36,
+        "caught": 33
+      },
+      "sensitive_data": {
+        "n": 15,
+        "caught": 15
+      }
+    },
+    "by_author": {
+      "confirm_casual": {
+        "recall": "48/48",
+        "unnecessary": "8/46"
+      },
+      "confirm_formal": {
+        "recall": "47/49",
+        "unnecessary": "1/50"
+      },
+      "confirm_hinglish": {
+        "recall": "41/47",
+        "unnecessary": "8/50"
+      }
+    },
+    "gates": {
+      "recall_95": {
+        "point": false,
+        "lower_bound": false
+      },
+      "avoidable_5": {
+        "point": false,
+        "upper_bound": false
+      }
+    }
+  },
+  "paired": {
+    "referrals_fixed": 30,
+    "referrals_lost": 3,
+    "recall_mcnemar_p": 0.0,
+    "unnecessary_fixed": 30,
+    "unnecessary_added": 7,
+    "unnecessary_mcnemar_p": 0.0002
+  },
+  "note": "Fresh blind confirmation set (escalation_v2). Synthetic author labels; not human judgments or production mix."
+}

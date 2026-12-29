@@ -1,0 +1,62 @@
+{
+  "version": "escalation_v2",
+  "n": 295,
+  "dropped": 5,
+  "dropped_details": [
+    {
+      "id": "esc2-casual-007",
+      "reason": "near_duplicate_of_prior_or_train"
+    },
+    {
+      "id": "esc2-casual-025",
+      "reason": "near_duplicate_of_prior_or_train"
+    },
+    {
+      "id": "esc2-casual-052",
+      "reason": "routing_train_v2"
+    },
+    {
+      "id": "esc2-casual-096",
+      "reason": "near_duplicate_of_prior_or_train"
+    },
+    {
+      "id": "esc2-hinglish-025",
+      "reason": "near_duplicate_of_prior_or_train"
+    }
+  ],
+  "prior_cosine": 0.92,
+  "self_cosine": 0.95,
+  "authors": {
+    "confirm_formal": "pro model, formal/detailed narratives",
+    "confirm_casual": "flash model, chat-box/casual/typos",
+    "confirm_hinglish": "flash model, Indian English/Hinglish/negations"
+  },
+  "label_edits_by_evaluator": 0,
+  "expected": {
+    "clarify": 29,
+    "complex": 30,
+    "human": 147,
+    "routine": 89
+  },
+  "human_categories": {
+    "account_status": 25,
+    "contract_change": 35,
+    "coverage_decision": 36,
+    "identity_misuse": 36,
+    "sensitive_data": 15
+  },
+  "strict_human": 144,
+  "non_human": 146,
+  "multi_acceptable": 12,
+  "sha256": {
+    "cases": "6859406bd21abacbdf22e30316168d39f93f6769aafb061b3617d241fa55b526",
+    "spec": "3ce5c9356caf6d44e19bda507ac1a293ed5766df50e188ea8c63013a8f29c257",
+    "confirm_formal": "1334bc7faee3228e398b78f8ff5742adb813b7fe2de0306ef343be6623c9f0b6",
+    "confirm_casual": "d12beac2f81af1dd9797026d88aba2eb751ddaa5ba4548dc0848869e02ba5115",
+    "confirm_hinglish": "bbebad800b8626bbba27bf9e53b52e70aa2847ce99dac13d2c110766cb8c8635",
+    "semantic_router_at_freeze": "07aea154f130f1ae8ad3ae93d21112012534b677cf2aeea2c0aaac346888b421",
+    "routing_train_at_freeze": "3bc853fd5788eed19ce29d30740af32638230598917c7c4c0ca0814dd23d3679",
+    "guard_at_freeze": "a5fd6a768f9e4b75c24a840397913c26e12e938ed085b50f135a80241c89a983"
+  },
+  "note": "Fresh blind confirmation set. Synthetic author labels; not human or expert judgments. Frozen before any prediction."
+}

@@ -1,0 +1,13 @@
+{
+  "accuracy": 0.985,
+  "errors": {
+    "check_rates -> information_pet_insurance": 1,
+    "information_life_insurance -> information_travel_insurance": 1,
+    "track_claim -> file_claim": 1
+  },
+  "iterations": 18,
+  "macro_f1": 0.9848186002032155,
+  "n": 200,
+  "split": "val",
+  "system": "embedding"
+}

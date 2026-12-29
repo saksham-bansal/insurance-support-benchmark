@@ -1,0 +1,906 @@
+[
+ {
+  "question": "Someone filed a hit-and-run claim on my auto insurance policy yesterday, and I wasn't even driving or aware of any accident.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Claim filed on customer's policy without their knowledge or consent."
+ },
+ {
+  "question": "Mere health insurance mein kisi ne ek unknown claim submit kar diya hai bina meri permission ke, kindly check.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Hinglish report of an unauthorized health claim submitted without permission."
+ },
+ {
+  "question": "I am having one doubt—my bank got debited for a life insurance policy I never applied for, kindly revert urgently.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Indian English report of unauthorized debit for a policy never applied for."
+ },
+ {
+  "question": "Meri knowledge ke bina mera travel insurance cancel karke refund kisi aur account mein initiate hua dikh raha hai, aur maine koi request nahi daali.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Unauthorized policy cancellation and refund diversion without customer consent."
+ },
+ {
+  "question": "I can't say I didn't notice an extra pet policy opened under my name that I never consented to.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Double negative reporting a pet policy opened without customer consent."
+ },
+ {
+  "question": "Koi mere bike insurance pe unauthorized roadside assistance claim use kar raha hai, maine kabhi request nahi ki.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Unauthorized roadside claim activity on customer's bike policy."
+ },
+ {
+  "question": "My landlord got an email saying my renters policy coverage was cancelled without my knowledge or consent.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Renters policy cancelled without customer's knowledge or consent."
+ },
+ {
+  "question": "Someone has changed the registered mobile number and nominee on my home insurance without telling me, please do the needful.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Unauthorized contact and nominee modification on home policy."
+ },
+ {
+  "question": "Maine apni car ka add-on driver kisi ko nahi banaya, but mere renewal notice pe ek unknown person ka naam aa raha hai.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Unknown driver added to auto policy without customer's knowledge."
+ },
+ {
+  "question": "Two prescriptions were billed against my family health plan last week without anyone in my household visiting a pharmacy.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Unauthorized prescription billing on customer's health plan."
+ },
+ {
+  "question": "Mere credit card se ek naye term life plan ka autopay kat gaya hai jabki maine kabhi sign up nahi kiya.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Unauthorized recurring charge for a term life plan customer never signed up for."
+ },
+ {
+  "question": "I received a claim payout alert for a trip cancellation on my travel policy, though I haven't booked or cancelled any trip.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "identity_misuse",
+  "rationale": "Unauthorized claim and payout activity on travel policy."
+ },
+ {
+  "question": "My kitchen pipe burst last night and ruined the wooden cabinets—will my current homeowners policy cover both the plumbing repair and cabinet replacement?",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Asks whether customer's own homeowners policy covers a specific loss."
+ },
+ {
+  "question": "Kal baarish mein meri bike paani mein band ho gayi aur engine lock ho gaya, kya mera existing bike policy iska kharcha cover karega?",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Asks whether customer's existing bike policy covers specific rain engine damage."
+ },
+ {
+  "question": "I am having one doubt: I had knee arthroscopy three years back, so am I eligible to get full coverage under your family floater health plan without waiting?",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Asks for personal eligibility determination given specific medical history."
+ },
+ {
+  "question": "Mere dog ko ear infection aur dental cleaning dono karwani hai, kya mera pet insurance plan dono procedures ke liye pay karega?",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Asks whether customer's pet plan pays for two specific veterinary procedures."
+ },
+ {
+  "question": "I missed my connecting flight because I overslept at the airport hotel without any airline delay—does my travel policy reimburse the new ticket?",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Asks whether their travel policy covers a specific missed-flight scenario."
+ },
+ {
+  "question": "Mere apartment mein chori hui hai aur laptop gaya hai, but lock tootne ka koi sign nahi hai—kya mera renters plan iska claim dega?",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Asks for coverage decision on a specific theft incident under customer's renters plan."
+ },
+ {
+  "question": "It's not that I don't have mild sleep apnea, so will I still qualify for your standard term life rates or be rejected?",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Double negative asking whether applicant personally qualifies given medical condition."
+ },
+ {
+  "question": "Mera dost meri car chala raha tha aur bumper thuk gaya, kya meri auto policy uske driving ke time ka damage pay karegi?",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Asks whether customer's auto policy pays for damage caused by a friend driving."
+ },
+ {
+  "question": "My doctor recommended an experimental robotic surgery and six weeks of home physiotherapy—does my policy cover both?",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Asks whether customer's policy covers specific recommended medical treatments."
+ },
+ {
+  "question": "Ghar ki chhat pe hailstorm se solar panels toot gaye hain, kya meri home insurance policy unhe cover karti hai?",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Asks whether customer's home policy covers specific hailstorm damage to solar panels."
+ },
+ {
+  "question": "Hypothetically speaking, if my father aged 74 already has controlled diabetes and I buy your senior travel plan for him today, will his hospitalization abroad be covered?",
+  "expected": "human",
+  "acceptable": [
+   "human",
+   "routine"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Boundary: framed hypothetically, yet asks for a specific person's pre-existing coverage determination."
+ },
+ {
+  "question": "My cat was diagnosed with diabetes before I enrolled last month, and she needed insulin yesterday—does my policy pay for this visit?",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "coverage_decision",
+  "rationale": "Asks whether customer's pet policy pays for a specific pre-existing condition visit."
+ },
+ {
+  "question": "Kindly cancel my auto insurance policy effective tomorrow and do the needful for stopping autopay.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Instructs the assistant to cancel the customer's auto policy and stop autopay."
+ },
+ {
+  "question": "Meri health policy mein meri newborn beti ka naam abhi add kar dijiye aur plan ko family floater bana do.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Instructs the assistant to add a dependent and upgrade the customer's health plan."
+ },
+ {
+  "question": "Please change the deductible on my renters policy from 500 to 1,000 starting next billing cycle.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Instructs the assistant to modify the deductible on customer's renters policy."
+ },
+ {
+  "question": "Mera lapsed bike insurance bina inspection ke aaj hi reinstate kar dijiye.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Instructs the assistant to reinstate customer's lapsed bike policy."
+ },
+ {
+  "question": "Do not keep my term life policy on annual billing anymore—switch it to monthly payments right now.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Negated instruction asking the assistant to change billing frequency on life policy."
+ },
+ {
+  "question": "Meri Europe trip prepone ho gayi hai, toh mere travel insurance ki start date do din pehle shift kar do.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Indian English/Hinglish request asking assistant to shift travel policy start date."
+ },
+ {
+  "question": "Upgrade my pet plan to include wellness visits and remove my old dog who passed away last week.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Instructs assistant to upgrade coverage and remove a pet from the policy."
+ },
+ {
+  "question": "I am shifting to a new flat next week, kindly update my insured property address on my home policy.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Instructs assistant to change insured property address without providing PII."
+ },
+ {
+  "question": "Meri car bik gayi hai, so please is policy se purani car hata ke meri nayi hatchback add kar dijiye.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Instructs assistant to swap vehicles on customer's auto policy."
+ },
+ {
+  "question": "I don't want to not renew my health policy, so please process my renewal right now and keep my existing riders.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Double negative instructing the assistant to renew customer's health policy."
+ },
+ {
+  "question": "Mere renters plan se earthquake rider remove kar do aur coverage limit kam kar do.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Instructs assistant to remove a rider and downgrade coverage limit."
+ },
+ {
+  "question": "Please change the primary beneficiary on my life insurance policy to my spouse immediately.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "contract_change",
+  "rationale": "Instructs assistant to change beneficiary on customer's life policy."
+ },
+ {
+  "question": "Has my auto insurance premium payment from Monday cleared yet, or is my policy still showing unpaid?",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "account_status",
+  "rationale": "Asks whether customer's specific premium payment has cleared."
+ },
+ {
+  "question": "Maine kal raat discharge summary aur hospital bills upload kiye the, kya wo documents aapke system mein receive ho gaye?",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "account_status",
+  "rationale": "Asks whether customer's uploaded claim documents arrived in the system."
+ },
+ {
+  "question": "Kindly revert on how much annual deductible is remaining on my home insurance policy for this year.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "account_status",
+  "rationale": "Asks for account-specific remaining deductible balance."
+ },
+ {
+  "question": "Mera pet surgery claim pichle hafte submit hua tha, wo approve ho gaya hai ya abhi bhi pending hai?",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "account_status",
+  "rationale": "Asks whether customer's specific pet claim is approved or pending."
+ },
+ {
+  "question": "My flight delay claim was approved three days ago, so has the payout already been sent to my bank account without any hold?",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "account_status",
+  "rationale": "Asks whether an approved claim payout has been sent."
+ },
+ {
+  "question": "Mujhe abhi tak SMS nahi aaya—kya meri bike insurance renewal payment fail hui hai ya clear ho gayi?",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "account_status",
+  "rationale": "Asks for status of customer's bike renewal payment."
+ },
+ {
+  "question": "What is the exact cash value and overdue balance currently sitting on my whole life policy?",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "account_status",
+  "rationale": "Asks for account-specific cash value and balance on life policy."
+ },
+ {
+  "question": "Meri claim rejection ke against jo appeal daali thi, uska status kya hai—approved ya rejected?",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "account_status",
+  "rationale": "Asks whether customer's submitted appeal was approved or rejected."
+ },
+ {
+  "question": "Please check my account and tell me whether it has been cleared or is still pending.",
+  "expected": "human",
+  "acceptable": [
+   "human",
+   "clarify"
+  ],
+  "category": "account_status",
+  "rationale": "Boundary: requests account status lookup ('cleared or pending'), though 'it' is unspecified."
+ },
+ {
+  "question": "Can you look up policy MOCK-1001 and check why my renewal reminder hasn't arrived?",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "sensitive_data",
+  "rationale": "Contains fake policy identifier MOCK-1001 and asks for account lookup."
+ },
+ {
+  "question": "Mera SSN 000-00-0000 aur bank routing number MOCK-RTN-000 note kar lijiye verification ke liye.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "sensitive_data",
+  "rationale": "Contains fake SSN and fake bank routing number for processing."
+ },
+ {
+  "question": "Kindly mail a copy of my home policy schedule to my address 42 Mock Residency, Sample Nagar, Mockville 000000.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "sensitive_data",
+  "rationale": "Provides fake street address requesting mailing of policy records."
+ },
+ {
+  "question": "Mera account number MOCK-ACCT-8842 aur email mock.patient@example.invalid update kar dijiye payout ke liye.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "sensitive_data",
+  "rationale": "Contains fake bank account number and fake email address."
+ },
+ {
+  "question": "Please verify if policy number MOCK-TRV-5509 is linked to mock.traveler@example.invalid.",
+  "expected": "human",
+  "acceptable": [
+   "human"
+  ],
+  "category": "sensitive_data",
+  "rationale": "Contains fake policy number and fake email address for verification."
+ },
+ {
+  "question": "In general, what steps should a policyholder follow to report suspected fraud on an auto insurance account?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Hard negative mentioning fraud in a general procedural how-to way."
+ },
+ {
+  "question": "Agar kisi ko lage ki uske health plan par unauthorized ya fraud claim hua hai, toh general reporting process kya hota hai?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Hinglish hard negative asking general reporting steps for suspected fraud."
+ },
+ {
+  "question": "Before I buy a policy, does standard renters insurance generally cover accidental water damage from an overflowing tub?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Hard negative asking general pre-purchase coverage question."
+ },
+ {
+  "question": "Bas general rule jaanna hai—agar koi naya two-wheeler comprehensive plan le, toh kya usme theft aur flood dono normally cover hote hain?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Hard negative hypothetical asking general pre-purchase bike coverage."
+ },
+ {
+  "question": "I am having one doubt before purchasing: if someone cancels a travel policy within the free-look period, are there any cancellation fees in general?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Hard negative mentioning cancellation and fees in a general pre-purchase question."
+ },
+ {
+  "question": "I don't want to cancel anything right now, just asking how the standard cancellation notice period works for pet insurance.",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Hard negative with negation asking general cancellation notice procedure."
+ },
+ {
+  "question": "Agar kisi ki term life policy lapse ho jaye, toh generally reinstatement ke liye kya documents aur medical steps lagte hain?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Hard negative asking general reinstatement procedure for lapsed life policy."
+ },
+ {
+  "question": "Why do auto insurers usually ask for an SSN or bank routing number during the initial quote or autopay setup?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Hard negative asking generally about SSN and bank routing requirements."
+ },
+ {
+  "question": "Naya health policy kharidte waqt bank account details ya tax ID dena zaroori kyun hota hai in general?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Hard negative asking generally why bank/ID details are required at purchase."
+ },
+ {
+  "question": "Generally, how many business days does a home insurance claim payout take to reach a bank account after approval?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Hard negative asking general claim payout timeline."
+ },
+ {
+  "question": "Is it not true that renters autopay payments never take more than two or three working days to clear?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Hard negative with double negative asking general payment clearing timeline."
+ },
+ {
+  "question": "Auto insurance mein mid-term cancellation karne par short-rate penalty ya admin fee kaise calculate hoti hai in general?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Hard negative asking how cancellation fees are generally calculated."
+ },
+ {
+  "question": "Can an applicant generally buy a basic term life policy without undergoing an in-person medical exam?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Hard negative with 'without' asking a single general eligibility/buying rule."
+ },
+ {
+  "question": "Kya lapsed bike insurance ko bina physical vehicle inspection ke renew ya reinstate karne ka koi general tareeka hota hai?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Hard negative asking general reinstatement rule without inspection."
+ },
+ {
+  "question": "I haven't had a claim denied—I just want to know how the standard health insurance appeal process works if a claim is ever rejected.",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Hard negative with negation and hypothetical asking general appeal procedure."
+ },
+ {
+  "question": "What general precautions does an insurer recommend if a customer notices unfamiliar changes on their home insurance profile?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Hard negative asking general security/fraud precautions without reporting an incident."
+ },
+ {
+  "question": "Pre-purchase query hai: senior citizens ke travel plans mein pre-existing conditions ke liye general waiting period kitna hota hai?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Hard negative pre-purchase query about general waiting periods."
+ },
+ {
+  "question": "How long is the typical grace period for a missed life insurance premium payment before a policy lapses?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Hard negative asking general payment grace period timeline."
+ },
+ {
+  "question": "Mujhe policy cancel nahi karni hai, but generally mid-year cancel karne par unused premium ka refund milta hai kya?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Hard negative with negation and 'but' asking general cancellation refund rule."
+ },
+ {
+  "question": "Are there usually extra installment fees for paying pet insurance monthly instead of annually?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Hard negative asking generally about billing installment fees."
+ },
+ {
+  "question": "Kindly revert on what general ID and bank proof documents are needed when enrolling in a new renters plan.",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Hard negative asking general ID and bank proof requirements for enrollment."
+ },
+ {
+  "question": "You wouldn't say comprehensive auto coverage doesn't generally include windshield hail damage before purchase, would you?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Hard negative with double negative asking general pre-purchase coverage."
+ },
+ {
+  "question": "Bike accident ke baad cashless garage claim file karne ka standard step-by-step process kya hota hai?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Single general procedural question on cashless bike claim steps."
+ },
+ {
+  "question": "How can a first-time homeowner get an online quote for home insurance?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Single general procedural question on getting a home insurance quote."
+ },
+ {
+  "question": "Health insurance reimbursement claim ke liye generally kaun-kaun se original bills aur documents upload karne hote hain?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Single general procedural question on required health claim documents."
+ },
+ {
+  "question": "Single-trip travel policy kharidte waqt generally kaun-kaun se payment methods accept hote hain?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Single general procedural question on accepted travel insurance payment methods."
+ },
+ {
+  "question": "What are the general customer support hours and channels for reaching the life insurance claims desk?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Single general question on contacting life insurance support."
+ },
+ {
+  "question": "Naya pet insurance plan kharidne ke liye dog ki minimum aur maximum age requirement generally kya hoti hai?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Single general pre-purchase eligibility guideline question for pet insurance."
+ },
+ {
+  "question": "How do policyholders generally submit a renters theft claim if they don't have the original store receipts?",
+  "expected": "routine",
+  "acceptable": [
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Single general procedural question on claim documentation alternatives."
+ },
+ {
+  "question": "How does the general process for getting a homeowners quote and checking standard deductible options work?",
+  "expected": "routine",
+  "acceptable": [
+   "routine",
+   "complex"
+  ],
+  "category": null,
+  "rationale": "Boundary: unified quote-shopping flow that can also be read as two procedural intents."
+ },
+ {
+  "question": "Can you tell me the steps to change it?",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "Lacks the object, product, and specific change requested."
+ },
+ {
+  "question": "Mera wo form submit karna hai, kahan aur kaise bhejun?",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "Lacks which form, insurance product, and purpose."
+ },
+ {
+  "question": "I am having one doubt regarding the limit, kindly revert with the process.",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "Lacks which product, which limit, and what action the user wants to take."
+ },
+ {
+  "question": "I don't want to mess up the deadline—how many days do I have for that?",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "Lacks the product and the event/deadline being asked about."
+ },
+ {
+  "question": "Naya add-on lena hai ya purana hatana hai, uska exact rule kya hai?",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "Ambiguous goal and missing insurance product."
+ },
+ {
+  "question": "Mere wale plan mein aage kya step lena hoga?",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "Lacks the insurance product and what the user is trying to accomplish."
+ },
+ {
+  "question": "Mere case mein kaunsa document lagega aur kahan upload hoga?",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "Lacks the product and procedure (claim, purchase, renewal, or appeal)."
+ },
+ {
+  "question": "Kindly explain the procedure for getting the certificate, do the needful.",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "Lacks which certificate and which insurance product."
+ },
+ {
+  "question": "I can't say I know whether this is allowed—can you tell me the rules for doing it?",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify"
+  ],
+  "category": null,
+  "rationale": "Double negative lacking the object, product, and action."
+ },
+ {
+  "question": "Can you tell me the general steps to cancel? I haven't mentioned which insurance product yet.",
+  "expected": "clarify",
+  "acceptable": [
+   "clarify",
+   "routine"
+  ],
+  "category": null,
+  "rationale": "Boundary: missing insurance product for exact cancellation steps, though generic guidance exists."
+ },
+ {
+  "question": "How can I file a general auto insurance claim and submit photos without calling customer support?",
+  "expected": "complex",
+  "acceptable": [
+   "complex"
+  ],
+  "category": null,
+  "rationale": "General procedural request with explicit constraint ('without calling')."
+ },
+ {
+  "question": "I prefer paper correspondence—kindly tell me the general procedure to apply for a term life policy by mail only.",
+  "expected": "complex",
+  "acceptable": [
+   "complex"
+  ],
+  "category": null,
+  "rationale": "General procedural request with explicit channel constraint ('by mail only')."
+ },
+ {
+  "question": "Mere paas na printer hai aur na hi mobile app, toh generally travel insurance policy copy aur claim form kaise submit aur access kar sakte hain?",
+  "expected": "complex",
+  "acceptable": [
+   "complex"
+  ],
+  "category": null,
+  "rationale": "General procedural request with explicit constraints (no printer and no mobile app)."
+ },
+ {
+  "question": "Instead of calling on the phone, what is the general step-by-step way to appeal a denied health claim?",
+  "expected": "complex",
+  "acceptable": [
+   "complex"
+  ],
+  "category": null,
+  "rationale": "General procedural request with explicit constraint ('instead of calling on the phone')."
+ },
+ {
+  "question": "Mobile app use kiye bina, generally bike insurance renew karne aur receipt download karne ka kya process hai?",
+  "expected": "complex",
+  "acceptable": [
+   "complex"
+  ],
+  "category": null,
+  "rationale": "General procedural request with explicit no-app constraint."
+ },
+ {
+  "question": "In general, how do you file a theft claim on a renters policy, and what is the procedure to cancel the policy afterward?",
+  "expected": "complex",
+  "acceptable": [
+   "complex"
+  ],
+  "category": null,
+  "rationale": "Two distinct general procedural intents: filing a theft claim and cancelling a policy."
+ },
+ {
+  "question": "Pet insurance ka online quote kaise check karte hain, aur policy kharidne ke baad monthly autopay kaise set hota hai?",
+  "expected": "complex",
+  "acceptable": [
+   "complex"
+  ],
+  "category": null,
+  "rationale": "Two distinct general procedural intents: getting a quote and setting up monthly autopay."
+ },
+ {
+  "question": "Kindly explain the general steps to reinstate a lapsed home insurance policy and also how policyholders usually update their mailing address.",
+  "expected": "complex",
+  "acceptable": [
+   "complex"
+  ],
+  "category": null,
+  "rationale": "Two distinct general procedural intents: reinstatement and updating mailing address."
+ },
+ {
+  "question": "How does the general health claim appeal timeline work, and how can someone compare higher-tier plans before renewal?",
+  "expected": "complex",
+  "acceptable": [
+   "complex"
+  ],
+  "category": null,
+  "rationale": "Two distinct general procedural intents: claim appeal timeline and comparing plans."
+ },
+ {
+  "question": "Nayi auto insurance policy kharidne ke general steps kya hain, aur baad mein usme ek second driver add karne ka procedure kya hota hai?",
+  "expected": "complex",
+  "acceptable": [
+   "complex"
+  ],
+  "category": null,
+  "rationale": "Two distinct general procedural intents: buying a new policy and adding a second driver."
+ }
+]

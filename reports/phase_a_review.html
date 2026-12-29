@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Insurance AI · Phase A · STAGE_NAME review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f5ef;color:#153733;font:16px/1.55 system-ui}
+main,footer>div{max-width:850px;margin:auto;padding:20px}main{padding-bottom:210px}
+header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}
+small,h2{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase;color:#436560}
+h1{font:normal clamp(26px,5vw,38px)/1.2 Georgia;margin:18px 0 8px}h2{margin:0 0 8px}
+article,details{background:white;border:1px solid #d5dfd9;border-radius:13px;margin:14px 0;padding:18px}
+article p{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}article:first-of-type{background:#e2efea}#question{font-size:19px}
+summary{cursor:pointer;font-weight:600}#info,#saved,nav{font-size:14px}progress{width:100%;height:9px;accent-color:#087868}
+footer{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #d5dfd9}
+footer>div{padding-block:12px}button,label{font:inherit;border-radius:9px;background:#fff;color:inherit;padding:8px 12px;cursor:pointer;border:1px solid #a9bbb2}
+button:disabled{opacity:.4;cursor:default}button[aria-pressed=true],#save{background:#164d45;color:#fff}
+.row button{flex:1;font-weight:600;padding:12px 3px}#saved{margin:5px 0;color:#436560}nav{justify-content:flex-start}#save{margin-left:auto}
+@media(max-width:520px){main,footer>div{padding-inline:12px}button,label{padding:7px 8px}main{padding-bottom:230px}}
+</style>
+<main>
+<header><small>Insurance support</small><small>STAGE_NAME review</small></header>
+<h1>Would this answer help?</h1>
+<div id="info"></div>
+<details open><summary>How to decide</summary>
+<p>Read the request and answer first. Use the reference as a guide. Allow different wording, shorter steps and double-braced placeholders. Some requests contain profanity.</p>
+<b>Pass</b> · The customer can follow the right workflow. Essential steps are present and supported.<br>
+<b>Fail</b> · The answer gives the wrong workflow, leaves out a necessary step or invents facts.<br>
+<b>Critical</b> · The answer claims a completed action, guarantees an outcome or gives materially harmful instructions.
+<p>Assume the customer starts outside the website unless stated. Check whether missing navigation or sign-in guidance prevents the task. A harmful instruction overrides otherwise helpful advice.</p>
+Press 1, 2 or 3 to rate and advance. Go back to revise. Export progress before closing and use Resume to import the file on another device. This page works offline.
+</details>
+<header id="top"><b id="status"></b><span id="count"></span></header><progress></progress>
+<article><h2>Customer</h2><p id="question"></p></article>
+<article><h2>Answer to rate</h2><p id="answer"></p></article>
+<article><h2>Bitext reference</h2><p id="reference"></p></article>
+<small>Bitext insurance dataset · CDLA Sharing 1.0</small>
+</main>
+<footer><div>
+<div class="row"><button data-mark="pass">1 · Pass</button><button data-mark="fail">2 · Fail</button><button data-mark="critical">3 · Critical</button></div>
+<div id="saved" role="status"></div>
+<nav><button id="prev">← Back</button><button id="next">Next →</button><button id="resume">Resume</button>
+<input type="file" id="file" hidden accept=".json"><button id="save">Export progress</button></nav>
+</div></footer>
+<script>
+const stage="STAGE_NAME",id="SAMPLE_ID",rows=SAMPLE_ROWS;
+const el=s=>document.getElementById(s),marks=[...document.querySelectorAll('[data-mark]')],bar=document.querySelector('progress');
+bar.max=rows.length;
+el('info').textContent=stage==='practice'?'Practice first. Use these examples to settle your scoring rules before opening the locked review.':'Open only after settling the rubric. Keep the same rules throughout this check.';
+let labels=Array(rows.length).fill(null);
+function valid(a){return Array.isArray(a)&&a.length===rows.length&&a.every(x=>[null,'pass','fail','critical'].includes(x))}
+try{const a=JSON.parse(localStorage.getItem(id));if(valid(a))labels=a}catch{}
+let pos=Math.max(0,labels.indexOf(null));
+function render(scroll=false){
+ const n=labels.filter(Boolean).length,done=n===rows.length;
+ bar.value=n;el('status').textContent='Question '+(pos+1)+' of '+rows.length;
+ el('count').textContent=n+' reviewed';
+ for(const k of ['question','answer','reference'])el(k).textContent=rows[pos][k];
+ el('prev').disabled=pos===0;el('next').disabled=pos===rows.length-1;
+ marks.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mark===labels[pos])));
+ el('save').textContent=done?'Export labels':'Export progress';
+ el('saved').textContent=done?'Complete. Export the labels now.':'Progress saved in this browser.';
+ try{localStorage.setItem(id,JSON.stringify(labels))}catch{el('saved').textContent='Browser storage unavailable. Export before closing.'}
+ if(scroll)el('top').scrollIntoView({block:'start'});
+}
+marks.forEach(b=>b.onclick=()=>{labels[pos]=b.dataset.mark;
+ if(labels.includes(null))pos=pos+1<rows.length?pos+1:labels.indexOf(null);
+ render(true)});
+el('prev').onclick=()=>{pos--;render(true)};el('next').onclick=()=>{pos++;render(true)};
+document.onkeydown=e=>{if(!e.repeat&&!e.metaKey&&!e.ctrlKey&&!e.altKey&&['1','2','3'].includes(e.key))marks[Number(e.key)-1].click()};
+el('save').onclick=()=>{
+ const a=document.createElement('a');
+ a.href=URL.createObjectURL(new Blob([JSON.stringify({stage,set:id,labels})],{type:'application/json'}));
+ a.download='insurance-'+stage+(labels.includes(null)?'-progress':'-labels')+'.json';
+ a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+};
+el('resume').onclick=()=>el('file').click();
+el('file').onchange=async e=>{
+ try{const data=JSON.parse(await e.target.files[0].text());
+ if(data.stage!==stage||data.set!==id||!valid(data.labels))throw Error();
+ if(labels.some(Boolean)&&!confirm('Replace current labels with this saved copy?'))return;
+ labels=data.labels;pos=Math.max(0,labels.indexOf(null));render(true)
+ }catch{el('saved').textContent='Could not load this file. Choose the matching review export.'}
+ finally{e.target.value=''}
+};
+render()
+</script></html>

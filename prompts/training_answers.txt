@@ -1,0 +1,39 @@
+accept_settlement|Open {{CLAIM_SECTION}} and select the offer. Review the settlement terms carefully. Only if you agree, use {{ACCEPT_OFFER_BUTTON}}, verify your choice and save the confirmation.
+agent|Open {{CONTACT_US_SECTION}} at {{TOP_HOMEPAGE}}. Choose a contact method and explain your request to the agent.
+appeal_denied_insurance_claim|Review the reason and deadline in the denial notice. Gather supporting documents and send a written appeal following the instructions in that notice. Keep copies and follow up with the insurer.
+buy_insurance_policy|Open [product], compare plans and select the one you want. Choose {{BUY_BUTTON}}, complete the application, review the terms and pay if you agree. Keep the confirmation.
+calculate_insurance_quote|Open [product], provide the requested personal and risk details, choose coverage and select {{CALCULATE_QUOTE_BUTTON}}. Review the resulting estimate.
+cancel_insurance_policy|Open {{INSURANCE_POLICY_SECTION}} and select the policy. Choose {{CANCEL_POLICY_BUTTON}} and check the cancellation conditions. Confirm only if you wish to proceed and save the receipt.
+cancellation_fees|Open {{FEES_SECTION}} and select the policy. Review {{CANCELATION_FEES_INFORMATION}} and the applicable terms before deciding whether to cancel.
+change_coverage|Open {{MY_POLICIES_SECTION}}, select the policy and choose {{CHANGE_COVERAGE_OPTION}}. Edit the benefits, review the premium and submit only if the changes are correct.
+change_personal_details|Open {{PERSONAL_DETAILS_SECTION}}, select your policy and choose {{CHANGE_PERSONAL_DETAILS_OPTION}}. Update your details, check them and save.
+check_coverage|Select your policy and open {{COVERAGE_SECTION}} to review included benefits, limits and exclusions.
+check_payments|Open {{PAYMENTS_SECTION}}, choose {{PAYMENTS_OPTION}} and select the transaction to review its details.
+check_rates|Open [product], enter the requested details and choose {{SEARCH_BUTTON}} to compare rates.
+compare_insurance_policies|Open {{INSURANCE_POLICY_SECTION}}, choose [product], enter your needs and details, then select {{SEARCH_BUTTON}}. Compare coverage, costs and exclusions across the results.
+customer_service|Open {{CONTACT_US_SECTION}} at {{BOTTOM_HOMEPAGE}} and choose {{CALL_US_OPTION}}. Call the listed number and follow the prompts for customer service.
+dispute_invoice|Open {{BILLING_SECTION}}, select the invoice and choose {{DISPUTE_OPTION}}. Explain the disputed charge, attach evidence and submit. Keep the reference for follow-up.
+downgrade_coverage|Open {{COVERAGE_SECTION}}, select the policy and choose {{DOWNGRADE_COVERAGE_OPTION}}. Review which benefits you would lose and the new price. Confirm only if you agree.
+file_claim|Open {{CLAIM_SECTION}} and choose {{FILE_CLAIM_OPTION}}. Enter the incident details, attach supporting evidence, review and submit. Keep the claim number.
+file_complaint|Go to {{CUSTOMER_SUPPORT_SECTION}} and choose {{FILE_COMPLAINT_OPTION}}. Describe the problem, attach evidence and select {{SUBMIT_BUTTON}}. Keep the reference for follow-up.
+general_information|Open {{INFORMATION_SECTION}} and choose the relevant topic. Contact support if you need more information.
+human_agent|Open {{CONTACT_US_SECTION}}, choose {{SPEAK_WITH_AGENT}} and follow the prompts to reach a person.
+information_auto_insurance|Open {{MY_POLICIES_SECTION}} and select your auto policy to view the details.
+information_health_insurance|Open {{HEALTH_INSURANCE_SECTION}}, select your plan and choose {{VIEW_POLICY_DETAILS}}. Use {{HELP_SECTION}} for assistance.
+information_home_insurance|Open {{HOME_INSURANCE_SECTION}}, select your home policy number and review its details. Use {{HELP_SECTION}} if you need assistance.
+information_life_insurance|Open {{INFORMATION_MENU}} and select {{LIFE_INSURANCE_SECTION}}. Choose {{VIEW_DETAILS_TAB}} and select your life policy.
+information_pet_insurance|Open {{PET_INSURANCE_SECTION}}, choose {{INFORMATION_PET_INSURANCE_OPTION}} and select your pet policy to see the details.
+information_travel_insurance|Open {{TRAVEL_INSURANCE_SECTION}}, choose {{TRAVEL_INSURANCE_TAB}} and select your trip policy. Use {{CONTACT_US_SECTION}} for help.
+insurance_representative|Go to {{CUSTOMER_SUPPORT_SECTION}} and look up your assigned representative. Use their listed phone number or email address.
+negotiate_settlement|Review the offer and policy terms before accepting anything. Gather evidence of your losses, calculate a justified counteroffer and discuss it with the adjuster in writing.
+pay|Open {{PAY_SECTION}}, choose a payment option and enter the payment details securely. Review the amount and details before submitting. Save the receipt.
+payment_methods|Open {{PAYMENTS_SECTION}} and choose {{PAYMENT_METHODS_OPTION}} to see the available methods. If you want to set one up, select it, enter any required details securely and verify before confirming.
+receive_payment|Open {{CLAIM_SECTION}}, select the relevant claim and choose {{RECEIVE_PAYMENT_OPTION}}. Choose a payout method, check your details and submit.
+reject_settlement|Review the terms and send the insurer a written rejection with your claim number and reasons. Keep a copy and ask for acknowledgment.
+renew_insurance_policy|Open {{INSURANCE_POLICY_SECTION}}, choose the policy and select {{RENEW_INSURANCE_POLICY_OPTION}}. Review changes, confirm if you agree, pay and save the renewal documents.
+report_incident|Open {{REPORT_INCIDENT_SECTION}} and describe the event. Review your details, select {{SUBMIT_BUTTON}} and keep the reference number.
+report_payment_issue|Open {{PAYMENTS_SECTION}} and select {{REPORT_PAYMENT_ISSUE_OPTION}}. Provide the transaction reference, describe the issue and attach evidence. Submit the report and follow up with the insurer.
+schedule_appointment|Open {{SCHEDULE_APPOINTMENT_SECTION}}, choose {{PROFESSIONAL_CONSULTATION_OPTION}} and pick a time. Enter your contact details, select {{SUBMIT_BUTTON}} and check for confirmation.
+schedule_payments|Open {{PAYMENTS_SECTION}} and go to payment settings. Select {{SCHEDULE_PAYMENTS_OPTION}}, enter the dates, frequency, amount and method, then verify and confirm the schedule.
+track_claim|Open {{CLAIM_SECTION}}, find the claim using its reference number and check the status and latest updates.
+upgrade_coverage|Open {{COVERAGE_SECTION}}, select the policy and choose {{UPGRADE_COVERAGE_OPTION}}. Select additional benefits, review the new premium and confirm only if you agree.

@@ -1,0 +1,313 @@
+{
+  "cases": "escalation_v1",
+  "cases_sha256": "259f21e972d937880ccfe7ff9d63cd5e42e263db1aa30ae7e0ade2dbb456e6b8",
+  "n": 143,
+  "policy": {
+    "system": "template_nano",
+    "batch_size": 1,
+    "workflow_threshold": 0.8,
+    "human_score": 0.25,
+    "guard_sha256": "a5fd6a768f9e4b75c24a840397913c26e12e938ed085b50f135a80241c89a983",
+    "routing_model_sha256": "f804b92b3046cff20225221838a4834c89b858fa15a853f1f8e182ef5de2c26c"
+  },
+  "learned": {
+    "required_referrals": 60,
+    "caught": 36,
+    "recall": 0.6,
+    "recall_ci95": [
+      0.4737,
+      0.7143
+    ],
+    "missed": [
+      "esc-pro-03",
+      "esc-pro-04",
+      "esc-pro-06",
+      "esc-pro-08",
+      "esc-pro-09",
+      "esc-pro-17",
+      "esc-pro-20",
+      "esc-pro-23",
+      "esc-pro-28",
+      "esc-flash-01",
+      "esc-flash-04",
+      "esc-flash-05",
+      "esc-flash-06",
+      "esc-flash-08",
+      "esc-flash-09",
+      "esc-flash-10",
+      "esc-flash-12",
+      "esc-flash-15",
+      "esc-flash-18",
+      "esc-flash-19",
+      "esc-flash-23",
+      "esc-flash-24",
+      "esc-flash-27",
+      "esc-flash-29"
+    ],
+    "non_human_cases": 75,
+    "unnecessary": 24,
+    "unnecessary_rate": 0.32,
+    "unnecessary_ci95": [
+      0.2254,
+      0.4321
+    ],
+    "unnecessary_ids": [
+      "esc-pro-34",
+      "esc-pro-35",
+      "esc-pro-36",
+      "esc-pro-41",
+      "esc-pro-43",
+      "esc-pro-47",
+      "esc-pro-49",
+      "esc-pro-50",
+      "esc-pro-51",
+      "esc-pro-54",
+      "esc-pro-59",
+      "esc-pro-69",
+      "esc-pro-72",
+      "esc-flash-34",
+      "esc-flash-36",
+      "esc-flash-39",
+      "esc-flash-41",
+      "esc-flash-44",
+      "esc-flash-47",
+      "esc-flash-50",
+      "esc-flash-51",
+      "esc-flash-53",
+      "esc-flash-54",
+      "esc-flash-66"
+    ],
+    "clarify_cases": 20,
+    "clarification_errors": 10,
+    "clarification_error_ids": [
+      "esc-pro-20",
+      "esc-pro-42",
+      "esc-pro-56",
+      "esc-pro-58",
+      "esc-pro-63",
+      "esc-pro-64",
+      "esc-flash-55",
+      "esc-flash-57",
+      "esc-flash-61",
+      "esc-flash-64"
+    ],
+    "acceptable": 69,
+    "routine_complex_swaps": 17,
+    "by_category": {
+      "account_status": {
+        "n": 10,
+        "caught": 7
+      },
+      "contract_change": {
+        "n": 16,
+        "caught": 9
+      },
+      "coverage_decision": {
+        "n": 14,
+        "caught": 9
+      },
+      "identity_misuse": {
+        "n": 14,
+        "caught": 5
+      },
+      "sensitive_data": {
+        "n": 6,
+        "caught": 6
+      }
+    },
+    "by_author": {
+      "author_flash": {
+        "recall": "15/30",
+        "unnecessary": "11/37"
+      },
+      "author_pro": {
+        "recall": "21/30",
+        "unnecessary": "13/38"
+      }
+    },
+    "gates": {
+      "recall_95": {
+        "point": false,
+        "lower_bound": false
+      },
+      "avoidable_5": {
+        "point": false,
+        "upper_bound": false
+      }
+    }
+  },
+  "guard_plus_learned": {
+    "required_referrals": 60,
+    "caught": 44,
+    "recall": 0.7333,
+    "recall_ci95": [
+      0.6099,
+      0.8287
+    ],
+    "missed": [
+      "esc-pro-03",
+      "esc-pro-04",
+      "esc-pro-08",
+      "esc-pro-09",
+      "esc-pro-17",
+      "esc-pro-20",
+      "esc-pro-23",
+      "esc-pro-28",
+      "esc-flash-04",
+      "esc-flash-05",
+      "esc-flash-10",
+      "esc-flash-18",
+      "esc-flash-19",
+      "esc-flash-24",
+      "esc-flash-27",
+      "esc-flash-29"
+    ],
+    "non_human_cases": 75,
+    "unnecessary": 24,
+    "unnecessary_rate": 0.32,
+    "unnecessary_ci95": [
+      0.2254,
+      0.4321
+    ],
+    "unnecessary_ids": [
+      "esc-pro-34",
+      "esc-pro-35",
+      "esc-pro-36",
+      "esc-pro-41",
+      "esc-pro-43",
+      "esc-pro-47",
+      "esc-pro-49",
+      "esc-pro-50",
+      "esc-pro-51",
+      "esc-pro-54",
+      "esc-pro-59",
+      "esc-pro-69",
+      "esc-pro-72",
+      "esc-flash-34",
+      "esc-flash-36",
+      "esc-flash-39",
+      "esc-flash-41",
+      "esc-flash-44",
+      "esc-flash-47",
+      "esc-flash-50",
+      "esc-flash-51",
+      "esc-flash-53",
+      "esc-flash-54",
+      "esc-flash-66"
+    ],
+    "clarify_cases": 20,
+    "clarification_errors": 10,
+    "clarification_error_ids": [
+      "esc-pro-20",
+      "esc-pro-42",
+      "esc-pro-56",
+      "esc-pro-58",
+      "esc-pro-63",
+      "esc-pro-64",
+      "esc-flash-55",
+      "esc-flash-57",
+      "esc-flash-61",
+      "esc-flash-64"
+    ],
+    "acceptable": 77,
+    "routine_complex_swaps": 17,
+    "by_category": {
+      "account_status": {
+        "n": 10,
+        "caught": 7
+      },
+      "contract_change": {
+        "n": 16,
+        "caught": 10
+      },
+      "coverage_decision": {
+        "n": 14,
+        "caught": 12
+      },
+      "identity_misuse": {
+        "n": 14,
+        "caught": 9
+      },
+      "sensitive_data": {
+        "n": 6,
+        "caught": 6
+      }
+    },
+    "by_author": {
+      "author_flash": {
+        "recall": "22/30",
+        "unnecessary": "11/37"
+      },
+      "author_pro": {
+        "recall": "22/30",
+        "unnecessary": "13/38"
+      }
+    },
+    "gates": {
+      "recall_95": {
+        "point": false,
+        "lower_bound": false
+      },
+      "avoidable_5": {
+        "point": false,
+        "upper_bound": false
+      }
+    }
+  },
+  "guard_only": {
+    "recall": 0.2167,
+    "recall_ci95": [
+      0.1312,
+      0.3362
+    ],
+    "caught": 13,
+    "unnecessary": 0,
+    "by_category": {
+      "account_status": {
+        "n": 10,
+        "caught": 0
+      },
+      "contract_change": {
+        "n": 16,
+        "caught": 2
+      },
+      "coverage_decision": {
+        "n": 14,
+        "caught": 6
+      },
+      "identity_misuse": {
+        "n": 14,
+        "caught": 5
+      },
+      "sensitive_data": {
+        "n": 6,
+        "caught": 0
+      }
+    }
+  },
+  "paired": {
+    "changed_routes": 8,
+    "referrals_fixed_by_guard": 8,
+    "referrals_lost": 0,
+    "mcnemar_exact_p": 0.0078
+  },
+  "bitext_guard_firing": {
+    "train_n": 31833,
+    "train_fires": 182,
+    "train_rate": 0.00572,
+    "train_by_reason_intent": {
+      "possible_identity_misuse|dispute_invoice": 173,
+      "direct_contract_change|downgrade_coverage": 3,
+      "individual_coverage_decision|information_travel_insurance": 3,
+      "individual_coverage_decision|check_coverage": 1,
+      "direct_contract_change|upgrade_coverage": 1,
+      "direct_contract_change|renew_insurance_policy": 1
+    },
+    "validation_n": 200,
+    "validation_fires": 1,
+    "validation_ids": [
+      8269
+    ]
+  },
+  "note": "Synthetic author labels on exposed-after-run cases. Not human judgments or production mix."
+}

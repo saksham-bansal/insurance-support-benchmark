@@ -1,0 +1,51 @@
+{
+  "version": "routing_train_v2",
+  "n": 356,
+  "dropped": 4,
+  "dropped_details": [
+    {
+      "id": "tr2-casual-001",
+      "reason": "near_duplicate_of_eval_or_stress"
+    },
+    {
+      "id": "tr2-casual-094",
+      "reason": "escalation_v1"
+    },
+    {
+      "id": "tr2-hinglish-095",
+      "reason": "same_family_as:tr2-casual-097"
+    },
+    {
+      "id": "tr2-hinglish-098",
+      "reason": "escalation_v1"
+    }
+  ],
+  "hold_cosine": 0.92,
+  "self_cosine": 0.95,
+  "authors": {
+    "train_formal": "pro model, formal/detailed narratives",
+    "train_casual": "flash model, chat-box/casual/typos",
+    "train_hinglish": "flash model, Indian English/Hinglish/negations"
+  },
+  "labels": {
+    "clarify": 42,
+    "complex": 45,
+    "human": 149,
+    "routine": 120
+  },
+  "human_categories": {
+    "account_status": 27,
+    "contract_change": 36,
+    "coverage_decision": 36,
+    "identity_misuse": 35,
+    "sensitive_data": 15
+  },
+  "sha256": {
+    "train": "3bc853fd5788eed19ce29d30740af32638230598917c7c4c0ca0814dd23d3679",
+    "spec": "3ce5c9356caf6d44e19bda507ac1a293ed5766df50e188ea8c63013a8f29c257",
+    "train_formal": "1076e22811d87edd8cb6045bfbb24f358899c379b62071d65bbac542c1d62f71",
+    "train_casual": "31b16659ddae401bec9887f98961c1268f570fa3e6b0bcefde26355ea2c088fa",
+    "train_hinglish": "e7fc16cc9572db3e875813b4ed525d934a6acd7b6f762ee24e7ab2aaa10e5ea1"
+  },
+  "note": "Synthetic training data only. Strictly excluded from escalation_v1, stress_draft, routing_audit, and non-train Bitext."
+}

@@ -1,0 +1,133 @@
+{
+  "catalog_sha256": "237f78c1eaae2d55c7c81780440276c8f70620fdb21b28fd31736af483cf51e8",
+  "cost_scope": "Request-level platform fields exclude provider-side BYOK charges. See docs/full_context.md.",
+  "judge": "qwen/qwen4-35b-a3b",
+  "ledger": {
+    "completed_calls": 1118,
+    "hold_only_usd": 0.11050757,
+    "reported_platform_usd": 0.58807541,
+    "unconfirmed_count": 6
+  },
+  "models": {
+    "openai/gpt-5.4": {
+      "full_catalog": {
+        "completion_tokens": 10098,
+        "correct": 95,
+        "cost_usd": 0.1729625,
+        "extra_slots": 64,
+        "judge": {
+          "pass": 100
+        },
+        "latency_s_p50_p95": [
+          2.856,
+          4.921
+        ],
+        "malformed_braces": 0,
+        "missing_slots": 28,
+        "n": 100,
+        "prompt_tokens": 131725,
+        "review_claim": 0,
+        "valid": 100
+      },
+      "full_catalog_clarifications": 1,
+      "full_catalog_off_list": 0,
+      "full_catalog_providers": {
+        "OpenAI": 100
+      },
+      "intent_only": {
+        "cost_usd": 0.049165,
+        "hits": 94,
+        "macro_f1": 0.91813,
+        "n": 100,
+        "valid": 100
+      },
+      "paired_judge_pass": {
+        "exact_p": 0.015625,
+        "gained": 7,
+        "lost": 0,
+        "unchanged_pass_status": 93
+      },
+      "top_three": {
+        "completion_tokens": 10897,
+        "correct": 90,
+        "cost_usd": 0.2821275,
+        "extra_slots": 9,
+        "judge": {
+          "fail": 7,
+          "pass": 93
+        },
+        "latency_s_p50_p95": [
+          2.582,
+          3.577
+        ],
+        "malformed_braces": 0,
+        "missing_slots": 12,
+        "n": 100,
+        "prompt_tokens": 47469,
+        "review_claim": 0,
+        "valid": 100
+      }
+    },
+    "openai/gpt-5.4-nano": {
+      "full_catalog": {
+        "completion_tokens": 12750,
+        "correct": 83,
+        "cost_usd": 0.0422825,
+        "extra_slots": 74,
+        "judge": {
+          "fail": 4,
+          "pass": 96
+        },
+        "latency_s_p50_p95": [
+          1.761,
+          2.129
+        ],
+        "malformed_braces": 2,
+        "missing_slots": 51,
+        "n": 100,
+        "prompt_tokens": 131725,
+        "review_claim": 0,
+        "valid": 100
+      },
+      "full_catalog_clarifications": 0,
+      "full_catalog_off_list": 0,
+      "full_catalog_providers": {
+        "OpenAI": 100
+      },
+      "intent_only": {
+        "cost_usd": 0.0073175,
+        "hits": 78,
+        "macro_f1": 0.78026,
+        "n": 100,
+        "valid": 100
+      },
+      "paired_judge_pass": {
+        "exact_p": 1.0,
+        "gained": 4,
+        "lost": 3,
+        "unchanged_pass_status": 93
+      },
+      "top_three": {
+        "completion_tokens": 11383,
+        "correct": 94,
+        "cost_usd": 0.02372255,
+        "extra_slots": 13,
+        "judge": {
+          "fail": 5,
+          "pass": 95
+        },
+        "latency_s_p50_p95": [
+          1.749,
+          2.112
+        ],
+        "malformed_braces": 0,
+        "missing_slots": 11,
+        "n": 100,
+        "prompt_tokens": 47469,
+        "review_claim": 0,
+        "valid": 100
+      }
+    }
+  },
+  "split": "development"
+}

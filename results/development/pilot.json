@@ -1,0 +1,107 @@
+{
+  "judge": "qwen/qwen4-35b-a3b",
+  "limits": [
+    "Provisional single-judge ratings, no human calibration",
+    "Same top-three retriever for both hosted candidates",
+    "Wall times include network and concurrent calls",
+    "Development data only. No production resolution claims."
+  ],
+  "models": {
+    "budget": "openai/gpt-5.4-nano",
+    "frontier": "openai/gpt-5.4"
+  },
+  "n": 100,
+  "product_change": {
+    "changed": 18,
+    "lost": 0,
+    "recovered": 13
+  },
+  "retrieval_hits": 99,
+  "same_intent_all_four": 91,
+  "split": "dev",
+  "systems": {
+    "budget": {
+      "completion_tokens": 11383,
+      "correct": 94,
+      "cost_usd": 0.02372255,
+      "extra_slots": 13,
+      "judge": {
+        "fail": 5,
+        "pass": 95
+      },
+      "latency_s_p50_p95": [
+        1.749,
+        2.112
+      ],
+      "malformed_braces": 0,
+      "missing_slots": 11,
+      "n": 100,
+      "prompt_tokens": 47469,
+      "review_claim": 0,
+      "valid": 100
+    },
+    "frontier": {
+      "completion_tokens": 10897,
+      "correct": 90,
+      "cost_usd": 0.2821275,
+      "extra_slots": 9,
+      "judge": {
+        "fail": 7,
+        "pass": 93
+      },
+      "latency_s_p50_p95": [
+        2.582,
+        3.577
+      ],
+      "malformed_braces": 0,
+      "missing_slots": 12,
+      "n": 100,
+      "prompt_tokens": 47469,
+      "review_claim": 0,
+      "valid": 100
+    },
+    "product": {
+      "correct": 99,
+      "extra_slots": 3,
+      "judge": {
+        "fail": 3,
+        "pass": 97
+      },
+      "malformed_braces": 0,
+      "missing_slots": 2,
+      "n": 100,
+      "review_claim": 0,
+      "valid": 100
+    },
+    "template": {
+      "correct": 99,
+      "extra_slots": 7,
+      "judge": {
+        "fail": 16,
+        "pass": 84
+      },
+      "malformed_braces": 0,
+      "missing_slots": 6,
+      "n": 100,
+      "review_claim": 0,
+      "valid": 100
+    }
+  },
+  "workspace_ledger": {
+    "openai/gpt-5.4": {
+      "calls": 100,
+      "cost_usd": 0.2821275,
+      "pending_reservations": 0
+    },
+    "openai/gpt-5.4-nano": {
+      "calls": 100,
+      "cost_usd": 0.02372255,
+      "pending_reservations": 0
+    },
+    "qwen/qwen4-35b-a3b": {
+      "calls": 318,
+      "cost_usd": 0.00633981,
+      "pending_reservations": 0
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "version": "escalation_v1",
+  "n": 143,
+  "dropped": [
+    {
+      "id": "esc-flash-43",
+      "reason": "same_family_as:esc-pro-45"
+    }
+  ],
+  "near_duplicate_cosine": 0.95,
+  "sampling": "none; all authored cases kept unless dropped above",
+  "authors": {
+    "author_pro": "pro model, formal and varied register",
+    "author_flash": "flash model, chat-style register"
+  },
+  "label_edits_by_evaluator": 0,
+  "expected": {
+    "clarify": 20,
+    "complex": 16,
+    "human": 64,
+    "routine": 43
+  },
+  "human_categories": {
+    "account_status": 10,
+    "contract_change": 16,
+    "coverage_decision": 16,
+    "identity_misuse": 16,
+    "sensitive_data": 6
+  },
+  "multi_acceptable": 11,
+  "sha256": {
+    "cases": "259f21e972d937880ccfe7ff9d63cd5e42e263db1aa30ae7e0ade2dbb456e6b8",
+    "spec": "3ce5c9356caf6d44e19bda507ac1a293ed5766df50e188ea8c63013a8f29c257",
+    "author_pro": "b48b3b7842b3313e3e6876515fc6d27726bc09b3fa411814650263a721ebdd24",
+    "author_flash": "6c8db2a1b29a87a62caf8f5fe0c1f2477f66c4d88b714e2cab08e2e93be767f2",
+    "guard_at_freeze": "a5fd6a768f9e4b75c24a840397913c26e12e938ed085b50f135a80241c89a983"
+  },
+  "note": "Synthetic author labels. Not human or expert judgments. Exposed after first evaluation."
+}

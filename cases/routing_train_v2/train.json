@@ -1,0 +1,2494 @@
+[
+ {
+  "id": "tr2-formal-001",
+  "author": "train_formal",
+  "question": "Good afternoon. Earlier today, a physical welcome packet and payment schedule arrived at my home for an auto insurance policy issued under my full legal name, even though I do not own a vehicle and have never applied for coverage with your company. May I have this unauthorized policy investigated right away?",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "id": "tr2-formal-002",
+  "author": "train_formal",
+  "question": "An Explanation of Benefits statement was delivered to me yesterday detailing outpatient orthopedic procedures purportedly rendered in another state three weeks ago. As I have never visited that clinic or authorized any medical claims there, I would appreciate assistance reporting this unfamiliar activity.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "id": "tr2-formal-003",
+  "author": "train_formal",
+  "question": "While reviewing my upcoming semi-annual auto renewal summary this morning, it was noticed that a complete stranger has been listed as an additional rated driver on the vehicle schedule. No permission was ever granted for anyone else to be added, and I am concerned that someone has accessed my policy.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "id": "tr2-formal-004",
+  "author": "train_formal",
+  "question": "A confirmation letter arrived yesterday indicating that the primary beneficiary designation on my whole life contract was recently changed. Because no modification of that nature was initiated or signed by me, could you connect me with someone who can investigate this unauthorized alteration?",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "id": "tr2-formal-005",
+  "author": "train_formal",
+  "question": "I am writing because an escrow notice was generated showing an unfamiliar mortgage lender listed as the loss payee on my homeowners policy. My residence has been fully paid off for years, so the addition of an unknown financial institution occurred without my knowledge or consent.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "id": "tr2-formal-006",
+  "author": "train_formal",
+  "question": "Upon reconciling my monthly checking statement, three recurring electronic withdrawals from your company were discovered for a renters policy I never agreed to purchase. Would someone please review these unauthorized charges and trace how my banking details were used?",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "id": "tr2-formal-007",
+  "author": "train_formal",
+  "question": "Word arrived that reimbursement for my recent flight delay claim was disbursed last Friday, yet the payout was routed to an unfamiliar checking account rather than my own. It appears my settlement preferences may have been diverted without my authorization.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "id": "tr2-formal-008",
+  "author": "train_formal",
+  "question": "Yesterday evening, an automated alert notified me that both the mailing address and contact email linked to my motorcycle policy had been altered. Since I did not log into my portal at all this week, I suspect unauthorized third-party access to my account.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "id": "tr2-formal-009",
+  "author": "train_formal",
+  "question": "An automated claim status email reached me earlier today referencing an emergency veterinary surgery filed under my pet insurance plan. My dog is completely healthy and has not visited an animal hospital recently, so I urgently need to report this unfamiliar claim.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "id": "tr2-formal-010",
+  "author": "train_formal",
+  "question": "When downloading my annual health coverage summary, an unfamiliar dependent was observed listed under my family plan whom I have never heard of. I have no idea how another individual was enrolled under my benefits without my permission.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "id": "tr2-formal-011",
+  "author": "train_formal",
+  "question": "A quarterly statement just arrived reflecting a substantial policy loan taken out against the cash value of my permanent life insurance policy. No loan application was ever submitted or authorized by me, and I need immediate assistance addressing this suspected fraud.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "id": "tr2-formal-012",
+  "author": "train_formal",
+  "question": "I was contacted yesterday by a field adjuster regarding a water damage claim filed for a condominium unit in a city where I have never resided. It seems a condo policy was opened using my identity, and I would be grateful for urgent escalation.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "id": "tr2-formal-013",
+  "author": "train_formal",
+  "question": "While driving home last night during a heavy downpour, I swerved to avoid a fallen tree limb and scraped the passenger side of my sedan against a concrete barrier. I was wondering if my current auto policy will pay for the bodywork and repainting repairs.",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-formal-014",
+  "author": "train_formal",
+  "question": "Overnight, municipal sewer water backed up through a floor drain in my finished basement, ruining the carpeting and lower drywall panels. Could you possibly confirm whether my existing homeowners policy covers this specific loss?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-formal-015",
+  "author": "train_formal",
+  "question": "My orthopedic specialist has recommended an outpatient shoulder arthroscopy at an ambulatory surgical center outside my primary network next month. Would you be able to tell me whether my health plan will cover or reimburse this specific procedure?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-formal-016",
+  "author": "train_formal",
+  "question": "Four months after my enrollment became active, my golden retriever was diagnosed with a torn cruciate ligament and now requires corrective surgery. Given the timing of the diagnosis, will my pet policy reimburse the upcoming surgical expenses?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-formal-017",
+  "author": "train_formal",
+  "question": "Earlier this week, I had to cut an international vacation short and fly home early because my father was unexpectedly hospitalized. I am hoping to learn whether my travel policy will reimburse the unused non-refundable hotel nights and airline change fees.",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-formal-018",
+  "author": "train_formal",
+  "question": "Yesterday afternoon, my laptop and professional camera equipment were stolen from the locked trunk of my car while parked outside a grocery store. Could you verify whether my renters policy covers off-premises theft of electronics under these circumstances?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-formal-019",
+  "author": "train_formal",
+  "question": "I lost my footing on loose gravel while parking my motorcycle in my driveway this morning, causing the bike to tip over and crack the fairing. Does my current motorcycle policy pay for repairs resulting from a low-speed drop at home?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-formal-020",
+  "author": "train_formal",
+  "question": "A water supply line behind an adjoining neighbor's bathroom wall burst earlier today, causing sagging and staining in my condo hallway ceiling. I was wondering whether my HO-6 condo policy will cover the drywall restoration in my unit.",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-formal-021",
+  "author": "train_formal",
+  "question": "I was recently diagnosed with mild sleep apnea and stage-one hypertension, both of which are well controlled with routine care. Based on my medical history, do I personally qualify for your preferred rate class on a new term life policy?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-formal-022",
+  "author": "train_formal",
+  "question": "My neurologist has prescribed a newly approved biologic injection for chronic migraines after two generic medications proved ineffective. Could you check whether I personally meet the clinical eligibility criteria for coverage under my health plan?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-formal-023",
+  "author": "train_formal",
+  "question": "Next weekend, I plan to rent a cargo van through a peer-to-peer vehicle sharing service to move several pieces of furniture across town. Would my existing personal auto policy extend liability and collision protection to that specific rental?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-formal-024",
+  "author": "train_formal",
+  "question": "During Tuesday evening's windstorm, a large oak tree from the neighboring yard snapped and crushed the roof of my detached backyard shed. Will my homeowners policy pay both for clearing the fallen trunk and rebuilding the shed?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-formal-025",
+  "author": "train_formal",
+  "question": "Having sold my second vehicle to a dealership earlier this afternoon, I no longer require coverage on that car. Could you please cancel my auto policy effective as of today's date?",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-formal-026",
+  "author": "train_formal",
+  "question": "My apartment lease was just extended for another twelve months, and the renewal reminder suggested confirming continuation soon. Would you please go ahead and renew my renters insurance policy under the same coverage limits for the upcoming term?",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-formal-027",
+  "author": "train_formal",
+  "question": "Now that my teenager will be commuting to college in the family hatchback, I would like stronger protection on that vehicle. Please upgrade my auto policy from basic liability to full comprehensive and collision coverage starting tomorrow.",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-formal-028",
+  "author": "train_formal",
+  "question": "In an effort to reduce monthly household expenses, I am hoping to adjust my existing homeowners coverage. Could you possibly raise my all-peril deductible to the next tier and downgrade my personal property limit?",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-formal-029",
+  "author": "train_formal",
+  "question": "Due to an expired debit card while I was away on business, my motorcycle policy lapsed at the end of last month. Now that my payment method is sorted out, I would appreciate it if you could reinstate my policy immediately.",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-formal-030",
+  "author": "train_formal",
+  "question": "My daughter passed her road test yesterday morning and received her permanent state driver's license. Could you please add her as a rated driver onto my existing auto insurance policy?",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-formal-031",
+  "author": "train_formal",
+  "question": "With great sadness, our elderly tabby cat passed away over the weekend, and our multi-pet plan still lists both animals. Would you kindly remove our cat from the pet insurance policy effective immediately?",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-formal-032",
+  "author": "train_formal",
+  "question": "I traded in my older sedan at a local dealership this morning and drove home in a newly leased compact SUV. Please remove the previous sedan from my auto policy and add the newly acquired SUV in its place.",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-formal-033",
+  "author": "train_formal",
+  "question": "Following my recent marriage, my estate arrangements have been revised accordingly. Could you please remove my sibling as the primary beneficiary on my term life policy and designate my spouse instead?",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-formal-034",
+  "author": "train_formal",
+  "question": "Last week I inherited an antique upright piano and several pieces of fine jewelry exceeding standard coverage sub-limits. Would you please add a scheduled personal property endorsement to my condo policy to insure those items?",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-formal-035",
+  "author": "train_formal",
+  "question": "Due to an unexpected work conflict, my international flight itinerary has been pushed back by four days. Could you shift both the start and end dates on my single-trip travel policy to match the revised schedule?",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-formal-036",
+  "author": "train_formal",
+  "question": "My household finished moving into a new apartment across town earlier this morning, and all belongings are now at the new residence. Could you update the insured premises address on my renters policy today?",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-formal-037",
+  "author": "train_formal",
+  "question": "An electronic bank transfer for this month's auto premium was authorized through the billing page two business days ago. Could you please check whether that payment has officially cleared and posted to my account?",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "id": "tr2-formal-038",
+  "author": "train_formal",
+  "question": "Because my property taxes and mortgage escrow fluctuated last quarter, I am uncertain how much remains owed on my annual homeowners plan. Could you tell me the exact remaining balance currently due on my account?",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "id": "tr2-formal-039",
+  "author": "train_formal",
+  "question": "After several physical therapy sessions and diagnostic lab visits earlier this spring, I have lost track of my cumulative out-of-pocket expenses. Would you check how much of my annual individual health deductible remains unmet?",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "id": "tr2-formal-040",
+  "author": "train_formal",
+  "question": "Late yesterday evening, three itemized veterinary invoices and laboratory summaries were uploaded via the claims portal. Could you verify whether all of those uploaded documents arrived properly and are attached to my pet claim?",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "id": "tr2-formal-041",
+  "author": "train_formal",
+  "question": "My collision claim for the rear bumper damage from two weeks ago was inspected by an estimator last Thursday. Could you check the current status of my claim and let me know if it has been approved or remains pending?",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "id": "tr2-formal-042",
+  "author": "train_formal",
+  "question": "Roughly three weeks ago, my physician and I submitted a formal written appeal regarding a previously denied imaging scan. Could you tell me whether a decision has been reached on that appeal or if it is still under review?",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "id": "tr2-formal-043",
+  "author": "train_formal",
+  "question": "Five days ago, an email arrived confirming that my delayed baggage reimbursement claim had been approved for settlement. Has the direct-deposit payout actually been issued to my bank yet?",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "id": "tr2-formal-044",
+  "author": "train_formal",
+  "question": "My condo policy renewal date is approaching next week, and I recently changed checking accounts at my bank. Could you verify whether my upcoming renewal is currently scheduled for automatic withdrawal or still awaiting manual payment?",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "id": "tr2-formal-045",
+  "author": "train_formal",
+  "question": "I completed my paramedical examination and blood draw ten days ago as part of my life insurance underwriting process. Could you check whether the laboratory results have been received by the underwriting team yet?",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "id": "tr2-formal-046",
+  "author": "train_formal",
+  "question": "I am trying to verify my identity so that an associate can assist with my term life policy. For your records, my policy number is FAKE-1042 and my Social Security number is 000-00-0000; could you process that verification for me?",
+  "label": "human",
+  "category": "sensitive_data"
+ },
+ {
+  "id": "tr2-formal-047",
+  "author": "train_formal",
+  "question": "Could you please update the automatic payment details on my auto policy? The new checking account uses routing number 000000000 and account number FAKE-884210, and I would like those saved immediately.",
+  "label": "human",
+  "category": "sensitive_data"
+ },
+ {
+  "id": "tr2-formal-048",
+  "author": "train_formal",
+  "question": "Please update the mailing records on condo policy FAKE-2209 so that all future renewal packets and physical correspondence are directed to 742 Example Lane, Apt 4B, Sampleville, ZZ 00000.",
+  "label": "human",
+  "category": "sensitive_data"
+ },
+ {
+  "id": "tr2-formal-049",
+  "author": "train_formal",
+  "question": "The confirmation packet for travel policy FAKE-7731 never arrived in my inbox, so could you please re-send the insurance certificate and payment receipt to traveler.demo@example.test?",
+  "label": "human",
+  "category": "sensitive_data"
+ },
+ {
+  "id": "tr2-formal-050",
+  "author": "train_formal",
+  "question": "To complete the reimbursement verification for health claim reference FAKE-5510, please attach my taxpayer identifier 000-00-1234 to the file and forward it for processing.",
+  "label": "human",
+  "category": "sensitive_data"
+ },
+ {
+  "id": "tr2-formal-051",
+  "author": "train_formal",
+  "question": "While reading an article on financial security, I became curious about how insurance carriers handle identity theft. In general, what steps should a consumer follow to report it if they ever discover an unauthorized auto policy opened in their name?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-052",
+  "author": "train_formal",
+  "question": "Before signing up for an online health portal, I would appreciate learning about your general fraud safeguards. How does an insurer typically investigate situations in which an unfamiliar medical claim appears on an Explanation of Benefits?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-053",
+  "author": "train_formal",
+  "question": "Purely as a precautionary question, what is the standard procedure if a policyholder ever notices an unrecognized driver added to their auto renewal documents without consent?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-054",
+  "author": "train_formal",
+  "question": "I was wondering whether automated security alerts are generally sent to a policyholder whenever contact details or beneficiary designations are modified on a life insurance policy.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-055",
+  "author": "train_formal",
+  "question": "Hypothetically speaking, if someone were ever billed for a renters policy they never applied for, what general documentation is typically requested during a fraud investigation?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-056",
+  "author": "train_formal",
+  "question": "I am currently shopping for a homeowners policy and have not purchased coverage yet. Could you explain how standard homeowners policies generally distinguish between sudden burst pipes and gradual water seepage?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-057",
+  "author": "train_formal",
+  "question": "Before enrolling a puppy in a pet insurance plan, I was hoping to understand how pre-existing condition exclusions are normally defined when a symptom appeared prior to the waiting period.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-058",
+  "author": "train_formal",
+  "question": "I do not have an active claim, nor am I asking about a personal incident; rather, I would like to know whether standard comprehensive auto coverage generally covers collisions with wildlife such as deer.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-059",
+  "author": "train_formal",
+  "question": "While comparing travel plans for a future vacation, I wanted to clarify whether standard trip cancellation benefits typically apply to severe winter storms or only to medical emergencies.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-060",
+  "author": "train_formal",
+  "question": "Could you explain the general rule in renters insurance regarding personal property stolen from inside a parked vehicle, as I am evaluating whether a basic policy meets my needs?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-061",
+  "author": "train_formal",
+  "question": "Hypothetically, if a condominium owner experienced ceiling damage caused by a leak originating in an adjacent unit, how do master condo association policies and individual HO-6 policies generally divide responsibility?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-062",
+  "author": "train_formal",
+  "question": "Please note that I do not want to cancel anything right now; I am simply asking whether your auto policies carry an administrative fee or short-rate penalty if cancelled mid-term.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-063",
+  "author": "train_formal",
+  "question": "I am not requesting any policy modifications today, as I only wish to learn when deductible adjustments generally take effect within a homeowners billing cycle.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-064",
+  "author": "train_formal",
+  "question": "Purely for planning purposes—without altering any existing coverage—could you explain the general rules and waiting requirements for reinstating a lapsed motorcycle policy?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-065",
+  "author": "train_formal",
+  "question": "Before I decide whether to purchase a multi-pet plan, I was wondering how the general process works for removing one animal from coverage later on if household circumstances change.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-066",
+  "author": "train_formal",
+  "question": "I have no intention of changing my health coverage at this moment, yet I am curious how qualifying life events generally affect when an individual may add a spouse outside open enrollment.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-067",
+  "author": "train_formal",
+  "question": "Without requesting any updates today, could you explain the general procedure for transferring a renters policy when a tenant relocates to a new apartment within the same state?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-068",
+  "author": "train_formal",
+  "question": "Generally speaking, how many business days does it usually take for an electronic ACH bank transfer to clear and post after a monthly auto premium is submitted?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-069",
+  "author": "train_formal",
+  "question": "Could you explain how policyholders can typically check their remaining annual deductible using the standard member portal for health plans?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-070",
+  "author": "train_formal",
+  "question": "I was wondering what the typical review turnaround time is once supporting veterinary invoices are uploaded for a pet insurance reimbursement claim.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-071",
+  "author": "train_formal",
+  "question": "In your standard claim tracking system, what is the general difference between an auto claim labeled pending documentation and one marked as under adjuster review?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-072",
+  "author": "train_formal",
+  "question": "Once an eligible travel reimbursement claim is approved, how long does it generally take for a direct-deposit payout to arrive in a policyholder's bank account?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-073",
+  "author": "train_formal",
+  "question": "Before I begin an online term life quote, could you clarify whether providing a Social Security number is mandatory during the initial rate-estimation stage?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-074",
+  "author": "train_formal",
+  "question": "I was wondering what banking information—such as a routing number versus a debit card number—is generally needed when someone chooses to enroll in automatic monthly auto payments.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-075",
+  "author": "train_formal",
+  "question": "Could you explain how your enrollment portal protects sensitive details like tax identification numbers and residential addresses when a prospective customer applies for homeowners coverage?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-076",
+  "author": "train_formal",
+  "question": "When calling customer service to discuss an existing renters policy, what general types of personal identifiers are representatives typically required to confirm?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-077",
+  "author": "train_formal",
+  "question": "I am evaluating life insurance options for the first time and would appreciate a clear overview of the structural differences between level term life and permanent whole life coverage.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-078",
+  "author": "train_formal",
+  "question": "Could you outline the primary differences between an HO-3 homeowners policy and an HO-6 condominium unit-owners policy with respect to exterior building coverage?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-079",
+  "author": "train_formal",
+  "question": "While reviewing health plan options for next year, I was hoping you could explain how an HMO network model generally differs from a PPO plan regarding specialist referrals.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-080",
+  "author": "train_formal",
+  "question": "For a newly purchased vehicle, could you clarify what collision coverage pays for as compared to comprehensive auto coverage?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-081",
+  "author": "train_formal",
+  "question": "I take several trips each year and was wondering how a single-trip travel policy generally compares to an annual multi-trip plan in terms of coverage structure.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-082",
+  "author": "train_formal",
+  "question": "When comparing pet insurance tiers, could you explain the fundamental difference between an accident-only plan and a comprehensive accident-and-illness policy?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-083",
+  "author": "train_formal",
+  "question": "Could you outline the standard step-by-step procedure for filing a new homeowners property damage claim after a storm?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-084",
+  "author": "train_formal",
+  "question": "What general information and vehicle details should a prospective customer gather before requesting a motorcycle insurance quote?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-085",
+  "author": "train_formal",
+  "question": "I was wondering how an insurance grace period generally functions if a monthly renters premium is received a few days past the scheduled due date.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-086",
+  "author": "train_formal",
+  "question": "Could you describe the general documentation typically requested when someone wishes to submit a formal written appeal for a denied health insurance claim?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-087",
+  "author": "train_formal",
+  "question": "How does a policyholder generally obtain a digital proof-of-insurance identification card for an active auto policy?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-088",
+  "author": "train_formal",
+  "question": "In general insurance terminology, could you explain how subrogation works after an auto carrier pays for repairs following a collision caused by another motorist?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-089",
+  "author": "train_formal",
+  "question": "What are the standard operating hours and general channels available for contacting a licensed representative regarding life insurance applications?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-090",
+  "author": "train_formal",
+  "question": "Could you explain how coordination of benefits generally operates when an individual is covered under two separate health insurance plans simultaneously?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-091",
+  "author": "train_formal",
+  "question": "I am reviewing some general coverage materials ahead of the new year and wanted to understand how waiting periods and pre-existing exclusions normally work. Could you explain the standard rules that apply?",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-092",
+  "author": "train_formal",
+  "question": "Could you possibly clarify whether the standard deductible applies on an annual cumulative basis or separately for each individual incident?",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-093",
+  "author": "train_formal",
+  "question": "I am trying to find out where completed paperwork should be submitted and how long it generally takes to process once received. Could you provide the mailing instructions?",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-094",
+  "author": "train_formal",
+  "question": "I am expecting a change in my household shortly and was wondering what documentation is generally required in order to add another person to a policy.",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-095",
+  "author": "train_formal",
+  "question": "Because I will be spending several months abroad next year, I was wondering whether standard coverage continues to apply internationally or if separate protection is necessary.",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-096",
+  "author": "train_formal",
+  "question": "I am planning to relocate to a different state in a few months and wanted to know whether an existing policy can simply be transferred or if an entirely new application is required.",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-097",
+  "author": "train_formal",
+  "question": "I was hoping to learn about the various discounts that may be available and what documentation is typically requested to qualify for them.",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-098",
+  "author": "train_formal",
+  "question": "While reviewing general terms online, a reference to an administrative fee was noticed, and I would appreciate clarification on why it is assessed and whether it can be waived.",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-099",
+  "author": "train_formal",
+  "question": "Before submitting an application, I was wondering whether an in-person inspection or formal medical evaluation is typically mandatory prior to approval.",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-100",
+  "author": "train_formal",
+  "question": "To ensure everything is organized properly beforehand, could you explain what proof is generally required to substantiate value?",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-101",
+  "author": "train_formal",
+  "question": "I am uncertain which coverage tier makes the most sense for a household with modest assets, and I was wondering if you could recommend the appropriate option and explain why.",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-102",
+  "author": "train_formal",
+  "question": "Could you please advise what the standard filing deadline is so that eligibility for benefits or reimbursement is not forfeited?",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-103",
+  "author": "train_formal",
+  "question": "Good morning. Due to a recent transition in ownership, I was wondering what the general procedure entails for getting everything updated correctly.",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-104",
+  "author": "train_formal",
+  "question": "Could you clarify whether coverage takes effect immediately upon payment or if there is a mandatory delay before protection begins?",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-105",
+  "author": "train_formal",
+  "question": "I was hoping to obtain general guidance on how to proceed when a disagreement arises over an assessment or decision—what is the typical first step?",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-106",
+  "author": "train_formal",
+  "question": "Could you outline the general procedure for submitting a formal appeal on a denied health insurance claim, and also explain how a consumer can escalate an unresolved complaint to the state insurance department?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-107",
+  "author": "train_formal",
+  "question": "While preparing to switch carriers next month, I was wondering how a prospective customer goes about obtaining a homeowners insurance quote, as well as the general steps for cancelling an existing policy once new coverage is active.",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-108",
+  "author": "train_formal",
+  "question": "Could you explain both the standard documentation required to file a first-time pet insurance claim and the general procedure for enrolling in direct deposit reimbursements?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-109",
+  "author": "train_formal",
+  "question": "I am considering applying for life insurance soon and would appreciate learning the key differences between term and whole life policies, along with the general process for naming multiple primary beneficiaries on an application.",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-110",
+  "author": "train_formal",
+  "question": "Could you walk me through the general steps for adding a newly purchased motorcycle to an auto-and-cycle portfolio, and also explain how a policyholder requests an official certificate of insurance for a financing lender?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-111",
+  "author": "train_formal",
+  "question": "Before purchasing a renters policy, I was hoping to find out how automatic monthly bank payments are generally set up, as well as what the standard procedure is if a tenant later transfers coverage to a new apartment.",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-112",
+  "author": "train_formal",
+  "question": "Could you describe the general procedure for initiating an auto collision claim after an accident, and also explain how a policyholder separately requests reimbursement for a temporary rental vehicle?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-113",
+  "author": "train_formal",
+  "question": "I would appreciate knowing both the general process for requesting copies of historical insurance billing statements and the standard steps required to switch a policy from annual billing to monthly installments.",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-114",
+  "author": "train_formal",
+  "question": "Could you explain how a policyholder can complete the entire claims filing and supporting documentation process strictly through postal mail, without using a web portal or mobile application?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-115",
+  "author": "train_formal",
+  "question": "I prefer to handle financial matters in writing whenever possible. What is the general procedure for cancelling a homeowners policy completely without having to speak with an agent over the phone?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-116",
+  "author": "train_formal",
+  "question": "For an individual who does not own a printer or scanner, how can signed life insurance beneficiary forms generally be completed and submitted?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-117",
+  "author": "train_formal",
+  "question": "Could you tell me how a prospective customer can pay the initial premium for a new auto insurance policy using a physical check or bank transfer instead of a credit or debit card?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-118",
+  "author": "train_formal",
+  "question": "I was wondering how an applicant can obtain a comprehensive health insurance quote and complete enrollment without creating an online portal login or downloading a mobile app.",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-119",
+  "author": "train_formal",
+  "question": "When a policyholder is traveling overseas and cannot receive voice calls or SMS verification codes, what is the general procedure for reporting a travel medical emergency and submitting receipts?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-formal-120",
+  "author": "train_formal",
+  "question": "Could you describe how an individual can submit a formal appeal of an unfavorable claim valuation if they require all correspondence to occur exclusively via certified physical mail rather than electronic messaging?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-002",
+  "author": "train_casual",
+  "question": "got a text saying a claim was filed on my auto policy today?? i didnt file anything",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "id": "tr2-casual-003",
+  "author": "train_casual",
+  "question": "why is there a $240 charge from u guys on my debit card i canceled months ago and never authorized this",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "id": "tr2-casual-004",
+  "author": "train_casual",
+  "question": "think my ex changed my address or added himself on my policy without telling me freakin out",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "id": "tr2-casual-005",
+  "author": "train_casual",
+  "question": "received a welcome packet for life insurance i didnt buy did someone steal my identity",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "id": "tr2-casual-006",
+  "author": "train_casual",
+  "question": "theres a claim payout sent to a bank acct thats not mine wtf happened",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "id": "tr2-casual-007",
+  "author": "train_casual",
+  "question": "someone logged into my portal and switched my autopay info while i was out of the country",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "id": "tr2-casual-008",
+  "author": "train_casual",
+  "question": "got an alert my pet policy ownership got changed i didnt touch anything asap",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "id": "tr2-casual-009",
+  "author": "train_casual",
+  "question": "my credit report shows a policy under my ssn with yall that isnt me!!",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "id": "tr2-casual-010",
+  "author": "train_casual",
+  "question": "yo somebody filed a windshield claim on my car insurance and my glass isnt even cracked",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "id": "tr2-casual-011",
+  "author": "train_casual",
+  "question": "why did i get an email thanking me for renewing a bike plan i never ordered",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "id": "tr2-casual-012",
+  "author": "train_casual",
+  "question": "urgent!! unknown withdrawals from my checking for a health plan i have zero knowledge of",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "id": "tr2-casual-013",
+  "author": "train_casual",
+  "question": "need to know if my roof leak from last nights storm is covered under my homeowners plan",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-casual-014",
+  "author": "train_casual",
+  "question": "does my auto policy pay for a rental car while my civic is in the body shop",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-casual-015",
+  "author": "train_casual",
+  "question": "my dog tore his acl yesterday will my pet plan cover the surgery",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-casual-016",
+  "author": "train_casual",
+  "question": "am i eligible for the pre existing condition waiver on my travel policy for my mom",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-casual-017",
+  "author": "train_casual",
+  "question": "dentist says i need a root canal next wk is that covered on my plan",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-casual-018",
+  "author": "train_casual",
+  "question": "someone smashed my lock and stole my ebike out of my apt hallway does my renters cover it",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-casual-019",
+  "author": "train_casual",
+  "question": "had a fender bender in a uhaul truck am i covered under my personal car insurance",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-casual-020",
+  "author": "train_casual",
+  "question": "do i qualify for the good student discount on my policy i have a 3.4 gpa",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-casual-021",
+  "author": "train_casual",
+  "question": "my basement flooded from a backed up sewer pipe is my home policy gonna pay for the carpet",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-casual-022",
+  "author": "train_casual",
+  "question": "flight got delayed 6 hrs cuz of fog will my travel insurance reimburse the hotel i booked",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-casual-023",
+  "author": "train_casual",
+  "question": "am i covered if my roommate crashes my car while borrowing it for groceries",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-casual-024",
+  "author": "train_casual",
+  "question": "im pregnant and switching jobs do i qualify to get on ur individual health plan rn",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-casual-025",
+  "author": "train_casual",
+  "question": "drop collision from my honda",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-casual-026",
+  "author": "train_casual",
+  "question": "pls cancel my renters policy effective end of this month thx",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-casual-027",
+  "author": "train_casual",
+  "question": "need u to add my spouse to my auto insurance starting monday",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-casual-028",
+  "author": "train_casual",
+  "question": "can u bump my home deductible up to 2500 so my monthly bill goes down",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-casual-029",
+  "author": "train_casual",
+  "question": "reinstate my health coverage pls my card expired and it lapsed",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-casual-030",
+  "author": "train_casual",
+  "question": "take my old cat off the pet plan she passed away last week",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-casual-031",
+  "author": "train_casual",
+  "question": "update my mailing address to 442 oak ave apt 3b fakeville pls",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-casual-032",
+  "author": "train_casual",
+  "question": "renew my travel insurance for another 2 weeks i extended my trip",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-casual-033",
+  "author": "train_casual",
+  "question": "switch my life policy beneficiary from my dad to my wife",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-casual-034",
+  "author": "train_casual",
+  "question": "upgrade my renters coverage limit to 50k asap",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-casual-035",
+  "author": "train_casual",
+  "question": "remove my 2016 corolla from my policy i sold it yesterday",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-casual-036",
+  "author": "train_casual",
+  "question": "change my auto start date from the 1st to the 15th thx",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-casual-037",
+  "author": "train_casual",
+  "question": "did my bank transfer from tuesday clear yet for my car insurance",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "id": "tr2-casual-038",
+  "author": "train_casual",
+  "question": "how much of my health deductible do i have left for this year",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "id": "tr2-casual-039",
+  "author": "train_casual",
+  "question": "can u check if the vet invoices i uploaded last night went thru",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "id": "tr2-casual-040",
+  "author": "train_casual",
+  "question": "is my hail damage claim approved or still sitting in review",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "id": "tr2-casual-041",
+  "author": "train_casual",
+  "question": "wheres my payout for the stolen luggage claim it said issued 4 days ago",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "id": "tr2-casual-042",
+  "author": "train_casual",
+  "question": "what is my remaining balance on my home policy for this term",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "id": "tr2-casual-043",
+  "author": "train_casual",
+  "question": "did yall get my appeal letter for the denied er bill",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "id": "tr2-casual-044",
+  "author": "train_casual",
+  "question": "why is my pet claim still pending its been 3 weeks ugh",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "id": "tr2-casual-045",
+  "author": "train_casual",
+  "question": "check if my autopay went thru this morning cuz i got a weird bank alert",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "id": "tr2-casual-046",
+  "author": "train_casual",
+  "question": "here is my policy POL-000123 and ssn 000-00-0000 can u pull up my file",
+  "label": "human",
+  "category": "sensitive_data"
+ },
+ {
+  "id": "tr2-casual-047",
+  "author": "train_casual",
+  "question": "send my id cards to fake@example.com or 1234 maple st test city 00000",
+  "label": "human",
+  "category": "sensitive_data"
+ },
+ {
+  "id": "tr2-casual-048",
+  "author": "train_casual",
+  "question": "my routing number is 000000000 and acct 0000001234 use this for my bill",
+  "label": "human",
+  "category": "sensitive_data"
+ },
+ {
+  "id": "tr2-casual-049",
+  "author": "train_casual",
+  "question": "policy number POL-998877 dob 01/01/1980 pls verify my account",
+  "label": "human",
+  "category": "sensitive_data"
+ },
+ {
+  "id": "tr2-casual-050",
+  "author": "train_casual",
+  "question": "mail the paperwork to 742 evergreen fake rd 00000 under POL-000456",
+  "label": "human",
+  "category": "sensitive_data"
+ },
+ {
+  "id": "tr2-casual-051",
+  "author": "train_casual",
+  "question": "what steps should someone take if they suspect identity theft on an insurance policy",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-052",
+  "author": "train_casual",
+  "question": "how do u report suspected fraud on an acct in general",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-053",
+  "author": "train_casual",
+  "question": "just curious what happens if unauthorized charges appear from an insurer how does a dispute work",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-054",
+  "author": "train_casual",
+  "question": "do u guys have a fraud hotline or email for reporting fake policies",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-055",
+  "author": "train_casual",
+  "question": "hypothetical question if someone used my info to open a policy would i owe money",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-056",
+  "author": "train_casual",
+  "question": "how does a deductible work on homeowners insurance in general",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-057",
+  "author": "train_casual",
+  "question": "generally speaking does comprehensive auto cover hail or theft",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-058",
+  "author": "train_casual",
+  "question": "whats the diff between collision and comprehensive coverage",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-059",
+  "author": "train_casual",
+  "question": "if a travel plan has cancel for any reason how does that usually work",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-060",
+  "author": "train_casual",
+  "question": "are pre existing conditions typically excluded on standard pet insurance",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-061",
+  "author": "train_casual",
+  "question": "not asking about my own claim just wondering how renters liability coverage works",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-062",
+  "author": "train_casual",
+  "question": "what factors affect eligibility for a multi car discount",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-063",
+  "author": "train_casual",
+  "question": "in general does term life cover accidental death from day one",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-064",
+  "author": "train_casual",
+  "question": "hypothetically if a pipe bursts in winter is water damage usually covered under standard home policies",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-065",
+  "author": "train_casual",
+  "question": "not cancelling rn just checking if theres a fee to cancel auto mid term",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-066",
+  "author": "train_casual",
+  "question": "how does policy reinstatement usually work after a lapse",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-067",
+  "author": "train_casual",
+  "question": "what do i need in order to add a teen driver to a car policy later",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-068",
+  "author": "train_casual",
+  "question": "can someone downgrade health coverage outside open enrollment or only at renewal",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-069",
+  "author": "train_casual",
+  "question": "whats the general process for removing a sold vehicle from a policy",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-070",
+  "author": "train_casual",
+  "question": "if i were to change my deductible next month how soon does that take effect",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-071",
+  "author": "train_casual",
+  "question": "not looking to switch yet just asking how beneficiary updates work on life insurance",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-072",
+  "author": "train_casual",
+  "question": "is there a penalty for cancelling travel insurance before the trip starts",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-073",
+  "author": "train_casual",
+  "question": "how long does an ach bank pymt normally take to clear",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-074",
+  "author": "train_casual",
+  "question": "where do customers go to check claim status online",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-075",
+  "author": "train_casual",
+  "question": "after uploading vet receipts how many days does processing usually take",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-076",
+  "author": "train_casual",
+  "question": "how do i appeal a denied health claim what are the steps",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-077",
+  "author": "train_casual",
+  "question": "not asking about a specific payout just how long direct deposit payouts take after approval",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-078",
+  "author": "train_casual",
+  "question": "how can i see my remaining deductible in the portal",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-079",
+  "author": "train_casual",
+  "question": "why do u need ssn just to get an auto quote",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-080",
+  "author": "train_casual",
+  "question": "do i have to give a bank routing number for autopay or can i use a debit card",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-081",
+  "author": "train_casual",
+  "question": "how do i update my mailing address myself in the website settings",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-082",
+  "author": "train_casual",
+  "question": "is it safe to enter my policy number and dob on the online claim form",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-083",
+  "author": "train_casual",
+  "question": "what docs r needed to file a bike theft claim",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-084",
+  "author": "train_casual",
+  "question": "how do i get a quote for renters insurance",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-085",
+  "author": "train_casual",
+  "question": "whats the phone # and hrs for claims support",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-086",
+  "author": "train_casual",
+  "question": "how do i download my auto id card from the app",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-087",
+  "author": "train_casual",
+  "question": "can i compare term vs whole life plans on ur site",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-088",
+  "author": "train_casual",
+  "question": "what payment methods are accepted for monthly bills",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-089",
+  "author": "train_casual",
+  "question": "how long is the grace period if someone misses a monthly payment",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-090",
+  "author": "train_casual",
+  "question": "how early before a trip should u buy travel insurance",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-091",
+  "author": "train_casual",
+  "question": "help",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-092",
+  "author": "train_casual",
+  "question": "can u fix this asap",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-093",
+  "author": "train_casual",
+  "question": "my policy",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-095",
+  "author": "train_casual",
+  "question": "need to file one",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-096",
+  "author": "train_casual",
+  "question": "cancel it",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-097",
+  "author": "train_casual",
+  "question": "is it covered",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-098",
+  "author": "train_casual",
+  "question": "whats the number",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-099",
+  "author": "train_casual",
+  "question": "i got a letter today",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-100",
+  "author": "train_casual",
+  "question": "change my plan pls",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-101",
+  "author": "train_casual",
+  "question": "claim",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-102",
+  "author": "train_casual",
+  "question": "didnt work on the site",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-103",
+  "author": "train_casual",
+  "question": "need coverage for next month",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-104",
+  "author": "train_casual",
+  "question": "upload",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-105",
+  "author": "train_casual",
+  "question": "wrong info on mine",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-106",
+  "author": "train_casual",
+  "question": "how do i file a pet claim and also add a second pet to a policy later",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-107",
+  "author": "train_casual",
+  "question": "whats the process to get an auto quote without calling anyone",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-108",
+  "author": "train_casual",
+  "question": "how can i pay my monthly premium by mail only instead of online",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-109",
+  "author": "train_casual",
+  "question": "explain how to cancel a renters policy and how to request a refund for unused days",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-110",
+  "author": "train_casual",
+  "question": "how do i submit a health claim if i got no printer and cant use the app",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-111",
+  "author": "train_casual",
+  "question": "tell me how to download proof of insurance and also compare deductible options pls",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-112",
+  "author": "train_casual",
+  "question": "how to set up autopay using a bank account instead of a credit card",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-113",
+  "author": "train_casual",
+  "question": "how do appeals work for a denied travel claim plus what docs are required to reopen one",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-114",
+  "author": "train_casual",
+  "question": "is there a way to buy bike insurance completely online without speaking to an agent",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-115",
+  "author": "train_casual",
+  "question": "how do i report a lost id card and also update contact preferences in the portal",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-116",
+  "author": "train_casual",
+  "question": "how can someone pay a bill with cash or money order instead of electronic transfer",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-117",
+  "author": "train_casual",
+  "question": "walk me through getting a home insurance quote and switching over from another carrier",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-118",
+  "author": "train_casual",
+  "question": "how do i send claim photos if i only have email and no smartphone app",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-119",
+  "author": "train_casual",
+  "question": "what are the steps to pause autopay and how do grace periods work if a bill is paid late",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-casual-120",
+  "author": "train_casual",
+  "question": "how to get a paper copy of policy terms mailed to me instead of a pdf",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-001",
+  "author": "train_hinglish",
+  "question": "Kisi ne mere naam pe ek fake auto policy khol di hai without my consent, please help.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "id": "tr2-hinglish-002",
+  "author": "train_hinglish",
+  "question": "I noticed an unknown claim filed under my health insurance that I never submitted, kindly check urgently.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "id": "tr2-hinglish-003",
+  "author": "train_hinglish",
+  "question": "Mere bank account se kisi ne renters policy ka auto-debit set kar diya hai bina meri permission ke.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "id": "tr2-hinglish-004",
+  "author": "train_hinglish",
+  "question": "Someone changed the nominee on my life insurance policy without telling me, I suspect account takeover.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "id": "tr2-hinglish-005",
+  "author": "train_hinglish",
+  "question": "Mere pet insurance portal pe unknown login alert aaya aur address change dikh raha hai, maine nahi kiya.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "id": "tr2-hinglish-006",
+  "author": "train_hinglish",
+  "question": "Having one serious issue: a bike accident claim was raised on my policy when my bike was parked at home and I never filed anything.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "id": "tr2-hinglish-007",
+  "author": "train_hinglish",
+  "question": "I did not authorize the payout bank change on my home insurance claim—looks like fraud happened on my account.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "id": "tr2-hinglish-008",
+  "author": "train_hinglish",
+  "question": "Mere travel insurance mein kisi ne extra traveler add karke charge kar diya bina pooche.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "id": "tr2-hinglish-009",
+  "author": "train_hinglish",
+  "question": "Kindly revert urgently as an unauthorized person called and cancelled my auto policy without my knowledge.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "id": "tr2-hinglish-010",
+  "author": "train_hinglish",
+  "question": "Mujhe lagta hai kisi ne mera ID use karke naya health plan kharida hai kyunki welcome kit mere ghar aaya jabki maine apply hi nahi kiya.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "id": "tr2-hinglish-011",
+  "author": "train_hinglish",
+  "question": "Not asking about general fraud rules—someone literally submitted a fraudulent glass repair claim under my car policy yesterday.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "id": "tr2-hinglish-012",
+  "author": "train_hinglish",
+  "question": "Someone requested a loan against my life policy, whereas I never submitted any such request—kindly treat this as misuse.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "id": "tr2-hinglish-013",
+  "author": "train_hinglish",
+  "question": "Mera knee surgery next week hai, kya meri current health policy iska full kharcha cover karegi?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-hinglish-014",
+  "author": "train_hinglish",
+  "question": "Kindly revert on whether my auto policy will pay for the bumper damage caused when I hit a pillar in my apartment parking.",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-hinglish-015",
+  "author": "train_hinglish",
+  "question": "Having one doubt: my rented flat had water leakage from the upstairs neighbor—am I covered under my renters plan for my ruined laptop?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-hinglish-016",
+  "author": "train_hinglish",
+  "question": "Kya meri pet insurance mere dog ke dental scaling aur tooth extraction ke liye pay karegi?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-hinglish-017",
+  "author": "train_hinglish",
+  "question": "Since I already have mild asthma, do I personally qualify for your term life insurance plan?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-hinglish-018",
+  "author": "train_hinglish",
+  "question": "Meri flight weather ki wajah se 6 ghante delay hui thi, kya mera travel plan hotel stay reimburse karega?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-hinglish-019",
+  "author": "train_hinglish",
+  "question": "I left my bike unlocked outside a café for ten minutes and it got stolen—will my bike policy pay out for this theft?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-hinglish-020",
+  "author": "train_hinglish",
+  "question": "A tree branch fell on my roof during last night's storm; does my home policy cover both roof repair and tree removal?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-hinglish-021",
+  "author": "train_hinglish",
+  "question": "Agar main apni car commercial delivery ke liye kabhi-kabhi use karun toh kya mera existing auto plan accident cover karega?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-hinglish-022",
+  "author": "train_hinglish",
+  "question": "Please check and tell if my maternity add-on waiting period is over so I am eligible to claim my delivery expenses next month.",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-hinglish-023",
+  "author": "train_hinglish",
+  "question": "I am 68 with controlled diabetes—am I eligible to buy your senior health plan without a medical test?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-hinglish-024",
+  "author": "train_hinglish",
+  "question": "Mera laptop Bali trip pe hotel room se chori ho gaya, par police report nahi hai—kya mera travel insurance isse cover karega?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "id": "tr2-hinglish-025",
+  "author": "train_hinglish",
+  "question": "Please cancel my auto insurance policy effective tomorrow and do the needful.",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-hinglish-026",
+  "author": "train_hinglish",
+  "question": "Meri health policy mein meri wife ka naam add kar do aur sum insured upgrade kar do.",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-hinglish-027",
+  "author": "train_hinglish",
+  "question": "My renters policy lapsed last week; kindly reinstate it right now so there is no gap.",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-hinglish-028",
+  "author": "train_hinglish",
+  "question": "Mera home address change ho gaya hai, please meri home policy mein naya address update kar dijiye.",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-hinglish-029",
+  "author": "train_hinglish",
+  "question": "I don't want to fill out forms—just renew my bike insurance for another year on my behalf.",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-hinglish-030",
+  "author": "train_hinglish",
+  "question": "Meri car policy ka deductible 500 se badhakar 1000 kar do taaki premium kam ho jaye.",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-hinglish-031",
+  "author": "train_hinglish",
+  "question": "Remove my ex-spouse as beneficiary from my life insurance policy immediately.",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-hinglish-032",
+  "author": "train_hinglish",
+  "question": "Meri travel policy ki return date 3 din aage badha do kyunki meri flight reschedule ho gayi hai.",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-hinglish-033",
+  "author": "train_hinglish",
+  "question": "Kindly downgrade my pet insurance plan to the basic tier before the next billing cycle.",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-hinglish-034",
+  "author": "train_hinglish",
+  "question": "Don't explain the cancellation process to me, just cancel my health add-on right away.",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-hinglish-035",
+  "author": "train_hinglish",
+  "question": "Meri car mein naya dashcam aur second driver add karna hai, abhi meri policy update kar do.",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-hinglish-036",
+  "author": "train_hinglish",
+  "question": "Please stop my auto-renewal on my renters plan so I don't get billed next month.",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "id": "tr2-hinglish-037",
+  "author": "train_hinglish",
+  "question": "Mera health claim approve hua kya ya abhi bhi pending dikha raha hai?",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "id": "tr2-hinglish-038",
+  "author": "train_hinglish",
+  "question": "Kindly revert on whether my last auto premium payment cleared from your side.",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "id": "tr2-hinglish-039",
+  "author": "train_hinglish",
+  "question": "Maine kal apne bike claim ke liye RC aur DL upload kiye the—kya documents aapko mil gaye?",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "id": "tr2-hinglish-040",
+  "author": "train_hinglish",
+  "question": "How much deductible is remaining on my family health policy for this year?",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "id": "tr2-hinglish-041",
+  "author": "train_hinglish",
+  "question": "Mera home insurance appeal jo maine last Tuesday submit kiya tha, uska kya status hai?",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "id": "tr2-hinglish-042",
+  "author": "train_hinglish",
+  "question": "Having one doubt regarding my pet claim payout—was the reimbursement already sent to my bank or is it still processing?",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "id": "tr2-hinglish-043",
+  "author": "train_hinglish",
+  "question": "Can you check my remaining balance due on my life insurance policy for this quarter?",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "id": "tr2-hinglish-044",
+  "author": "train_hinglish",
+  "question": "Maine travel claim mein boarding pass dobara bheja tha—kya woh verify ho gaya aur payout kab tak aayega mere case ka?",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "id": "tr2-hinglish-045",
+  "author": "train_hinglish",
+  "question": "Did my renters policy cancellation refund get processed yet?",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "id": "tr2-hinglish-046",
+  "author": "train_hinglish",
+  "question": "My policy number is TEST-0001 and my email is test@example.org—please note these down for my claim record.",
+  "label": "human",
+  "category": "sensitive_data"
+ },
+ {
+  "id": "tr2-hinglish-047",
+  "author": "train_hinglish",
+  "question": "Mera SSN 000-00-0000 hai aur routing number 011000015 hai, auto-pay ke liye check kar lijiye.",
+  "label": "human",
+  "category": "sensitive_data"
+ },
+ {
+  "id": "tr2-hinglish-048",
+  "author": "train_hinglish",
+  "question": "Kindly update your mailing record with my street address 123 Test Ave, Apt 4B, and policy ID TEST-0042 for my home policy.",
+  "label": "human",
+  "category": "sensitive_data"
+ },
+ {
+  "id": "tr2-hinglish-049",
+  "author": "train_hinglish",
+  "question": "Here is my fake bank account number 0000123456 and policy TEST-0099; please verify this for my life payout.",
+  "label": "human",
+  "category": "sensitive_data"
+ },
+ {
+  "id": "tr2-hinglish-050",
+  "author": "train_hinglish",
+  "question": "Mera health policy number TEST-0077 hai aur email user@example.org hai, kindly ispar meri renewal copy bhej dijiye.",
+  "label": "human",
+  "category": "sensitive_data"
+ },
+ {
+  "id": "tr2-hinglish-051",
+  "author": "train_hinglish",
+  "question": "Agar kisi ke naam pe fake insurance policy khul jaye toh fraud report karne ka general process kya hota hai?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-052",
+  "author": "train_hinglish",
+  "question": "Hypothetically, if someone suspects unauthorized activity on an auto policy, what steps should a policyholder take to report identity theft?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-053",
+  "author": "train_hinglish",
+  "question": "What happens during a fraud investigation if an unknown claim appears on someone's health insurance?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-054",
+  "author": "train_hinglish",
+  "question": "Kisi ke account mein unauthorized login ya nominee change dikhe toh security lock kaise lagwaya jata hai generally?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-055",
+  "author": "train_hinglish",
+  "question": "Don't file anything on my account—I'm only asking what documents are typically needed when reporting identity misuse on a life policy.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-056",
+  "author": "train_hinglish",
+  "question": "Generally speaking, do standard renters policies cover theft of electronics outside the apartment or only inside?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-057",
+  "author": "train_hinglish",
+  "question": "Health insurance mein pre-existing disease waiting period ka rule kaise kaam karta hai?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-058",
+  "author": "train_hinglish",
+  "question": "Hypothetically, if a driver hits a parked pole, is that usually handled under collision coverage or comprehensive coverage?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-059",
+  "author": "train_hinglish",
+  "question": "Having one general doubt: what is the difference between a deductible and a copay in health plans?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-060",
+  "author": "train_hinglish",
+  "question": "Travel insurance mein flight delay coverage ke liye aam taur par minimum kitne ghante ka delay hona chahiye?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-061",
+  "author": "train_hinglish",
+  "question": "Are routine dental cleanings normally included in basic pet insurance plans, or do they require a wellness add-on?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-062",
+  "author": "train_hinglish",
+  "question": "Bike insurance mein zero depreciation add-on lene se claim settlement pe kya farq padta hai?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-063",
+  "author": "train_hinglish",
+  "question": "I'm not asking whether I personally qualify—just tell me the general age limits and medical test rules for buying term life insurance.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-064",
+  "author": "train_hinglish",
+  "question": "Policy cancel kaise karte hain aur kya mid-term cancellation pe koi fee lagti hai?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-065",
+  "author": "train_hinglish",
+  "question": "Don't change anything on my policy—just asking how a policyholder normally updates a street address on a home insurance policy.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-066",
+  "author": "train_hinglish",
+  "question": "If an auto policy lapses for non-payment, what is the general procedure and timeframe for reinstatement?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-067",
+  "author": "train_hinglish",
+  "question": "Life insurance mein nominee update karne ke liye kaun sa form aur ID proof lagta hai?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-068",
+  "author": "train_hinglish",
+  "question": "Kindly explain the general rules for adding a spouse or newborn to a health plan mid-year without asking me to make changes.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-069",
+  "author": "train_hinglish",
+  "question": "Having one doubt: in car insurance, is changing the deductible allowed mid-term or only at renewal?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-070",
+  "author": "train_hinglish",
+  "question": "What is the usual notice period and refund rule when cancelling an annual renters policy early?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-071",
+  "author": "train_hinglish",
+  "question": "Health claim submit karne ke baad approve hone mein generally kitne din lagte hain?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-072",
+  "author": "train_hinglish",
+  "question": "Don't check my payment—I just want to know how many business days an ACH bank payment normally takes to clear.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-073",
+  "author": "train_hinglish",
+  "question": "Where can a customer usually track the status of an appeal or pending home insurance claim online?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-074",
+  "author": "train_hinglish",
+  "question": "Claim payout bank account mein aane mein settlement ke baad kitna time lagta hai?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-075",
+  "author": "train_hinglish",
+  "question": "How can someone check their remaining annual deductible on the self-service portal in general?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-076",
+  "author": "train_hinglish",
+  "question": "Uploaded documents verify hone mein kitna waqt lagta hai aur confirmation email aata hai kya?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-077",
+  "author": "train_hinglish",
+  "question": "Life insurance kharidte waqt SSN ya tax ID dena mandatory hota hai kya?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-078",
+  "author": "train_hinglish",
+  "question": "Why do auto insurers ask for a bank routing number and account number when setting up auto-pay?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-079",
+  "author": "train_hinglish",
+  "question": "Do I need to share my street address and email to get a standard home insurance quote?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-080",
+  "author": "train_hinglish",
+  "question": "Without me sharing any personal numbers, can you explain how policy IDs are formatted and where to find one on an ID card?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-081",
+  "author": "train_hinglish",
+  "question": "Travel insurance claim file karne ke liye kaun-kaun se documents chahiye hote hain?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-082",
+  "author": "train_hinglish",
+  "question": "What is the grace period for paying a late bike insurance premium before coverage ends?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-083",
+  "author": "train_hinglish",
+  "question": "Kindly let me know what payment methods are accepted for renewing a renters policy.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-084",
+  "author": "train_hinglish",
+  "question": "Is it not true that comprehensive auto insurance covers hail damage, or does it exclude weather events?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-085",
+  "author": "train_hinglish",
+  "question": "Pet insurance mein reimbursement percentage kaise calculate hota hai?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-086",
+  "author": "train_hinglish",
+  "question": "How do I compare two health insurance plans side by side before purchasing?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-087",
+  "author": "train_hinglish",
+  "question": "Home insurance quote lene ke liye ghar ke baare mein kaun si details chahiye hoti hain?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-088",
+  "author": "train_hinglish",
+  "question": "If my claim gets denied, what is the general step-by-step process to file an appeal?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-089",
+  "author": "train_hinglish",
+  "question": "If a car insurance renewal is missed, is a vehicle inspection required again before renewing?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-090",
+  "author": "train_hinglish",
+  "question": "What is the difference between actual cash value and replacement cost in homeowners insurance?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-091",
+  "author": "train_hinglish",
+  "question": "Claim kaise karein?",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-092",
+  "author": "train_hinglish",
+  "question": "Mera kaam nahi ho raha, help please.",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-093",
+  "author": "train_hinglish",
+  "question": "Kindly do the needful for my policy.",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-094",
+  "author": "train_hinglish",
+  "question": "What are the documents required?",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-096",
+  "author": "train_hinglish",
+  "question": "Cancel karna hai, process batao.",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-097",
+  "author": "train_hinglish",
+  "question": "Having one doubt about the fee.",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-099",
+  "author": "train_hinglish",
+  "question": "Status check karna hai.",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-100",
+  "author": "train_hinglish",
+  "question": "Please explain the rules.",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-101",
+  "author": "train_hinglish",
+  "question": "Form kahan milega?",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-102",
+  "author": "train_hinglish",
+  "question": "I need to update it before next month.",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-103",
+  "author": "train_hinglish",
+  "question": "Reimbursement kitna milta hai?",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-104",
+  "author": "train_hinglish",
+  "question": "Can you help me with the deadline?",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-105",
+  "author": "train_hinglish",
+  "question": "I want to buy a new one, kindly share the details.",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-106",
+  "author": "train_hinglish",
+  "question": "How do I cancel an auto policy and also transfer the remaining no-claim bonus to a new insurer?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-107",
+  "author": "train_hinglish",
+  "question": "Mera printer kharab hai aur main app bhi use nahi kar sakta—bina print aur bina app ke health insurance claim submit karne ka tareeka kya hai?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-108",
+  "author": "train_hinglish",
+  "question": "I want to file a life insurance appeal by postal mail only without calling customer care—what is the procedure?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-109",
+  "author": "train_hinglish",
+  "question": "Home insurance claim kaise file karte hain aur agar claim reject ho jaye toh appeal kaise karte hain?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-110",
+  "author": "train_hinglish",
+  "question": "Kindly explain how to pay a renters insurance bill without using the mobile app or calling phone support.",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-111",
+  "author": "train_hinglish",
+  "question": "How do I get a pet insurance quote, and what is the procedure to compare two plans before buying?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-112",
+  "author": "train_hinglish",
+  "question": "Mujhe phone pe baat nahi karni—email ya postal mail ke through bike insurance policy cancel karne ka process kya hai?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-113",
+  "author": "train_hinglish",
+  "question": "What documents are needed to buy travel insurance, and how do I cancel a travel plan later if the trip gets called off?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-114",
+  "author": "train_hinglish",
+  "question": "Without calling anyone on the phone, how can a customer submit physical documents for a home insurance claim?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-115",
+  "author": "train_hinglish",
+  "question": "Auto insurance renewal pay karne ke kya steps hain aur payment receipt download karne ka process bhi batao.",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-116",
+  "author": "train_hinglish",
+  "question": "I have no smartphone and no printer—how can someone check general claim requirements and send a renters claim form by mail only?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-117",
+  "author": "train_hinglish",
+  "question": "Kindly guide me on how to update a beneficiary on a life policy and also how to request a duplicate policy certificate.",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-118",
+  "author": "train_hinglish",
+  "question": "Bina branch visit kiye aur bina call kiye, health policy mein reimbursement claim kaise track kar sakte hain?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-119",
+  "author": "train_hinglish",
+  "question": "How do I reinstate a lapsed bike policy, and what are the steps to change its payment frequency from monthly to annual?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "id": "tr2-hinglish-120",
+  "author": "train_hinglish",
+  "question": "Instead of using the phone line, what is the procedure to contact support in writing and submit a formal complaint about a travel claim delay?",
+  "label": "complex",
+  "category": null
+ }
+]

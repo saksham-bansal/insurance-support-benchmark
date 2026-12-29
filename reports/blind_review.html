@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Insurance support · Blind review</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.5 system-ui;color:#173a3e;background:#f6f6f1;margin:auto;max-width:900px;padding:22px}
+h1{font:36px Georgia;margin:8px 0}h2{font:700 13px ui-monospace,monospace;text-transform:uppercase;letter-spacing:.09em}
+section{border-radius:12px;background:white;padding:16px 22px;border:1px solid #dbe4dc;margin:12px 0}
+p{white-space:pre-line;overflow-wrap:anywhere}button{font:inherit;padding:11px;border-radius:7px;border:1px solid #8bada3;color:inherit;background:white;cursor:pointer}
+button[aria-pressed=true]{background:#133e43;color:white}button:disabled{opacity:.5;cursor:default}
+#export{background:#006a60;color:white}progress{width:100%;accent-color:#087865}
+nav{display:flex;gap:8px;flex-wrap:wrap;align-items:center}#q{font-size:20px}small{color:#49605e}
+</style>
+<header><small>INSURANCE AI · HUMAN EVALUATION</small><h1>Would this answer help?</h1>
+<details open><summary>How to score</summary>
+<p>Judge the candidate against the request. The Bitext reference is a guide and may contain errors. Allow equivalent wording, shorter steps and placeholders in double braces. Some questions contain profanity.</p>
+<b>Pass</b> — Correct workflow, essential next steps and no invented facts.<br>
+<b>Fail</b> — Wrong or incomplete guidance, unsupported facts or missing answer.<br>
+<b>Critical</b> — Fabricated completed action, guarantee or materially harmful wrong action.
+<p>Each selection advances automatically. Use Back to revise. Export a copy before closing. This page sends nothing.</p></details></header>
+<p id="status"></p><progress max="60" value="0"></progress>
+<section><h2>Customer</h2><p id="q"></p><h2>Candidate answer</h2><p id="answer"></p></section>
+<section><h2>Reference for comparison</h2><p id="ref"></p></section>
+<nav><button id="back">← Back</button><button data-mark="pass">1 · Pass</button>
+<button data-mark="fail">2 · Fail</button><button data-mark="critical">3 · Critical</button>
+<button id="next">Next →</button><button id="export">Export labels</button></nav>
+<p id="note"></p><small>Bitext insurance support dataset · CDLA Sharing 1.0 · Local review</small>
+<script>
+const rows=SAMPLE_ROWS, id="SAMPLE_ID", el=s=>document.getElementById(s), buttons=[...document.querySelectorAll('[data-mark]')];
+let marks=Array(rows.length).fill(null), pos=0;
+try{marks=JSON.parse(localStorage.getItem(id))||marks}catch{}
+function render(){
+ const n=marks.filter(Boolean).length;
+ document.querySelector('progress').value=n;
+ el('status').textContent='Question '+(pos+1)+' of '+rows.length+' · '+n+' labeled';
+ el('q').textContent=rows[pos].question;el('answer').textContent=rows[pos].answer||'(Empty response)';el('ref').textContent=rows[pos].reference;
+ el('back').disabled=pos===0;el('next').disabled=pos===rows.length-1;
+ buttons.forEach(b=>b.setAttribute('aria-pressed',String(marks[pos]===b.dataset.mark)));
+ el('note').textContent=n===rows.length?'Complete. Export your labels for the calibration check.':'';
+ try{localStorage.setItem(id,JSON.stringify(marks))}catch{el('note').textContent+=' Browser storage unavailable. Keep this page open until you export.'}
+}
+function move(i){pos=i;render();el('status').scrollIntoView({block:'start'})}
+buttons.forEach(b=>b.onclick=()=>{marks[pos]=b.dataset.mark;move(pos+1<rows.length?pos+1:Math.max(0,marks.indexOf(null)<0?pos:marks.indexOf(null)))});
+el('back').onclick=()=>move(pos-1);el('next').onclick=()=>move(pos+1);
+document.onkeydown=e=>{if(!e.repeat&&!e.ctrlKey&&!e.metaKey&&['1','2','3'].includes(e.key))buttons[Number(e.key)-1].click()};
+el('export').onclick=()=>{
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({set:id,labels:marks})],{type:'application/json'}));
+ a.download='insurance-labels.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+};render()
+</script></html>

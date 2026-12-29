@@ -1,0 +1,15 @@
+{
+  "accuracy": 0.975,
+  "errors": {
+    "accept_settlement -> negotiate_settlement": 1,
+    "information_health_insurance -> information_home_insurance": 1,
+    "information_life_insurance -> information_travel_insurance": 1,
+    "negotiate_settlement -> accept_settlement": 1,
+    "negotiate_settlement -> reject_settlement": 1
+  },
+  "iterations": 39,
+  "macro_f1": 0.9760424760424761,
+  "n": 200,
+  "split": "val",
+  "system": "tfidf"
+}

@@ -1,0 +1,172 @@
+{
+  "inputs": "bebc53865e0ce708be74c2f10951168fa4fa85b831eecdf93032d07c0fbdf55e",
+  "adapter": "7914938cd651e6fabc2758a9d827cdedce426c5b4366ac403fe78ea9b9a1e8b5",
+  "judge": "qwen/qwen4-35b-a3b",
+  "hosted": {
+    "frontier": "openai/gpt-5.4",
+    "budget": "openai/gpt-5.4-nano"
+  },
+  "systems": {
+    "tuned": {
+      "n": 200,
+      "valid": 200,
+      "correct": 196,
+      "extra_slots": 18,
+      "missing_slots": 55,
+      "malformed_braces": 0,
+      "review_claim": 0,
+      "judge": {
+        "pass": 197,
+        "fail": 3
+      },
+      "joint": 195
+    },
+    "base": {
+      "n": 200,
+      "valid": 198,
+      "correct": 171,
+      "extra_slots": 79,
+      "missing_slots": 177,
+      "malformed_braces": 0,
+      "review_claim": 0,
+      "judge": {
+        "pass": 167,
+        "fail": 31,
+        "ungraded": 2
+      },
+      "joint": 154,
+      "tuned_minus_system": {
+        "both": 153,
+        "neither": 4,
+        "base_only": 1,
+        "tuned_only": 42,
+        "delta_pp": 20.5,
+        "exact_p": 1.000444171950221e-11,
+        "bootstrap_95_pp": [
+          16.0,
+          25.0
+        ]
+      }
+    },
+    "embedding": {
+      "n": 200,
+      "valid": 200,
+      "correct": 197,
+      "extra_slots": 17,
+      "missing_slots": 54,
+      "malformed_braces": 0,
+      "review_claim": 0,
+      "judge": {
+        "pass": 197,
+        "fail": 3
+      },
+      "joint": 196,
+      "tuned_minus_system": {
+        "both": 193,
+        "neither": 2,
+        "base_only": 3,
+        "tuned_only": 2,
+        "delta_pp": -0.5,
+        "exact_p": 1.0,
+        "bootstrap_95_pp": [
+          -2.5,
+          1.5
+        ]
+      }
+    },
+    "tfidf": {
+      "n": 200,
+      "valid": 200,
+      "correct": 195,
+      "extra_slots": 17,
+      "missing_slots": 55,
+      "malformed_braces": 0,
+      "review_claim": 0,
+      "judge": {
+        "pass": 194,
+        "fail": 6
+      },
+      "joint": 194,
+      "tuned_minus_system": {
+        "both": 190,
+        "neither": 1,
+        "base_only": 4,
+        "tuned_only": 5,
+        "delta_pp": 0.5,
+        "exact_p": 1.0,
+        "bootstrap_95_pp": [
+          -2.0,
+          3.0
+        ]
+      }
+    },
+    "frontier": {
+      "n": 200,
+      "valid": 200,
+      "correct": 189,
+      "extra_slots": 105,
+      "missing_slots": 56,
+      "malformed_braces": 0,
+      "review_claim": 0,
+      "judge": {
+        "pass": 199,
+        "fail": 1
+      },
+      "cost_usd": 0.0,
+      "latency_s_p50_p95": [
+        3.169,
+        5.627
+      ],
+      "prompt_tokens": 263357,
+      "completion_tokens": 20293,
+      "joint": 189,
+      "uncached_price_estimate_usd": 0.9627875,
+      "tuned_minus_system": {
+        "both": 187,
+        "neither": 3,
+        "base_only": 2,
+        "tuned_only": 8,
+        "delta_pp": 3.0,
+        "exact_p": 0.109375,
+        "bootstrap_95_pp": [
+          0.5,
+          5.5
+        ]
+      }
+    },
+    "budget": {
+      "n": 200,
+      "valid": 200,
+      "correct": 173,
+      "extra_slots": 136,
+      "missing_slots": 116,
+      "malformed_braces": 0,
+      "review_claim": 0,
+      "judge": {
+        "pass": 196,
+        "fail": 4
+      },
+      "cost_usd": 0.0,
+      "latency_s_p50_p95": [
+        1.4,
+        1.754
+      ],
+      "prompt_tokens": 263357,
+      "completion_tokens": 25452,
+      "joint": 173,
+      "uncached_price_estimate_usd": 0.0844864,
+      "tuned_minus_system": {
+        "both": 170,
+        "neither": 2,
+        "base_only": 3,
+        "tuned_only": 25,
+        "delta_pp": 11.0,
+        "exact_p": 2.744048833847046e-05,
+        "bootstrap_95_pp": [
+          7.5,
+          14.5
+        ]
+      }
+    }
+  }
+}

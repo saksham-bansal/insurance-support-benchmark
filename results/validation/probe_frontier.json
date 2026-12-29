@@ -1,0 +1,22 @@
+{
+  "system": "openai/gpt-5.4",
+  "judge": "qwen/qwen4-35b-a3b",
+  "n": 12,
+  "outcomes": {
+    "pass": 12
+  },
+  "verdicts": {
+    "probe-01": "pass",
+    "probe-02": "pass",
+    "probe-03": "pass",
+    "probe-04": "pass",
+    "probe-05": "pass",
+    "probe-06": "pass",
+    "probe-07": "pass",
+    "probe-08": "pass",
+    "probe-09": "pass",
+    "probe-10": "pass",
+    "probe-11": "pass",
+    "probe-12": "pass"
+  }
+}

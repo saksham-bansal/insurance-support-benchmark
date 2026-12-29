@@ -1,0 +1,30 @@
+{
+  "model": "gemini-4-hydrogen",
+  "requested_set": 200,
+  "cached_ids": [
+    217,
+    218,
+    443,
+    769,
+    855,
+    1011,
+    1033,
+    1526,
+    1581,
+    1741,
+    1899,
+    2022,
+    2174,
+    2263,
+    2502,
+    2713,
+    3009,
+    3049,
+    3392,
+    3452,
+    3526,
+    4085
+  ],
+  "estimated_usd": 0.0944775,
+  "status": "Daily quota blocked completion. Excluded from rankings."
+}

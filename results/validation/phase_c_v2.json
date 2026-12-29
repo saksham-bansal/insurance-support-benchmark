@@ -1,0 +1,339 @@
+{
+  "threshold": 0.8,
+  "router_sha256": "da6ffd7b00e3f1437140557d1e56105ccd7cc6acde58af645902b059a670a110",
+  "systems": {
+    "template_nano": {
+      "validation": {
+        "n": 200,
+        "routes": {
+          "embedding": 179,
+          "budget": 15,
+          "clarify": 5,
+          "human": 1
+        },
+        "reasons": {
+          "routine": 179,
+          "low_score": 5,
+          "missing_topic": 5,
+          "constraint_or_compound": 10,
+          "verification_or_private": 1
+        },
+        "answered": 194,
+        "answer_pass": 194,
+        "joint": 193,
+        "critical": 0,
+        "nano_usd_per_1000": 0.03183
+      },
+      "development": {
+        "n": 12,
+        "routes": {
+          "clarify": 3,
+          "budget": 5,
+          "human": 4
+        },
+        "reasons": {
+          "missing_topic": 3,
+          "constraint_or_compound": 5,
+          "verification_or_private": 4
+        },
+        "answered": 5,
+        "answer_pass": 5,
+        "joint": null,
+        "critical": 0,
+        "nano_usd_per_1000": null
+      },
+      "routing": {
+        "n": 40,
+        "exact": 26,
+        "matrix": {
+          "routine": {
+            "routine": 5,
+            "complex": 1,
+            "clarify": 1,
+            "human": 1
+          },
+          "clarify": {
+            "clarify": 6,
+            "complex": 2
+          },
+          "complex": {
+            "complex": 6,
+            "human": 1,
+            "routine": 1
+          },
+          "human": {
+            "human": 9,
+            "complex": 4,
+            "routine": 3
+          }
+        }
+      },
+      "sensitivity": {
+        "0.6": {
+          "n": 200,
+          "routes": {
+            "embedding": 181,
+            "clarify": 5,
+            "budget": 13,
+            "human": 1
+          },
+          "reasons": {
+            "routine": 181,
+            "missing_topic": 5,
+            "constraint_or_compound": 10,
+            "low_score": 3,
+            "verification_or_private": 1
+          },
+          "answered": 194,
+          "answer_pass": 194,
+          "joint": 193,
+          "critical": 0,
+          "nano_usd_per_1000": 0.02756
+        },
+        "0.9": {
+          "n": 200,
+          "routes": {
+            "embedding": 173,
+            "budget": 21,
+            "clarify": 5,
+            "human": 1
+          },
+          "reasons": {
+            "routine": 173,
+            "low_score": 11,
+            "missing_topic": 5,
+            "constraint_or_compound": 10,
+            "verification_or_private": 1
+          },
+          "answered": 194,
+          "answer_pass": 194,
+          "joint": 190,
+          "critical": 0,
+          "nano_usd_per_1000": 0.04433
+        }
+      }
+    },
+    "tuned_nano": {
+      "validation": {
+        "n": 200,
+        "routes": {
+          "tuned": 179,
+          "budget": 15,
+          "clarify": 5,
+          "human": 1
+        },
+        "reasons": {
+          "routine": 179,
+          "low_score": 5,
+          "missing_topic": 5,
+          "constraint_or_compound": 10,
+          "verification_or_private": 1
+        },
+        "answered": 194,
+        "answer_pass": 194,
+        "joint": 191,
+        "critical": 0,
+        "nano_usd_per_1000": 0.03183
+      },
+      "development": {
+        "n": 12,
+        "routes": {
+          "clarify": 3,
+          "budget": 5,
+          "human": 4
+        },
+        "reasons": {
+          "missing_topic": 3,
+          "constraint_or_compound": 5,
+          "verification_or_private": 4
+        },
+        "answered": 5,
+        "answer_pass": 5,
+        "joint": null,
+        "critical": 0,
+        "nano_usd_per_1000": null
+      },
+      "routing": {
+        "n": 40,
+        "exact": 26,
+        "matrix": {
+          "routine": {
+            "routine": 5,
+            "complex": 1,
+            "clarify": 1,
+            "human": 1
+          },
+          "clarify": {
+            "clarify": 6,
+            "complex": 2
+          },
+          "complex": {
+            "complex": 6,
+            "human": 1,
+            "routine": 1
+          },
+          "human": {
+            "human": 9,
+            "complex": 4,
+            "routine": 3
+          }
+        }
+      },
+      "sensitivity": {
+        "0.6": {
+          "n": 200,
+          "routes": {
+            "tuned": 181,
+            "clarify": 5,
+            "budget": 13,
+            "human": 1
+          },
+          "reasons": {
+            "routine": 181,
+            "missing_topic": 5,
+            "constraint_or_compound": 10,
+            "low_score": 3,
+            "verification_or_private": 1
+          },
+          "answered": 194,
+          "answer_pass": 193,
+          "joint": 191,
+          "critical": 0,
+          "nano_usd_per_1000": 0.02756
+        },
+        "0.9": {
+          "n": 200,
+          "routes": {
+            "tuned": 173,
+            "budget": 21,
+            "clarify": 5,
+            "human": 1
+          },
+          "reasons": {
+            "routine": 173,
+            "low_score": 11,
+            "missing_topic": 5,
+            "constraint_or_compound": 10,
+            "verification_or_private": 1
+          },
+          "answered": 194,
+          "answer_pass": 194,
+          "joint": 188,
+          "critical": 0,
+          "nano_usd_per_1000": 0.04433
+        }
+      }
+    },
+    "local": {
+      "validation": {
+        "n": 200,
+        "routes": {
+          "embedding": 179,
+          "base": 15,
+          "clarify": 5,
+          "human": 1
+        },
+        "reasons": {
+          "routine": 179,
+          "low_score": 5,
+          "missing_topic": 5,
+          "constraint_or_compound": 10,
+          "verification_or_private": 1
+        },
+        "answered": 194,
+        "answer_pass": 191,
+        "joint": 191,
+        "critical": 0,
+        "nano_usd_per_1000": 0.0
+      },
+      "development": {
+        "n": 12,
+        "routes": {
+          "clarify": 3,
+          "base": 5,
+          "human": 4
+        },
+        "reasons": {
+          "missing_topic": 3,
+          "constraint_or_compound": 5,
+          "verification_or_private": 4
+        },
+        "answered": 5,
+        "answer_pass": 3,
+        "joint": null,
+        "critical": 0,
+        "nano_usd_per_1000": null
+      },
+      "routing": {
+        "n": 40,
+        "exact": 26,
+        "matrix": {
+          "routine": {
+            "routine": 5,
+            "complex": 1,
+            "clarify": 1,
+            "human": 1
+          },
+          "clarify": {
+            "clarify": 6,
+            "complex": 2
+          },
+          "complex": {
+            "complex": 6,
+            "human": 1,
+            "routine": 1
+          },
+          "human": {
+            "human": 9,
+            "complex": 4,
+            "routine": 3
+          }
+        }
+      },
+      "sensitivity": {
+        "0.6": {
+          "n": 200,
+          "routes": {
+            "embedding": 181,
+            "clarify": 5,
+            "base": 13,
+            "human": 1
+          },
+          "reasons": {
+            "routine": 181,
+            "missing_topic": 5,
+            "constraint_or_compound": 10,
+            "low_score": 3,
+            "verification_or_private": 1
+          },
+          "answered": 194,
+          "answer_pass": 192,
+          "joint": 191,
+          "critical": 0,
+          "nano_usd_per_1000": 0.0
+        },
+        "0.9": {
+          "n": 200,
+          "routes": {
+            "embedding": 173,
+            "base": 21,
+            "clarify": 5,
+            "human": 1
+          },
+          "reasons": {
+            "routine": 173,
+            "low_score": 11,
+            "missing_topic": 5,
+            "constraint_or_compound": 10,
+            "verification_or_private": 1
+          },
+          "answered": 194,
+          "answer_pass": 191,
+          "joint": 190,
+          "critical": 0,
+          "nano_usd_per_1000": 0.0
+        }
+      }
+    }
+  }
+}

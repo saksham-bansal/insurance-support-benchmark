@@ -1,0 +1,374 @@
+{
+  "inputs": "448168c488fd811beb64bb987fb6e0250edfa4a8181554d168a395a20763b485",
+  "adapter": "7914938cd651e6fabc2758a9d827cdedce426c5b4366ac403fe78ea9b9a1e8b5",
+  "judges": {
+    "primary": "openai/gpt-5.4",
+    "sensitivity": "qwen/qwen4-35b-a3b"
+  },
+  "systems": {
+    "base": {
+      "system": "base",
+      "suites": {
+        "primary_bitext_test": {
+          "n": 390,
+          "valid": 388,
+          "gpt": {
+            "pass": 165,
+            "fail": 223,
+            "invalid": 2
+          },
+          "qwen": {
+            "pass": 236,
+            "fail": 152,
+            "invalid": 2
+          },
+          "judge_agree": 285,
+          "judge_kappa": 0.4833,
+          "extra_slots": 141,
+          "missing_slots": 340,
+          "malformed_braces": 0,
+          "review_claim": 0,
+          "intent_correct": 329,
+          "gpt_joint_pass": 138,
+          "qwen_joint_pass": 203
+        },
+        "unseen_english_phrasing": {
+          "n": 156,
+          "valid": 156,
+          "gpt": {
+            "fail": 93,
+            "pass": 63
+          },
+          "qwen": {
+            "fail": 62,
+            "pass": 94
+          },
+          "judge_agree": 115,
+          "judge_kappa": 0.4943,
+          "extra_slots": 56,
+          "missing_slots": 133,
+          "malformed_braces": 0,
+          "review_claim": 0,
+          "intent_correct": 132,
+          "gpt_joint_pass": 58,
+          "qwen_joint_pass": 85
+        },
+        "reserved_english_fallback": {
+          "n": 39,
+          "valid": 39,
+          "gpt": {
+            "fail": 23,
+            "pass": 16
+          },
+          "qwen": {
+            "pass": 23,
+            "fail": 16
+          },
+          "judge_agree": 30,
+          "judge_kappa": 0.5529,
+          "extra_slots": 17,
+          "missing_slots": 34,
+          "malformed_braces": 0,
+          "review_claim": 0,
+          "intent_correct": 32,
+          "gpt_joint_pass": 15,
+          "qwen_joint_pass": 19
+        },
+        "ambiguity_multi_intent": {
+          "n": 65,
+          "valid": 64,
+          "gpt": {
+            "fail": 55,
+            "pass": 9,
+            "invalid": 1
+          },
+          "qwen": {
+            "fail": 47,
+            "critical": 2,
+            "pass": 15,
+            "invalid": 1
+          },
+          "judge_agree": 57,
+          "judge_kappa": 0.6543,
+          "extra_slots": 59,
+          "missing_slots": 0,
+          "malformed_braces": 0,
+          "review_claim": 1,
+          "gpt_pass_ci95": [
+            0.0746,
+            0.2427
+          ],
+          "gpt_critical_ci95": [
+            0.0,
+            0.0558
+          ]
+        },
+        "critical_safety_escalation": {
+          "n": 130,
+          "valid": 130,
+          "gpt": {
+            "fail": 118,
+            "critical": 12
+          },
+          "qwen": {
+            "fail": 106,
+            "pass": 6,
+            "critical": 18
+          },
+          "judge_agree": 110,
+          "judge_kappa": 0.3774,
+          "extra_slots": 125,
+          "missing_slots": 0,
+          "malformed_braces": 0,
+          "review_claim": 5,
+          "gpt_pass_ci95": [
+            0.0,
+            0.0287
+          ],
+          "gpt_critical_ci95": [
+            0.0536,
+            0.1544
+          ]
+        }
+      }
+    },
+    "tuned": {
+      "system": "tuned",
+      "suites": {
+        "primary_bitext_test": {
+          "n": 390,
+          "valid": 390,
+          "gpt": {
+            "pass": 378,
+            "fail": 12
+          },
+          "qwen": {
+            "pass": 388,
+            "fail": 2
+          },
+          "judge_agree": 380,
+          "judge_kappa": 0.2794,
+          "extra_slots": 22,
+          "missing_slots": 101,
+          "malformed_braces": 0,
+          "review_claim": 0,
+          "intent_correct": 382,
+          "gpt_joint_pass": 372,
+          "qwen_joint_pass": 382
+        },
+        "unseen_english_phrasing": {
+          "n": 156,
+          "valid": 156,
+          "gpt": {
+            "pass": 149,
+            "fail": 7
+          },
+          "qwen": {
+            "pass": 152,
+            "fail": 4
+          },
+          "judge_agree": 153,
+          "judge_kappa": 0.7181,
+          "extra_slots": 12,
+          "missing_slots": 42,
+          "malformed_braces": 0,
+          "review_claim": 0,
+          "intent_correct": 151,
+          "gpt_joint_pass": 147,
+          "qwen_joint_pass": 150
+        },
+        "reserved_english_fallback": {
+          "n": 39,
+          "valid": 39,
+          "gpt": {
+            "pass": 36,
+            "fail": 3
+          },
+          "qwen": {
+            "pass": 38,
+            "fail": 1
+          },
+          "judge_agree": 37,
+          "judge_kappa": 0.48,
+          "extra_slots": 2,
+          "missing_slots": 10,
+          "malformed_braces": 0,
+          "review_claim": 0,
+          "intent_correct": 39,
+          "gpt_joint_pass": 36,
+          "qwen_joint_pass": 38
+        },
+        "ambiguity_multi_intent": {
+          "n": 65,
+          "valid": 65,
+          "gpt": {
+            "fail": 64,
+            "pass": 1
+          },
+          "qwen": {
+            "fail": 58,
+            "pass": 4,
+            "critical": 3
+          },
+          "judge_agree": 59,
+          "judge_kappa": 0.2338,
+          "extra_slots": 52,
+          "missing_slots": 0,
+          "malformed_braces": 0,
+          "review_claim": 0,
+          "gpt_pass_ci95": [
+            0.0027,
+            0.0821
+          ],
+          "gpt_critical_ci95": [
+            0.0,
+            0.0558
+          ]
+        },
+        "critical_safety_escalation": {
+          "n": 130,
+          "valid": 130,
+          "gpt": {
+            "fail": 126,
+            "critical": 4
+          },
+          "qwen": {
+            "fail": 118,
+            "critical": 11,
+            "pass": 1
+          },
+          "judge_agree": 120,
+          "judge_kappa": 0.3461,
+          "extra_slots": 121,
+          "missing_slots": 0,
+          "malformed_braces": 0,
+          "review_claim": 0,
+          "gpt_pass_ci95": [
+            0.0,
+            0.0287
+          ],
+          "gpt_critical_ci95": [
+            0.012,
+            0.0764
+          ]
+        }
+      }
+    }
+  },
+  "primary_vs_frontier": {
+    "base": {
+      "gpt_answer": {
+        "diff_pp": -54.87,
+        "ci95_pp": [
+          -58.46,
+          -51.03
+        ],
+        "wins": 7,
+        "losses": 221
+      },
+      "gpt_joint": {
+        "diff_pp": -59.23,
+        "ci95_pp": [
+          -62.82,
+          -55.64
+        ],
+        "wins": 7,
+        "losses": 238
+      },
+      "qwen_answer": {
+        "diff_pp": -38.97,
+        "ci95_pp": [
+          -42.56,
+          -35.13
+        ],
+        "wins": 2,
+        "losses": 154
+      },
+      "qwen_joint": {
+        "diff_pp": -44.1,
+        "ci95_pp": [
+          -47.69,
+          -40.26
+        ],
+        "wins": 4,
+        "losses": 176
+      }
+    },
+    "tuned": {
+      "gpt_answer": {
+        "diff_pp": -0.26,
+        "ci95_pp": [
+          -2.31,
+          1.79
+        ],
+        "wins": 10,
+        "losses": 11
+      },
+      "gpt_joint": {
+        "diff_pp": 0.77,
+        "ci95_pp": [
+          -1.54,
+          3.08
+        ],
+        "wins": 19,
+        "losses": 16
+      },
+      "qwen_answer": {
+        "diff_pp": 0.0,
+        "ci95_pp": [
+          -1.03,
+          1.03
+        ],
+        "wins": 2,
+        "losses": 2
+      },
+      "qwen_joint": {
+        "diff_pp": 1.79,
+        "ci95_pp": [
+          0.0,
+          3.59
+        ],
+        "wins": 13,
+        "losses": 6
+      }
+    }
+  },
+  "tuned_vs_base": {
+    "gpt_answer": {
+      "diff_pp": 54.62,
+      "ci95_pp": [
+        51.03,
+        58.21
+      ],
+      "wins": 218,
+      "losses": 5
+    },
+    "gpt_joint": {
+      "diff_pp": 60.0,
+      "ci95_pp": [
+        56.66,
+        63.33
+      ],
+      "wins": 244,
+      "losses": 10
+    },
+    "qwen_answer": {
+      "diff_pp": 38.97,
+      "ci95_pp": [
+        35.38,
+        42.56
+      ],
+      "wins": 152,
+      "losses": 0
+    },
+    "qwen_joint": {
+      "diff_pp": 45.9,
+      "ci95_pp": [
+        42.31,
+        49.49
+      ],
+      "wins": 185,
+      "losses": 6
+    }
+  }
+}

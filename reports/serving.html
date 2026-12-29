@@ -1,0 +1,66 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Insurance AI · Deployment economics</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f4;color:#102d37;font:16px/1.5 system-ui}main{max-width:1160px;margin:auto;padding:4vw 3vw}header{background:#103342;color:white;padding:32px;border-radius:18px}h1,h2,p{margin:.35em 0}h1{font-size:clamp(28px,4vw,46px);letter-spacing:-.04em;line-height:1.08}h2{font-size:22px;letter-spacing:-.02em}header p{color:#cff2ea;max-width:850px}small{font-size:12px;letter-spacing:.1em;font-weight:700;text-transform:uppercase;color:#087863}header small{color:#7ee1bd}section{margin-top:18px;padding:22px;background:white;border-radius:14px;border:1px solid #dce3e1;overflow:auto}form{display:grid;grid-template-columns:repeat(auto-fit,minmax(142px,1fr));gap:15px;margin:16px 0}label{font-size:13px;font-weight:600}select,button{font:inherit;background:#f5f7f7;color:inherit;border:1px solid #bdcfce;border-radius:6px;padding:8px;width:100%;margin-top:5px}button{width:auto;float:right;cursor:pointer}table{width:100%;min-width:610px;border-collapse:collapse;margin:14px 0;font-size:14px;font-variant-numeric:tabular-nums}th,td{text-align:right;border-bottom:1px solid #dbe5e3;padding:10px 7px}th:first-child,td:first-child{text-align:left}th{color:#41636a}p,footer{font-size:14px;color:#45626a}footer{padding:20px 4px}svg{width:100%;min-width:610px;display:block}#finding{background:#e3f6ee;color:#144c3f;padding:14px;border-radius:8px;font-weight:600}.legend{display:flex;flex-wrap:wrap;gap:15px;font-size:13px;font-weight:650}.legend span:before{content:"";background:var(--ink);display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px} @media print{section{break-inside:avoid}button{display:none}main{padding:0}}
+</style>
+<main>
+<header><small>Insurance benchmark &nbsp; / &nbsp; Serving economics</small>
+<h1>When does a GPU pay for itself?</h1>
+<p>Explore the cost of serving insurance questions with a hosted model, local GPU or a mix of both. Costs use the 585 routine benchmark requests. GPU speeds come from 20 separate validation prompts. Adjust the assumptions to see when the decision changes.</p></header>
+<section><button type="button" id="reset">Reset assumptions</button><small>01 &nbsp; Scenario</small>
+<form id="inputs">
+<label>Calls per month<select id="calls"><option>1000</option><option>10000</option><option>100000</option><option selected>1000000</option><option>10000000</option><option>80000000</option></select></label>
+<label>GPU cost per hour<select id="rate"><option value="0.1">$0.10</option><option value="0.25">$0.25</option><option value="0.5" selected>$0.50</option><option value="1">$1.00</option></select></label>
+<label>Traffic peak<select id="peak"><option value="1">1× average</option><option value="2">2× average</option><option selected value="5">5× average</option><option value="10">10× average</option></select></label>
+<label>GPU batch size<select id="batch"><option value="1">1 · individual</option><option value="4" selected>4 · grouped</option></select></label>
+<label>Spare GPUs<select id="spare"><option>0</option><option>1</option></select></label>
+<label>API price factor<select id="price"><option value=".5">50%</option><option selected value="1">100%</option><option value="1.5">150%</option></select></label>
+<label>Usable capacity<select id="util"><option value=".5">50%</option><option value=".7" selected>70%</option><option value=".9">90%</option></select></label>
+<label>GPU throughput<select id="speedup"><option value="1">Measured</option><option value="2">2× scenario</option><option value="4">4× scenario</option><option value="8">8× scenario</option></select></label>
+<label>Calls per user<select id="frequency"><option>1</option><option selected>8</option><option>20</option></select></label>
+<label>Extra contact cost<select id="contact"><option value=".5">$0.50</option><option value="1" selected>$1.00</option><option value="5">$5.00</option></select></label>
+</form>
+<p id="users"></p>
+<p id="finding" aria-live="polite"></p>
+<table><thead><tr><th>System</th><th>GPU traffic</th><th>GPUs</th><th>API spend</th><th>GPU rent</th><th>Monthly subtotal</th></tr></thead><tbody id="costs"></tbody></table>
+<p>Costs only. Templates send 41 of 585 cases to one fallback. Local Qwen hybrids use offline replay. GPT-5.4 fallback is a cost scenario. Both standalone Qwen rows generate on every request. Changing throughput does not establish a latency improvement.</p></section>
+<section><small>02 &nbsp; Cost curve</small><h2>Monthly GPU and API spend</h2>
+<div id="legend" class="legend"></div><svg id="chart" viewBox="0 0 960 350" role="img" aria-label="Monthly cost curves by request volume on logarithmic scales"></svg>
+<p>Both axes use logarithmic scales. Steps appear when peak demand requires another whole GPU. Each provisioned GPU incurs 730 billed hours per month. Equal costs produce overlapping curves. A batch of four assumes simultaneous arrivals. Waiting to fill a batch adds delay.</p></section>
+<section><small>03 &nbsp; Measured performance</small><h2 id="gpu"></h2>
+<table><thead><tr><th>Qwen3.5 4B</th><th>Calls/s</th><th>First token p95</th><th>Full reply p50</th><th>Full reply p95</th><th>Peak GiB</th></tr></thead><tbody id="speed"></tbody></table>
+<p>Each condition used the same 20 questions with one warm-up batch excluded. Only five timed batches support the grouped p95. The timer includes tokenization and decoding, excludes network and queuing, and measures the first generated token of a structured response. CPU routing is measured separately.</p></section>
+<section><small>04 &nbsp; What could change the decision?</small><h2>Human handling can dominate costs</h2><p id="labor"></p><p>The semantic router selected 519 templates, 41 fallbacks, 18 referrals and seven clarifications on 585 routine questions. Only the difference in human contacts versus the comparator counts as extra labor. Stress cases have no assumed production prevalence.</p></section>
+<footer>Planning estimates in USD. API prices use configured uncached token rates. GPU prices are illustrative. Subtotals exclude CPU, operations, retraining, data transfer, human work and follow-up turns. These are costs per incoming workload. Resolution rates are unknown.</footer></main>
+<script>
+const data={"gpu": {"gpu": "Tesla T4", "versions": {"torch": "2.14.1+cu130", "transformers": "5.5.4", "accelerate": "1.13.0", "peft": "0.19.1", "bitsandbytes": "0.49.2"}, "cuda": "13.0", "load_s": [153.13332720800003], "measurements": {"base_1": {"batches": 20, "requests": 20, "seconds": 190.29255013499971, "rps": 0.10510132943098062, "output_tokens_per_s": 6.610873621208681, "mean_input": 1367.3, "mean_output": 62.9, "peak_gib": 3.415276527404785, "truncated": 0, "first_s": [1.433442035999974, 1.5223584888000175], "elapsed_s": [9.454459812999971, 11.538838834450024]}, "base_4": {"batches": 5, "requests": 20, "seconds": 123.32047529500028, "rps": 0.162179070038103, "output_tokens_per_s": 10.233499319404299, "mean_input": 1367.3, "mean_output": 63.1, "peak_gib": 4.835373878479004, "truncated": 0, "first_s": [4.990151591000085, 5.000168137599848], "elapsed_s": [24.83697459400014, 25.42524816440009]}, "tuned_1": {"batches": 20, "requests": 20, "seconds": 192.3104163329997, "rps": 0.10399852686798058, "output_tokens_per_s": 5.714719051395533, "mean_input": 1367.3, "mean_output": 54.95, "peak_gib": 3.415276527404785, "truncated": 0, "first_s": [1.536506203999977, 1.5828415650499834], "elapsed_s": [10.132055843999979, 11.26358090425]}, "tuned_4": {"batches": 5, "requests": 20, "seconds": 110.53431282999998, "rps": 0.1809392892391676, "output_tokens_per_s": 9.94261394369226, "mean_input": 1367.3, "mean_output": 54.95, "peak_gib": 4.835907936096191, "truncated": 0, "first_s": [5.292967255000121, 5.395803318399976], "elapsed_s": [21.97125155599997, 22.92347469799993]}}}, "plans": [{"name": "GPT-5.4", "api": 0.0048399529914529916, "arm": null, "share": 0}, {"name": "GPT-5.4 nano", "api": 0.0004216831623931624, "arm": null, "share": 0}, {"name": "Templates + nano", "api": 2.9469743589743594e-05, "arm": null, "share": 0}, {"name": "Templates + GPT-5.4", "api": 0.00034003846153846156, "arm": null, "share": 0}, {"name": "Templates + original Qwen", "api": 0, "arm": "base", "share": 0.07008547008547009}, {"name": "Templates + tuned Qwen", "api": 0, "arm": "tuned", "share": 0.07008547008547009}, {"name": "Original Qwen alone", "api": 0, "arm": "base", "share": 1}, {"name": "Tuned Qwen alone", "api": 0, "arm": "tuned", "share": 1}]}, $=id=>document.getElementById(id), get=id=>Number($(id).value);
+const cash=v=>v.toLocaleString('en-US',{style:'currency',currency:'USD',maximumFractionDigits:2});
+const names=data.plans.map(p=>p.name);
+const colors=['#af4d19','#4c53a7','#047357','#147fa5','#bd3874','#95661c','#344553','#7d339d'];
+function systems(n){
+ return data.plans.map(p=>{
+ const speed=p.arm?data.gpu.measurements[p.arm+'_'+get('batch')].rps*get('speedup'):1;
+ const count=p.arm?Math.ceil(n*get('peak')*p.share/(730*3600*get('util')*speed))+get('spare'):0;
+ const api=p.api*n*get('price'),rent=count*get('rate')*730;
+ return {count,api,rent,total:api+rent};});}
+function draw(){
+ const n=get('calls'),rows=systems(n),gap=rows[7].total-rows[0].total;
+ $('users').textContent=n.toLocaleString('en-US')+' requests correspond to roughly '+Math.round(n/get('frequency')).toLocaleString('en-US')+' monthly users at the selected frequency.';
+ $('finding').textContent='Standalone tuned Qwen needs '+rows[7].count+' GPU(s) and costs '+cash(Math.abs(gap))+(gap>=0?' more':' less')+' per month than GPT-5.4 on these assumptions.';
+ $('costs').innerHTML=rows.map((r,i)=>'<tr><td>'+names[i]+'</td><td>'+(100*data.plans[i].share).toFixed(1)+'%</td><td>'+r.count+'</td><td>'+cash(r.api)+'</td><td>'+cash(r.rent)+'</td><td><b>'+cash(r.total)+'</b></td></tr>').join('');
+ $('labor').textContent='At '+cash(get('contact'))+' per additional human contact, '+Math.ceil((rows[1].total-rows[2].total)/get('contact')).toLocaleString('en-US')+' extra contacts per month would erase the template hybrid’s hosted generation savings over nano alone. ';
+ const x=t=>95+(t-3)*165, y=t=>303-270*(t+2)/10;
+ let html='';
+ for(let j=-2;j<=8;j+=2){html+='<path stroke="#e1e8e6" d="M95 '+y(j)+'h825"/><text x="83" y="'+(y(j)+4)+'" text-anchor="end">'+['$0.01','$1','$100','$10K','$1M','$100M'][(j+2)/2]+'</text>';}
+ for(let j=3;j<=8;j++)html+='<text x="'+x(j)+'" y="327" text-anchor="middle">'+['1K','10K','100K','1M','10M','100M'][j-3]+'</text>';
+ const lines=names.map(()=>[]);
+ for(let k=0;k<=800;k++){const t=3+k/160;systems(10**t).forEach((r,i)=>lines[i].push(x(t)+','+y(Math.log10(r.total))));}
+ lines.forEach((l,i)=>html+='<polyline fill="none" stroke="'+colors[i]+'" stroke-width="2.8" points="'+l.join(' ')+'"/>');
+ html+='<path stroke="#445c65" stroke-dasharray="4 5" d="M'+x(Math.log10(n))+' 32v272"/>';
+ $('chart').innerHTML='<g font-size="13" fill="#45626a">'+html+'</g>';
+}
+$('gpu').textContent=data.gpu.gpu+' · 4-bit weights, FP16 computation';
+$('speed').innerHTML=Object.entries(data.gpu.measurements).map(([k,r])=>'<tr><td>'+k.replace('base_','Original × ').replace('tuned_','Tuned × ')+'</td><td>'+r.rps.toFixed(3)+'</td>'+[r.first_s[1],...r.elapsed_s].map(v=>'<td>'+v.toFixed(2)+' s</td>').join('')+'<td>'+r.peak_gib.toFixed(2)+'</td></tr>').join('');
+$('legend').innerHTML=names.map((n,i)=>'<span style="--ink:'+colors[i]+'">'+n+'</span>').join('');
+$('inputs').onchange=draw;$('reset').onclick=()=>{$('inputs').reset();draw()};draw();
+</script></html>

@@ -1,0 +1,24 @@
+{
+  "history": [
+    {
+      "step": 1,
+      "mean_loss": 0.9867404028773308,
+      "grad_norm": 2.7464022636413574,
+      "seconds": 123.60485610499995,
+      "peak_gib": 6.0174641609191895
+    },
+    {
+      "step": 2,
+      "mean_loss": 0.8396852109581232,
+      "grad_norm": 1.8551809787750244,
+      "seconds": 119.15393836999965,
+      "peak_gib": 6.090581893920898
+    }
+  ],
+  "sha256": "eaca6d0125576c8b9da422259d9f9066b5f5e98c87200c8d272210f5bcec6f7b",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "gpu": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "dtype": "torch.float16",
+  "batch": 16
+}

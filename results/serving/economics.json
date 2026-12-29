@@ -1,0 +1,527 @@
+{
+  "per_call_usd": {
+    "frontier": 0.0048139375000000005,
+    "budget": 0.00042243200000000004,
+    "template_nano": 3.80785e-05
+  },
+  "gpu": {
+    "gpu": "Tesla T4",
+    "versions": {
+      "torch": "2.14.1+cu130",
+      "transformers": "5.5.4",
+      "accelerate": "1.13.0",
+      "peft": "0.19.1",
+      "bitsandbytes": "0.49.2"
+    },
+    "cuda": "13.0",
+    "load_s": [
+      153.13332720800003
+    ],
+    "measurements": {
+      "base_1": {
+        "batches": 20,
+        "requests": 20,
+        "seconds": 190.29255013499971,
+        "rps": 0.10510132943098062,
+        "output_tokens_per_s": 6.610873621208681,
+        "mean_input": 1367.3,
+        "mean_output": 62.9,
+        "peak_gib": 3.415276527404785,
+        "truncated": 0,
+        "first_s": [
+          1.433442035999974,
+          1.5223584888000175
+        ],
+        "elapsed_s": [
+          9.454459812999971,
+          11.538838834450024
+        ]
+      },
+      "base_4": {
+        "batches": 5,
+        "requests": 20,
+        "seconds": 123.32047529500028,
+        "rps": 0.162179070038103,
+        "output_tokens_per_s": 10.233499319404299,
+        "mean_input": 1367.3,
+        "mean_output": 63.1,
+        "peak_gib": 4.835373878479004,
+        "truncated": 0,
+        "first_s": [
+          4.990151591000085,
+          5.000168137599848
+        ],
+        "elapsed_s": [
+          24.83697459400014,
+          25.42524816440009
+        ]
+      },
+      "tuned_1": {
+        "batches": 20,
+        "requests": 20,
+        "seconds": 192.3104163329997,
+        "rps": 0.10399852686798058,
+        "output_tokens_per_s": 5.714719051395533,
+        "mean_input": 1367.3,
+        "mean_output": 54.95,
+        "peak_gib": 3.415276527404785,
+        "truncated": 0,
+        "first_s": [
+          1.536506203999977,
+          1.5828415650499834
+        ],
+        "elapsed_s": [
+          10.132055843999979,
+          11.26358090425
+        ]
+      },
+      "tuned_4": {
+        "batches": 5,
+        "requests": 20,
+        "seconds": 110.53431282999998,
+        "rps": 0.1809392892391676,
+        "output_tokens_per_s": 9.94261394369226,
+        "mean_input": 1367.3,
+        "mean_output": 54.95,
+        "peak_gib": 4.835907936096191,
+        "truncated": 0,
+        "first_s": [
+          5.292967255000121,
+          5.395803318399976
+        ],
+        "elapsed_s": [
+          21.97125155599997,
+          22.92347469799993
+        ]
+      }
+    }
+  },
+  "gpu_share": {
+    "local": 0.09,
+    "tuned_nano": 0.845
+  },
+  "assumptions": {
+    "hours": 730,
+    "hourly_usd": 0.5,
+    "calls_per_user": 8,
+    "peak": 5,
+    "utilization": 0.7
+  },
+  "extra_handoff_break_even_pp_at_one_dollar": 0.03843535000000001,
+  "floor_rps_to_match_nano": {
+    "local": 0.21136115229365737,
+    "tuned_nano": 2.1810485680334657
+  },
+  "scenarios": [
+    {
+      "calls": 1000,
+      "api_usd": {
+        "frontier": 4.8139,
+        "budget": 0.4224,
+        "template_nano": 0.0381
+      },
+      "one_extra_handoff_pct_at_one_dollar": 10.0,
+      "local": {
+        "1": {
+          "gpus": 1,
+          "provisioned_usd": 365.0,
+          "with_ops_usd": 365.0,
+          "busy_usd_per_1000": 1.3214760426041647,
+          "with_api_usd": 365.0
+        },
+        "4": {
+          "gpus": 1,
+          "provisioned_usd": 365.0,
+          "with_ops_usd": 365.0,
+          "busy_usd_per_1000": 0.8563921895486131,
+          "with_api_usd": 365.0
+        }
+      },
+      "tuned_nano": {
+        "1": {
+          "gpus": 1,
+          "provisioned_usd": 365.0,
+          "with_ops_usd": 365.0,
+          "busy_usd_per_1000": 1.3354890023124977,
+          "with_api_usd": 365.0381
+        },
+        "4": {
+          "gpus": 1,
+          "provisioned_usd": 365.0,
+          "with_ops_usd": 365.0,
+          "busy_usd_per_1000": 0.7675993946527776,
+          "with_api_usd": 365.0381
+        }
+      }
+    },
+    {
+      "calls": 8000,
+      "api_usd": {
+        "frontier": 38.5115,
+        "budget": 3.3795,
+        "template_nano": 0.3046
+      },
+      "one_extra_handoff_pct_at_one_dollar": 80.0,
+      "local": {
+        "1": {
+          "gpus": 1,
+          "provisioned_usd": 365.0,
+          "with_ops_usd": 365.0,
+          "busy_usd_per_1000": 1.3214760426041647,
+          "with_api_usd": 365.0
+        },
+        "4": {
+          "gpus": 1,
+          "provisioned_usd": 365.0,
+          "with_ops_usd": 365.0,
+          "busy_usd_per_1000": 0.8563921895486131,
+          "with_api_usd": 365.0
+        }
+      },
+      "tuned_nano": {
+        "1": {
+          "gpus": 1,
+          "provisioned_usd": 365.0,
+          "with_ops_usd": 365.0,
+          "busy_usd_per_1000": 1.3354890023124977,
+          "with_api_usd": 365.3046
+        },
+        "4": {
+          "gpus": 1,
+          "provisioned_usd": 365.0,
+          "with_ops_usd": 365.0,
+          "busy_usd_per_1000": 0.7675993946527776,
+          "with_api_usd": 365.3046
+        }
+      }
+    },
+    {
+      "calls": 10000,
+      "api_usd": {
+        "frontier": 48.1394,
+        "budget": 4.2243,
+        "template_nano": 0.3808
+      },
+      "one_extra_handoff_pct_at_one_dollar": 100.0,
+      "local": {
+        "1": {
+          "gpus": 1,
+          "provisioned_usd": 365.0,
+          "with_ops_usd": 365.0,
+          "busy_usd_per_1000": 1.3214760426041647,
+          "with_api_usd": 365.0
+        },
+        "4": {
+          "gpus": 1,
+          "provisioned_usd": 365.0,
+          "with_ops_usd": 365.0,
+          "busy_usd_per_1000": 0.8563921895486131,
+          "with_api_usd": 365.0
+        }
+      },
+      "tuned_nano": {
+        "1": {
+          "gpus": 1,
+          "provisioned_usd": 365.0,
+          "with_ops_usd": 365.0,
+          "busy_usd_per_1000": 1.3354890023124977,
+          "with_api_usd": 365.3808
+        },
+        "4": {
+          "gpus": 1,
+          "provisioned_usd": 365.0,
+          "with_ops_usd": 365.0,
+          "busy_usd_per_1000": 0.7675993946527776,
+          "with_api_usd": 365.3808
+        }
+      }
+    },
+    {
+      "calls": 80000,
+      "api_usd": {
+        "frontier": 385.115,
+        "budget": 33.7946,
+        "template_nano": 3.0463
+      },
+      "one_extra_handoff_pct_at_one_dollar": 800.0,
+      "local": {
+        "1": {
+          "gpus": 1,
+          "provisioned_usd": 365.0,
+          "with_ops_usd": 365.0,
+          "busy_usd_per_1000": 1.3214760426041647,
+          "with_api_usd": 365.0
+        },
+        "4": {
+          "gpus": 1,
+          "provisioned_usd": 365.0,
+          "with_ops_usd": 365.0,
+          "busy_usd_per_1000": 0.8563921895486131,
+          "with_api_usd": 365.0
+        }
+      },
+      "tuned_nano": {
+        "1": {
+          "gpus": 2,
+          "provisioned_usd": 730.0,
+          "with_ops_usd": 730.0,
+          "busy_usd_per_1000": 1.3354890023124977,
+          "with_api_usd": 733.0463
+        },
+        "4": {
+          "gpus": 2,
+          "provisioned_usd": 730.0,
+          "with_ops_usd": 730.0,
+          "busy_usd_per_1000": 0.7675993946527776,
+          "with_api_usd": 733.0463
+        }
+      }
+    },
+    {
+      "calls": 100000,
+      "api_usd": {
+        "frontier": 481.3938,
+        "budget": 42.2432,
+        "template_nano": 3.8078
+      },
+      "one_extra_handoff_pct_at_one_dollar": 1000.0,
+      "local": {
+        "1": {
+          "gpus": 1,
+          "provisioned_usd": 365.0,
+          "with_ops_usd": 365.0,
+          "busy_usd_per_1000": 1.3214760426041647,
+          "with_api_usd": 365.0
+        },
+        "4": {
+          "gpus": 1,
+          "provisioned_usd": 365.0,
+          "with_ops_usd": 365.0,
+          "busy_usd_per_1000": 0.8563921895486131,
+          "with_api_usd": 365.0
+        }
+      },
+      "tuned_nano": {
+        "1": {
+          "gpus": 3,
+          "provisioned_usd": 1095.0,
+          "with_ops_usd": 1095.0,
+          "busy_usd_per_1000": 1.3354890023124977,
+          "with_api_usd": 1098.8078
+        },
+        "4": {
+          "gpus": 2,
+          "provisioned_usd": 730.0,
+          "with_ops_usd": 730.0,
+          "busy_usd_per_1000": 0.7675993946527776,
+          "with_api_usd": 733.8078
+        }
+      }
+    },
+    {
+      "calls": 800000,
+      "api_usd": {
+        "frontier": 3851.15,
+        "budget": 337.9456,
+        "template_nano": 30.4628
+      },
+      "one_extra_handoff_pct_at_one_dollar": 8000.0,
+      "local": {
+        "1": {
+          "gpus": 2,
+          "provisioned_usd": 730.0,
+          "with_ops_usd": 730.0,
+          "busy_usd_per_1000": 1.3214760426041647,
+          "with_api_usd": 730.0
+        },
+        "4": {
+          "gpus": 2,
+          "provisioned_usd": 730.0,
+          "with_ops_usd": 730.0,
+          "busy_usd_per_1000": 0.8563921895486131,
+          "with_api_usd": 730.0
+        }
+      },
+      "tuned_nano": {
+        "1": {
+          "gpus": 18,
+          "provisioned_usd": 6570.0,
+          "with_ops_usd": 6570.0,
+          "busy_usd_per_1000": 1.3354890023124977,
+          "with_api_usd": 6600.4628
+        },
+        "4": {
+          "gpus": 11,
+          "provisioned_usd": 4015.0,
+          "with_ops_usd": 4015.0,
+          "busy_usd_per_1000": 0.7675993946527776,
+          "with_api_usd": 4045.4628
+        }
+      }
+    },
+    {
+      "calls": 1000000,
+      "api_usd": {
+        "frontier": 4813.9375,
+        "budget": 422.432,
+        "template_nano": 38.0785
+      },
+      "one_extra_handoff_pct_at_one_dollar": 10000.0,
+      "local": {
+        "1": {
+          "gpus": 3,
+          "provisioned_usd": 1095.0,
+          "with_ops_usd": 1095.0,
+          "busy_usd_per_1000": 1.3214760426041647,
+          "with_api_usd": 1095.0
+        },
+        "4": {
+          "gpus": 2,
+          "provisioned_usd": 730.0,
+          "with_ops_usd": 730.0,
+          "busy_usd_per_1000": 0.8563921895486131,
+          "with_api_usd": 730.0
+        }
+      },
+      "tuned_nano": {
+        "1": {
+          "gpus": 23,
+          "provisioned_usd": 8395.0,
+          "with_ops_usd": 8395.0,
+          "busy_usd_per_1000": 1.3354890023124977,
+          "with_api_usd": 8433.0785
+        },
+        "4": {
+          "gpus": 13,
+          "provisioned_usd": 4745.0,
+          "with_ops_usd": 4745.0,
+          "busy_usd_per_1000": 0.7675993946527776,
+          "with_api_usd": 4783.0785
+        }
+      }
+    },
+    {
+      "calls": 8000000,
+      "api_usd": {
+        "frontier": 38511.5,
+        "budget": 3379.456,
+        "template_nano": 304.628
+      },
+      "one_extra_handoff_pct_at_one_dollar": 80000.0,
+      "local": {
+        "1": {
+          "gpus": 19,
+          "provisioned_usd": 6935.0,
+          "with_ops_usd": 6935.0,
+          "busy_usd_per_1000": 1.3214760426041647,
+          "with_api_usd": 6935.0
+        },
+        "4": {
+          "gpus": 13,
+          "provisioned_usd": 4745.0,
+          "with_ops_usd": 4745.0,
+          "busy_usd_per_1000": 0.8563921895486131,
+          "with_api_usd": 4745.0
+        }
+      },
+      "tuned_nano": {
+        "1": {
+          "gpus": 177,
+          "provisioned_usd": 64605.0,
+          "with_ops_usd": 64605.0,
+          "busy_usd_per_1000": 1.3354890023124977,
+          "with_api_usd": 64909.628
+        },
+        "4": {
+          "gpus": 102,
+          "provisioned_usd": 37230.0,
+          "with_ops_usd": 37230.0,
+          "busy_usd_per_1000": 0.7675993946527776,
+          "with_api_usd": 37534.628
+        }
+      }
+    },
+    {
+      "calls": 10000000,
+      "api_usd": {
+        "frontier": 48139.375,
+        "budget": 4224.32,
+        "template_nano": 380.785
+      },
+      "one_extra_handoff_pct_at_one_dollar": 100000.0,
+      "local": {
+        "1": {
+          "gpus": 24,
+          "provisioned_usd": 8760.0,
+          "with_ops_usd": 8760.0,
+          "busy_usd_per_1000": 1.3214760426041647,
+          "with_api_usd": 8760.0
+        },
+        "4": {
+          "gpus": 16,
+          "provisioned_usd": 5840.0,
+          "with_ops_usd": 5840.0,
+          "busy_usd_per_1000": 0.8563921895486131,
+          "with_api_usd": 5840.0
+        }
+      },
+      "tuned_nano": {
+        "1": {
+          "gpus": 221,
+          "provisioned_usd": 80665.0,
+          "with_ops_usd": 80665.0,
+          "busy_usd_per_1000": 1.3354890023124977,
+          "with_api_usd": 81045.785
+        },
+        "4": {
+          "gpus": 127,
+          "provisioned_usd": 46355.0,
+          "with_ops_usd": 46355.0,
+          "busy_usd_per_1000": 0.7675993946527776,
+          "with_api_usd": 46735.785
+        }
+      }
+    },
+    {
+      "calls": 80000000,
+      "api_usd": {
+        "frontier": 385115.0,
+        "budget": 33794.56,
+        "template_nano": 3046.28
+      },
+      "one_extra_handoff_pct_at_one_dollar": 800000.0,
+      "local": {
+        "1": {
+          "gpus": 187,
+          "provisioned_usd": 68255.0,
+          "with_ops_usd": 68255.0,
+          "busy_usd_per_1000": 1.3214760426041647,
+          "with_api_usd": 68255.0
+        },
+        "4": {
+          "gpus": 121,
+          "provisioned_usd": 44165.0,
+          "with_ops_usd": 44165.0,
+          "busy_usd_per_1000": 0.8563921895486131,
+          "with_api_usd": 44165.0
+        }
+      },
+      "tuned_nano": {
+        "1": {
+          "gpus": 1767,
+          "provisioned_usd": 644955.0,
+          "with_ops_usd": 644955.0,
+          "busy_usd_per_1000": 1.3354890023124977,
+          "with_api_usd": 648001.28
+        },
+        "4": {
+          "gpus": 1016,
+          "provisioned_usd": 370840.0,
+          "with_ops_usd": 370840.0,
+          "busy_usd_per_1000": 0.7675993946527776,
+          "with_api_usd": 373886.28
+        }
+      }
+    }
+  ]
+}

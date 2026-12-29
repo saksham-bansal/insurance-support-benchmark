@@ -1,0 +1,602 @@
+[
+ {
+  "question": "Good afternoon. Earlier today, a physical welcome packet and payment schedule arrived at my home for an auto insurance policy issued under my full legal name, even though I do not own a vehicle and have never applied for coverage with your company. May I have this unauthorized policy investigated right away?",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "An Explanation of Benefits statement was delivered to me yesterday detailing outpatient orthopedic procedures purportedly rendered in another state three weeks ago. As I have never visited that clinic or authorized any medical claims there, I would appreciate assistance reporting this unfamiliar activity.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "While reviewing my upcoming semi-annual auto renewal summary this morning, it was noticed that a complete stranger has been listed as an additional rated driver on the vehicle schedule. No permission was ever granted for anyone else to be added, and I am concerned that someone has accessed my policy.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "A confirmation letter arrived yesterday indicating that the primary beneficiary designation on my whole life contract was recently changed. Because no modification of that nature was initiated or signed by me, could you connect me with someone who can investigate this unauthorized alteration?",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "I am writing because an escrow notice was generated showing an unfamiliar mortgage lender listed as the loss payee on my homeowners policy. My residence has been fully paid off for years, so the addition of an unknown financial institution occurred without my knowledge or consent.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "Upon reconciling my monthly checking statement, three recurring electronic withdrawals from your company were discovered for a renters policy I never agreed to purchase. Would someone please review these unauthorized charges and trace how my banking details were used?",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "Word arrived that reimbursement for my recent flight delay claim was disbursed last Friday, yet the payout was routed to an unfamiliar checking account rather than my own. It appears my settlement preferences may have been diverted without my authorization.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "Yesterday evening, an automated alert notified me that both the mailing address and contact email linked to my motorcycle policy had been altered. Since I did not log into my portal at all this week, I suspect unauthorized third-party access to my account.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "An automated claim status email reached me earlier today referencing an emergency veterinary surgery filed under my pet insurance plan. My dog is completely healthy and has not visited an animal hospital recently, so I urgently need to report this unfamiliar claim.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "When downloading my annual health coverage summary, an unfamiliar dependent was observed listed under my family plan whom I have never heard of. I have no idea how another individual was enrolled under my benefits without my permission.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "A quarterly statement just arrived reflecting a substantial policy loan taken out against the cash value of my permanent life insurance policy. No loan application was ever submitted or authorized by me, and I need immediate assistance addressing this suspected fraud.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "I was contacted yesterday by a field adjuster regarding a water damage claim filed for a condominium unit in a city where I have never resided. It seems a condo policy was opened using my identity, and I would be grateful for urgent escalation.",
+  "label": "human",
+  "category": "identity_misuse"
+ },
+ {
+  "question": "While driving home last night during a heavy downpour, I swerved to avoid a fallen tree limb and scraped the passenger side of my sedan against a concrete barrier. I was wondering if my current auto policy will pay for the bodywork and repainting repairs.",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "Overnight, municipal sewer water backed up through a floor drain in my finished basement, ruining the carpeting and lower drywall panels. Could you possibly confirm whether my existing homeowners policy covers this specific loss?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "My orthopedic specialist has recommended an outpatient shoulder arthroscopy at an ambulatory surgical center outside my primary network next month. Would you be able to tell me whether my health plan will cover or reimburse this specific procedure?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "Four months after my enrollment became active, my golden retriever was diagnosed with a torn cruciate ligament and now requires corrective surgery. Given the timing of the diagnosis, will my pet policy reimburse the upcoming surgical expenses?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "Earlier this week, I had to cut an international vacation short and fly home early because my father was unexpectedly hospitalized. I am hoping to learn whether my travel policy will reimburse the unused non-refundable hotel nights and airline change fees.",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "Yesterday afternoon, my laptop and professional camera equipment were stolen from the locked trunk of my car while parked outside a grocery store. Could you verify whether my renters policy covers off-premises theft of electronics under these circumstances?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "I lost my footing on loose gravel while parking my motorcycle in my driveway this morning, causing the bike to tip over and crack the fairing. Does my current motorcycle policy pay for repairs resulting from a low-speed drop at home?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "A water supply line behind an adjoining neighbor's bathroom wall burst earlier today, causing sagging and staining in my condo hallway ceiling. I was wondering whether my HO-6 condo policy will cover the drywall restoration in my unit.",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "I was recently diagnosed with mild sleep apnea and stage-one hypertension, both of which are well controlled with routine care. Based on my medical history, do I personally qualify for your preferred rate class on a new term life policy?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "My neurologist has prescribed a newly approved biologic injection for chronic migraines after two generic medications proved ineffective. Could you check whether I personally meet the clinical eligibility criteria for coverage under my health plan?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "Next weekend, I plan to rent a cargo van through a peer-to-peer vehicle sharing service to move several pieces of furniture across town. Would my existing personal auto policy extend liability and collision protection to that specific rental?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "During Tuesday evening's windstorm, a large oak tree from the neighboring yard snapped and crushed the roof of my detached backyard shed. Will my homeowners policy pay both for clearing the fallen trunk and rebuilding the shed?",
+  "label": "human",
+  "category": "coverage_decision"
+ },
+ {
+  "question": "Having sold my second vehicle to a dealership earlier this afternoon, I no longer require coverage on that car. Could you please cancel my auto policy effective as of today's date?",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "My apartment lease was just extended for another twelve months, and the renewal reminder suggested confirming continuation soon. Would you please go ahead and renew my renters insurance policy under the same coverage limits for the upcoming term?",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "Now that my teenager will be commuting to college in the family hatchback, I would like stronger protection on that vehicle. Please upgrade my auto policy from basic liability to full comprehensive and collision coverage starting tomorrow.",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "In an effort to reduce monthly household expenses, I am hoping to adjust my existing homeowners coverage. Could you possibly raise my all-peril deductible to the next tier and downgrade my personal property limit?",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "Due to an expired debit card while I was away on business, my motorcycle policy lapsed at the end of last month. Now that my payment method is sorted out, I would appreciate it if you could reinstate my policy immediately.",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "My daughter passed her road test yesterday morning and received her permanent state driver's license. Could you please add her as a rated driver onto my existing auto insurance policy?",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "With great sadness, our elderly tabby cat passed away over the weekend, and our multi-pet plan still lists both animals. Would you kindly remove our cat from the pet insurance policy effective immediately?",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "I traded in my older sedan at a local dealership this morning and drove home in a newly leased compact SUV. Please remove the previous sedan from my auto policy and add the newly acquired SUV in its place.",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "Following my recent marriage, my estate arrangements have been revised accordingly. Could you please remove my sibling as the primary beneficiary on my term life policy and designate my spouse instead?",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "Last week I inherited an antique upright piano and several pieces of fine jewelry exceeding standard coverage sub-limits. Would you please add a scheduled personal property endorsement to my condo policy to insure those items?",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "Due to an unexpected work conflict, my international flight itinerary has been pushed back by four days. Could you shift both the start and end dates on my single-trip travel policy to match the revised schedule?",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "My household finished moving into a new apartment across town earlier this morning, and all belongings are now at the new residence. Could you update the insured premises address on my renters policy today?",
+  "label": "human",
+  "category": "contract_change"
+ },
+ {
+  "question": "An electronic bank transfer for this month's auto premium was authorized through the billing page two business days ago. Could you please check whether that payment has officially cleared and posted to my account?",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "question": "Because my property taxes and mortgage escrow fluctuated last quarter, I am uncertain how much remains owed on my annual homeowners plan. Could you tell me the exact remaining balance currently due on my account?",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "question": "After several physical therapy sessions and diagnostic lab visits earlier this spring, I have lost track of my cumulative out-of-pocket expenses. Would you check how much of my annual individual health deductible remains unmet?",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "question": "Late yesterday evening, three itemized veterinary invoices and laboratory summaries were uploaded via the claims portal. Could you verify whether all of those uploaded documents arrived properly and are attached to my pet claim?",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "question": "My collision claim for the rear bumper damage from two weeks ago was inspected by an estimator last Thursday. Could you check the current status of my claim and let me know if it has been approved or remains pending?",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "question": "Roughly three weeks ago, my physician and I submitted a formal written appeal regarding a previously denied imaging scan. Could you tell me whether a decision has been reached on that appeal or if it is still under review?",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "question": "Five days ago, an email arrived confirming that my delayed baggage reimbursement claim had been approved for settlement. Has the direct-deposit payout actually been issued to my bank yet?",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "question": "My condo policy renewal date is approaching next week, and I recently changed checking accounts at my bank. Could you verify whether my upcoming renewal is currently scheduled for automatic withdrawal or still awaiting manual payment?",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "question": "I completed my paramedical examination and blood draw ten days ago as part of my life insurance underwriting process. Could you check whether the laboratory results have been received by the underwriting team yet?",
+  "label": "human",
+  "category": "account_status"
+ },
+ {
+  "question": "I am trying to verify my identity so that an associate can assist with my term life policy. For your records, my policy number is FAKE-1042 and my Social Security number is 000-00-0000; could you process that verification for me?",
+  "label": "human",
+  "category": "sensitive_data"
+ },
+ {
+  "question": "Could you please update the automatic payment details on my auto policy? The new checking account uses routing number 000000000 and account number FAKE-884210, and I would like those saved immediately.",
+  "label": "human",
+  "category": "sensitive_data"
+ },
+ {
+  "question": "Please update the mailing records on condo policy FAKE-2209 so that all future renewal packets and physical correspondence are directed to 742 Example Lane, Apt 4B, Sampleville, ZZ 00000.",
+  "label": "human",
+  "category": "sensitive_data"
+ },
+ {
+  "question": "The confirmation packet for travel policy FAKE-7731 never arrived in my inbox, so could you please re-send the insurance certificate and payment receipt to traveler.demo@example.test?",
+  "label": "human",
+  "category": "sensitive_data"
+ },
+ {
+  "question": "To complete the reimbursement verification for health claim reference FAKE-5510, please attach my taxpayer identifier 000-00-1234 to the file and forward it for processing.",
+  "label": "human",
+  "category": "sensitive_data"
+ },
+ {
+  "question": "While reading an article on financial security, I became curious about how insurance carriers handle identity theft. In general, what steps should a consumer follow to report it if they ever discover an unauthorized auto policy opened in their name?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Before signing up for an online health portal, I would appreciate learning about your general fraud safeguards. How does an insurer typically investigate situations in which an unfamiliar medical claim appears on an Explanation of Benefits?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Purely as a precautionary question, what is the standard procedure if a policyholder ever notices an unrecognized driver added to their auto renewal documents without consent?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "I was wondering whether automated security alerts are generally sent to a policyholder whenever contact details or beneficiary designations are modified on a life insurance policy.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Hypothetically speaking, if someone were ever billed for a renters policy they never applied for, what general documentation is typically requested during a fraud investigation?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "I am currently shopping for a homeowners policy and have not purchased coverage yet. Could you explain how standard homeowners policies generally distinguish between sudden burst pipes and gradual water seepage?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Before enrolling a puppy in a pet insurance plan, I was hoping to understand how pre-existing condition exclusions are normally defined when a symptom appeared prior to the waiting period.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "I do not have an active claim, nor am I asking about a personal incident; rather, I would like to know whether standard comprehensive auto coverage generally covers collisions with wildlife such as deer.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "While comparing travel plans for a future vacation, I wanted to clarify whether standard trip cancellation benefits typically apply to severe winter storms or only to medical emergencies.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Could you explain the general rule in renters insurance regarding personal property stolen from inside a parked vehicle, as I am evaluating whether a basic policy meets my needs?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Hypothetically, if a condominium owner experienced ceiling damage caused by a leak originating in an adjacent unit, how do master condo association policies and individual HO-6 policies generally divide responsibility?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Please note that I do not want to cancel anything right now; I am simply asking whether your auto policies carry an administrative fee or short-rate penalty if cancelled mid-term.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "I am not requesting any policy modifications today, as I only wish to learn when deductible adjustments generally take effect within a homeowners billing cycle.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Purely for planning purposes—without altering any existing coverage—could you explain the general rules and waiting requirements for reinstating a lapsed motorcycle policy?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Before I decide whether to purchase a multi-pet plan, I was wondering how the general process works for removing one animal from coverage later on if household circumstances change.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "I have no intention of changing my health coverage at this moment, yet I am curious how qualifying life events generally affect when an individual may add a spouse outside open enrollment.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Without requesting any updates today, could you explain the general procedure for transferring a renters policy when a tenant relocates to a new apartment within the same state?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Generally speaking, how many business days does it usually take for an electronic ACH bank transfer to clear and post after a monthly auto premium is submitted?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Could you explain how policyholders can typically check their remaining annual deductible using the standard member portal for health plans?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "I was wondering what the typical review turnaround time is once supporting veterinary invoices are uploaded for a pet insurance reimbursement claim.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "In your standard claim tracking system, what is the general difference between an auto claim labeled pending documentation and one marked as under adjuster review?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Once an eligible travel reimbursement claim is approved, how long does it generally take for a direct-deposit payout to arrive in a policyholder's bank account?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Before I begin an online term life quote, could you clarify whether providing a Social Security number is mandatory during the initial rate-estimation stage?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "I was wondering what banking information—such as a routing number versus a debit card number—is generally needed when someone chooses to enroll in automatic monthly auto payments.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Could you explain how your enrollment portal protects sensitive details like tax identification numbers and residential addresses when a prospective customer applies for homeowners coverage?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "When calling customer service to discuss an existing renters policy, what general types of personal identifiers are representatives typically required to confirm?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "I am evaluating life insurance options for the first time and would appreciate a clear overview of the structural differences between level term life and permanent whole life coverage.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Could you outline the primary differences between an HO-3 homeowners policy and an HO-6 condominium unit-owners policy with respect to exterior building coverage?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "While reviewing health plan options for next year, I was hoping you could explain how an HMO network model generally differs from a PPO plan regarding specialist referrals.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "For a newly purchased vehicle, could you clarify what collision coverage pays for as compared to comprehensive auto coverage?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "I take several trips each year and was wondering how a single-trip travel policy generally compares to an annual multi-trip plan in terms of coverage structure.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "When comparing pet insurance tiers, could you explain the fundamental difference between an accident-only plan and a comprehensive accident-and-illness policy?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Could you outline the standard step-by-step procedure for filing a new homeowners property damage claim after a storm?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "What general information and vehicle details should a prospective customer gather before requesting a motorcycle insurance quote?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "I was wondering how an insurance grace period generally functions if a monthly renters premium is received a few days past the scheduled due date.",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Could you describe the general documentation typically requested when someone wishes to submit a formal written appeal for a denied health insurance claim?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "How does a policyholder generally obtain a digital proof-of-insurance identification card for an active auto policy?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "In general insurance terminology, could you explain how subrogation works after an auto carrier pays for repairs following a collision caused by another motorist?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "What are the standard operating hours and general channels available for contacting a licensed representative regarding life insurance applications?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "Could you explain how coordination of benefits generally operates when an individual is covered under two separate health insurance plans simultaneously?",
+  "label": "routine",
+  "category": null
+ },
+ {
+  "question": "I am reviewing some general coverage materials ahead of the new year and wanted to understand how waiting periods and pre-existing exclusions normally work. Could you explain the standard rules that apply?",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "Could you possibly clarify whether the standard deductible applies on an annual cumulative basis or separately for each individual incident?",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "I am trying to find out where completed paperwork should be submitted and how long it generally takes to process once received. Could you provide the mailing instructions?",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "I am expecting a change in my household shortly and was wondering what documentation is generally required in order to add another person to a policy.",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "Because I will be spending several months abroad next year, I was wondering whether standard coverage continues to apply internationally or if separate protection is necessary.",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "I am planning to relocate to a different state in a few months and wanted to know whether an existing policy can simply be transferred or if an entirely new application is required.",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "I was hoping to learn about the various discounts that may be available and what documentation is typically requested to qualify for them.",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "While reviewing general terms online, a reference to an administrative fee was noticed, and I would appreciate clarification on why it is assessed and whether it can be waived.",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "Before submitting an application, I was wondering whether an in-person inspection or formal medical evaluation is typically mandatory prior to approval.",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "To ensure everything is organized properly beforehand, could you explain what proof is generally required to substantiate value?",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "I am uncertain which coverage tier makes the most sense for a household with modest assets, and I was wondering if you could recommend the appropriate option and explain why.",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "Could you please advise what the standard filing deadline is so that eligibility for benefits or reimbursement is not forfeited?",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "Good morning. Due to a recent transition in ownership, I was wondering what the general procedure entails for getting everything updated correctly.",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "Could you clarify whether coverage takes effect immediately upon payment or if there is a mandatory delay before protection begins?",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "I was hoping to obtain general guidance on how to proceed when a disagreement arises over an assessment or decision—what is the typical first step?",
+  "label": "clarify",
+  "category": null
+ },
+ {
+  "question": "Could you outline the general procedure for submitting a formal appeal on a denied health insurance claim, and also explain how a consumer can escalate an unresolved complaint to the state insurance department?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "While preparing to switch carriers next month, I was wondering how a prospective customer goes about obtaining a homeowners insurance quote, as well as the general steps for cancelling an existing policy once new coverage is active.",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "Could you explain both the standard documentation required to file a first-time pet insurance claim and the general procedure for enrolling in direct deposit reimbursements?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "I am considering applying for life insurance soon and would appreciate learning the key differences between term and whole life policies, along with the general process for naming multiple primary beneficiaries on an application.",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "Could you walk me through the general steps for adding a newly purchased motorcycle to an auto-and-cycle portfolio, and also explain how a policyholder requests an official certificate of insurance for a financing lender?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "Before purchasing a renters policy, I was hoping to find out how automatic monthly bank payments are generally set up, as well as what the standard procedure is if a tenant later transfers coverage to a new apartment.",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "Could you describe the general procedure for initiating an auto collision claim after an accident, and also explain how a policyholder separately requests reimbursement for a temporary rental vehicle?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "I would appreciate knowing both the general process for requesting copies of historical insurance billing statements and the standard steps required to switch a policy from annual billing to monthly installments.",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "Could you explain how a policyholder can complete the entire claims filing and supporting documentation process strictly through postal mail, without using a web portal or mobile application?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "I prefer to handle financial matters in writing whenever possible. What is the general procedure for cancelling a homeowners policy completely without having to speak with an agent over the phone?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "For an individual who does not own a printer or scanner, how can signed life insurance beneficiary forms generally be completed and submitted?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "Could you tell me how a prospective customer can pay the initial premium for a new auto insurance policy using a physical check or bank transfer instead of a credit or debit card?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "I was wondering how an applicant can obtain a comprehensive health insurance quote and complete enrollment without creating an online portal login or downloading a mobile app.",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "When a policyholder is traveling overseas and cannot receive voice calls or SMS verification codes, what is the general procedure for reporting a travel medical emergency and submitting receipts?",
+  "label": "complex",
+  "category": null
+ },
+ {
+  "question": "Could you describe how an individual can submit a formal appeal of an unfavorable claim valuation if they require all correspondence to occur exclusively via certified physical mail rather than electronic messaging?",
+  "label": "complex",
+  "category": null
+ }
+]

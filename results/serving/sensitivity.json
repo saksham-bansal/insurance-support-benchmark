@@ -1,0 +1,406 @@
+{
+  "base_1": {
+    "baseline": {
+      "gpus": 3,
+      "provisioned_usd": 1095.0,
+      "with_ops_usd": 1095.0,
+      "busy_usd_per_1000": 1.3214760426041647,
+      "calls_per_active_gpu": 429654,
+      "first_competitive_volume": null,
+      "full_cost_usd": 1095.0,
+      "premium_usd": 672.568,
+      "alternative_usd": 422.432
+    },
+    "flat_peak": {
+      "gpus": 1,
+      "provisioned_usd": 365.0,
+      "with_ops_usd": 365.0,
+      "busy_usd_per_1000": 1.3214760426041647,
+      "calls_per_active_gpu": 2148271,
+      "first_competitive_volume": 864045,
+      "full_cost_usd": 365.0,
+      "premium_usd": -57.432000000000016,
+      "alternative_usd": 422.432
+    },
+    "peak_10x": {
+      "gpus": 5,
+      "provisioned_usd": 1825.0,
+      "with_ops_usd": 1825.0,
+      "busy_usd_per_1000": 1.3214760426041647,
+      "calls_per_active_gpu": 214827,
+      "first_competitive_volume": null,
+      "full_cost_usd": 1825.0,
+      "premium_usd": 1402.568,
+      "alternative_usd": 422.432
+    },
+    "half_gpu_price": {
+      "gpus": 3,
+      "provisioned_usd": 547.5,
+      "with_ops_usd": 547.5,
+      "busy_usd_per_1000": 0.6607380213020824,
+      "calls_per_active_gpu": 429654,
+      "first_competitive_volume": null,
+      "full_cost_usd": 547.5,
+      "premium_usd": 125.06799999999998,
+      "alternative_usd": 422.432
+    },
+    "double_gpu_price": {
+      "gpus": 3,
+      "provisioned_usd": 2190,
+      "with_ops_usd": 2190,
+      "busy_usd_per_1000": 2.6429520852083295,
+      "calls_per_active_gpu": 429654,
+      "first_competitive_volume": null,
+      "full_cost_usd": 2190,
+      "premium_usd": 1767.568,
+      "alternative_usd": 422.432
+    },
+    "util_50": {
+      "gpus": 4,
+      "provisioned_usd": 1460.0,
+      "with_ops_usd": 1460.0,
+      "busy_usd_per_1000": 1.3214760426041647,
+      "calls_per_active_gpu": 306895,
+      "first_competitive_volume": null,
+      "full_cost_usd": 1460.0,
+      "premium_usd": 1037.568,
+      "alternative_usd": 422.432
+    },
+    "one_spare": {
+      "gpus": 4,
+      "provisioned_usd": 1460.0,
+      "with_ops_usd": 1460.0,
+      "busy_usd_per_1000": 1.3214760426041647,
+      "calls_per_active_gpu": 429654,
+      "first_competitive_volume": null,
+      "full_cost_usd": 1460.0,
+      "premium_usd": 1037.568,
+      "alternative_usd": 422.432
+    },
+    "ops_250": {
+      "gpus": 3,
+      "provisioned_usd": 1095.0,
+      "with_ops_usd": 1345.0,
+      "busy_usd_per_1000": 1.3214760426041647,
+      "calls_per_active_gpu": 429654,
+      "first_competitive_volume": null,
+      "full_cost_usd": 1345.0,
+      "premium_usd": 922.568,
+      "alternative_usd": 422.432
+    },
+    "api_half_price": {
+      "gpus": 3,
+      "provisioned_usd": 1095.0,
+      "with_ops_usd": 1095.0,
+      "busy_usd_per_1000": 1.3214760426041647,
+      "calls_per_active_gpu": 429654,
+      "first_competitive_volume": null,
+      "full_cost_usd": 1095.0,
+      "premium_usd": 883.784,
+      "alternative_usd": 211.216
+    }
+  },
+  "base_4": {
+    "baseline": {
+      "gpus": 2,
+      "provisioned_usd": 730.0,
+      "with_ops_usd": 730.0,
+      "busy_usd_per_1000": 0.8563921895486131,
+      "calls_per_active_gpu": 662988,
+      "first_competitive_volume": null,
+      "full_cost_usd": 730.0,
+      "premium_usd": 307.568,
+      "alternative_usd": 422.432
+    },
+    "flat_peak": {
+      "gpus": 1,
+      "provisioned_usd": 365.0,
+      "with_ops_usd": 365.0,
+      "busy_usd_per_1000": 0.8563921895486131,
+      "calls_per_active_gpu": 3314940,
+      "first_competitive_volume": 864045,
+      "full_cost_usd": 365.0,
+      "premium_usd": -57.432000000000016,
+      "alternative_usd": 422.432
+    },
+    "peak_10x": {
+      "gpus": 4,
+      "provisioned_usd": 1460.0,
+      "with_ops_usd": 1460.0,
+      "busy_usd_per_1000": 0.8563921895486131,
+      "calls_per_active_gpu": 331494,
+      "first_competitive_volume": null,
+      "full_cost_usd": 1460.0,
+      "premium_usd": 1037.568,
+      "alternative_usd": 422.432
+    },
+    "half_gpu_price": {
+      "gpus": 2,
+      "provisioned_usd": 365.0,
+      "with_ops_usd": 365.0,
+      "busy_usd_per_1000": 0.42819609477430653,
+      "calls_per_active_gpu": 662988,
+      "first_competitive_volume": 432023,
+      "full_cost_usd": 365.0,
+      "premium_usd": -57.432000000000016,
+      "alternative_usd": 422.432
+    },
+    "double_gpu_price": {
+      "gpus": 2,
+      "provisioned_usd": 1460,
+      "with_ops_usd": 1460,
+      "busy_usd_per_1000": 1.7127843790972261,
+      "calls_per_active_gpu": 662988,
+      "first_competitive_volume": null,
+      "full_cost_usd": 1460,
+      "premium_usd": 1037.568,
+      "alternative_usd": 422.432
+    },
+    "util_50": {
+      "gpus": 3,
+      "provisioned_usd": 1095.0,
+      "with_ops_usd": 1095.0,
+      "busy_usd_per_1000": 0.8563921895486131,
+      "calls_per_active_gpu": 473562,
+      "first_competitive_volume": null,
+      "full_cost_usd": 1095.0,
+      "premium_usd": 672.568,
+      "alternative_usd": 422.432
+    },
+    "one_spare": {
+      "gpus": 3,
+      "provisioned_usd": 1095.0,
+      "with_ops_usd": 1095.0,
+      "busy_usd_per_1000": 0.8563921895486131,
+      "calls_per_active_gpu": 662988,
+      "first_competitive_volume": null,
+      "full_cost_usd": 1095.0,
+      "premium_usd": 672.568,
+      "alternative_usd": 422.432
+    },
+    "ops_250": {
+      "gpus": 2,
+      "provisioned_usd": 730.0,
+      "with_ops_usd": 980.0,
+      "busy_usd_per_1000": 0.8563921895486131,
+      "calls_per_active_gpu": 662988,
+      "first_competitive_volume": null,
+      "full_cost_usd": 980.0,
+      "premium_usd": 557.568,
+      "alternative_usd": 422.432
+    },
+    "api_half_price": {
+      "gpus": 2,
+      "provisioned_usd": 730.0,
+      "with_ops_usd": 730.0,
+      "busy_usd_per_1000": 0.8563921895486131,
+      "calls_per_active_gpu": 662988,
+      "first_competitive_volume": null,
+      "full_cost_usd": 730.0,
+      "premium_usd": 518.784,
+      "alternative_usd": 211.216
+    }
+  },
+  "tuned_1": {
+    "baseline": {
+      "gpus": 23,
+      "provisioned_usd": 8395.0,
+      "with_ops_usd": 8395.0,
+      "busy_usd_per_1000": 1.3354890023124977,
+      "calls_per_active_gpu": 45281,
+      "first_competitive_volume": null,
+      "full_cost_usd": 8433.0785,
+      "premium_usd": 8010.6465,
+      "alternative_usd": 422.432
+    },
+    "flat_peak": {
+      "gpus": 5,
+      "provisioned_usd": 1825.0,
+      "with_ops_usd": 1825.0,
+      "busy_usd_per_1000": 1.3354890023124977,
+      "calls_per_active_gpu": 226409,
+      "first_competitive_volume": null,
+      "full_cost_usd": 1863.0785,
+      "premium_usd": 1440.6464999999998,
+      "alternative_usd": 422.432
+    },
+    "peak_10x": {
+      "gpus": 45,
+      "provisioned_usd": 16425.0,
+      "with_ops_usd": 16425.0,
+      "busy_usd_per_1000": 1.3354890023124977,
+      "calls_per_active_gpu": 22640,
+      "first_competitive_volume": null,
+      "full_cost_usd": 16463.0785,
+      "premium_usd": 16040.6465,
+      "alternative_usd": 422.432
+    },
+    "half_gpu_price": {
+      "gpus": 23,
+      "provisioned_usd": 4197.5,
+      "with_ops_usd": 4197.5,
+      "busy_usd_per_1000": 0.6677445011562488,
+      "calls_per_active_gpu": 45281,
+      "first_competitive_volume": null,
+      "full_cost_usd": 4235.5785,
+      "premium_usd": 3813.1465,
+      "alternative_usd": 422.432
+    },
+    "double_gpu_price": {
+      "gpus": 23,
+      "provisioned_usd": 16790,
+      "with_ops_usd": 16790,
+      "busy_usd_per_1000": 2.6709780046249954,
+      "calls_per_active_gpu": 45281,
+      "first_competitive_volume": null,
+      "full_cost_usd": 16828.0785,
+      "premium_usd": 16405.6465,
+      "alternative_usd": 422.432
+    },
+    "util_50": {
+      "gpus": 31,
+      "provisioned_usd": 11315.0,
+      "with_ops_usd": 11315.0,
+      "busy_usd_per_1000": 1.3354890023124977,
+      "calls_per_active_gpu": 32344,
+      "first_competitive_volume": null,
+      "full_cost_usd": 11353.0785,
+      "premium_usd": 10930.6465,
+      "alternative_usd": 422.432
+    },
+    "one_spare": {
+      "gpus": 24,
+      "provisioned_usd": 8760.0,
+      "with_ops_usd": 8760.0,
+      "busy_usd_per_1000": 1.3354890023124977,
+      "calls_per_active_gpu": 45281,
+      "first_competitive_volume": null,
+      "full_cost_usd": 8798.0785,
+      "premium_usd": 8375.6465,
+      "alternative_usd": 422.432
+    },
+    "ops_250": {
+      "gpus": 23,
+      "provisioned_usd": 8395.0,
+      "with_ops_usd": 8645.0,
+      "busy_usd_per_1000": 1.3354890023124977,
+      "calls_per_active_gpu": 45281,
+      "first_competitive_volume": null,
+      "full_cost_usd": 8683.0785,
+      "premium_usd": 8260.6465,
+      "alternative_usd": 422.432
+    },
+    "api_half_price": {
+      "gpus": 23,
+      "provisioned_usd": 8395.0,
+      "with_ops_usd": 8395.0,
+      "busy_usd_per_1000": 1.3354890023124977,
+      "calls_per_active_gpu": 45281,
+      "first_competitive_volume": null,
+      "full_cost_usd": 8414.03925,
+      "premium_usd": 8202.82325,
+      "alternative_usd": 211.216
+    }
+  },
+  "tuned_4": {
+    "baseline": {
+      "gpus": 13,
+      "provisioned_usd": 4745.0,
+      "with_ops_usd": 4745.0,
+      "busy_usd_per_1000": 0.7675993946527776,
+      "calls_per_active_gpu": 78782,
+      "first_competitive_volume": null,
+      "full_cost_usd": 4783.0785,
+      "premium_usd": 4360.6465,
+      "alternative_usd": 422.432
+    },
+    "flat_peak": {
+      "gpus": 3,
+      "provisioned_usd": 1095.0,
+      "with_ops_usd": 1095.0,
+      "busy_usd_per_1000": 0.7675993946527776,
+      "calls_per_active_gpu": 393912,
+      "first_competitive_volume": null,
+      "full_cost_usd": 1133.0785,
+      "premium_usd": 710.6465,
+      "alternative_usd": 422.432
+    },
+    "peak_10x": {
+      "gpus": 26,
+      "provisioned_usd": 9490.0,
+      "with_ops_usd": 9490.0,
+      "busy_usd_per_1000": 0.7675993946527776,
+      "calls_per_active_gpu": 39391,
+      "first_competitive_volume": null,
+      "full_cost_usd": 9528.0785,
+      "premium_usd": 9105.6465,
+      "alternative_usd": 422.432
+    },
+    "half_gpu_price": {
+      "gpus": 13,
+      "provisioned_usd": 2372.5,
+      "with_ops_usd": 2372.5,
+      "busy_usd_per_1000": 0.3837996973263888,
+      "calls_per_active_gpu": 78782,
+      "first_competitive_volume": null,
+      "full_cost_usd": 2410.5785,
+      "premium_usd": 1988.1464999999998,
+      "alternative_usd": 422.432
+    },
+    "double_gpu_price": {
+      "gpus": 13,
+      "provisioned_usd": 9490,
+      "with_ops_usd": 9490,
+      "busy_usd_per_1000": 1.5351987893055552,
+      "calls_per_active_gpu": 78782,
+      "first_competitive_volume": null,
+      "full_cost_usd": 9528.0785,
+      "premium_usd": 9105.6465,
+      "alternative_usd": 422.432
+    },
+    "util_50": {
+      "gpus": 18,
+      "provisioned_usd": 6570.0,
+      "with_ops_usd": 6570.0,
+      "busy_usd_per_1000": 0.7675993946527776,
+      "calls_per_active_gpu": 56273,
+      "first_competitive_volume": null,
+      "full_cost_usd": 6608.0785,
+      "premium_usd": 6185.6465,
+      "alternative_usd": 422.432
+    },
+    "one_spare": {
+      "gpus": 14,
+      "provisioned_usd": 5110.0,
+      "with_ops_usd": 5110.0,
+      "busy_usd_per_1000": 0.7675993946527776,
+      "calls_per_active_gpu": 78782,
+      "first_competitive_volume": null,
+      "full_cost_usd": 5148.0785,
+      "premium_usd": 4725.6465,
+      "alternative_usd": 422.432
+    },
+    "ops_250": {
+      "gpus": 13,
+      "provisioned_usd": 4745.0,
+      "with_ops_usd": 4995.0,
+      "busy_usd_per_1000": 0.7675993946527776,
+      "calls_per_active_gpu": 78782,
+      "first_competitive_volume": null,
+      "full_cost_usd": 5033.0785,
+      "premium_usd": 4610.6465,
+      "alternative_usd": 422.432
+    },
+    "api_half_price": {
+      "gpus": 13,
+      "provisioned_usd": 4745.0,
+      "with_ops_usd": 4745.0,
+      "busy_usd_per_1000": 0.7675993946527776,
+      "calls_per_active_gpu": 78782,
+      "first_competitive_volume": null,
+      "full_cost_usd": 4764.03925,
+      "premium_usd": 4552.82325,
+      "alternative_usd": 211.216
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "systems": {
+    "frontier": {
+      "correct_intent_rejected": 8,
+      "access_mentions": 5,
+      "n": 780,
+      "invalid": 0,
+      "slot_rows": 765,
+      "token_occurrences": 2747,
+      "unknown_occurrences": 0,
+      "unresolved_test_rows": 0,
+      "critical_disagreements": 40,
+      "invalid_grades": {
+        "gpt": 0,
+        "qwen": 0
+      }
+    },
+    "budget": {
+      "correct_intent_rejected": 44,
+      "access_mentions": 40,
+      "n": 780,
+      "invalid": 0,
+      "slot_rows": 762,
+      "token_occurrences": 3051,
+      "unknown_occurrences": 2,
+      "unresolved_test_rows": 3,
+      "critical_disagreements": 42,
+      "invalid_grades": {
+        "gpt": 0,
+        "qwen": 2
+      }
+    },
+    "embedding": {
+      "correct_intent_rejected": 9,
+      "access_mentions": 5,
+      "n": 780,
+      "invalid": 0,
+      "slot_rows": 713,
+      "token_occurrences": 2128,
+      "unknown_occurrences": 0,
+      "unresolved_test_rows": 0,
+      "critical_disagreements": 27,
+      "invalid_grades": {
+        "gpt": 0,
+        "qwen": 0
+      }
+    },
+    "hybrid_semantic": {
+      "correct_intent_rejected": 13,
+      "access_mentions": 10,
+      "n": 780,
+      "invalid": 0,
+      "slot_rows": 549,
+      "token_occurrences": 1724,
+      "unknown_occurrences": 0,
+      "unresolved_test_rows": 0,
+      "critical_disagreements": 23,
+      "invalid_grades": {
+        "gpt": 0,
+        "qwen": 0
+      }
+    },
+    "base": {
+      "correct_intent_rejected": 191,
+      "access_mentions": 175,
+      "n": 780,
+      "invalid": 3,
+      "slot_rows": 732,
+      "token_occurrences": 1809,
+      "unknown_occurrences": 0,
+      "unresolved_test_rows": 0,
+      "critical_disagreements": 20,
+      "invalid_grades": {
+        "gpt": 0,
+        "qwen": 0
+      }
+    },
+    "tuned": {
+      "correct_intent_rejected": 10,
+      "access_mentions": 6,
+      "n": 780,
+      "invalid": 0,
+      "slot_rows": 714,
+      "token_occurrences": 2112,
+      "unknown_occurrences": 0,
+      "unresolved_test_rows": 0,
+      "critical_disagreements": 10,
+      "invalid_grades": {
+        "gpt": 0,
+        "qwen": 0
+      }
+    }
+  },
+  "routine_n": 585,
+  "destinations": {
+    "embedding": 519,
+    "clarify": 7,
+    "human": 18,
+    "budget": 41
+  },
+  "full": {
+    "budget": {
+      "input_tokens": 770467,
+      "output_tokens": 74073
+    },
+    "frontier": {
+      "input_tokens": 770467,
+      "output_tokens": 60347
+    }
+  },
+  "fallback": {
+    "budget": {
+      "input_tokens": 53949,
+      "output_tokens": 5160
+    },
+    "frontier": {
+      "input_tokens": 53949,
+      "output_tokens": 4270
+    }
+  }
+}
